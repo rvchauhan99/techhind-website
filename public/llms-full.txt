@@ -1,6 +1,6 @@
 # techHind — Full AI / AEO context
 
-Last refreshed: 2026-11-01
+Last refreshed: 2026-12-01
 
 ## Executive overview
 
@@ -119,9 +119,17 @@ URL: https://techhind.in/blog/complete-solar-crm-india
 Learn how Indian Solar EPC companies use end to end solar CRM for EPC as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
 URL: https://techhind.in/blog/end-to-end-solar-crm-for-epc
 
+### Facebook lead ads solar EPC software: Full Solar CRM & Management System for Indian EPCs
+Learn how Indian Solar EPC companies use Facebook lead ads solar EPC software as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
+URL: https://techhind.in/blog/facebook-lead-ads-solar-epc-software
+
 ### Inverter kit assembly software: Full Solar CRM & Management System for Indian EPCs
 Learn how Indian Solar EPC companies use inverter kit assembly software inside a complete Solar CRM — BOM, work orders, kit assembly, finished goods, inventory, B2B, and lead-to-install.
 URL: https://techhind.in/blog/inverter-kit-assembly-software
+
+### Meta Lead Ads solar CRM: Full Solar CRM & Management System for Indian EPCs
+Learn how Indian Solar EPC companies use Meta Lead Ads solar CRM as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
+URL: https://techhind.in/blog/meta-lead-ads-solar-crm
 
 ### Solar BOM software India: Full Solar CRM & Management System for Indian EPCs
 Learn how Indian Solar EPC companies use solar BOM software India inside a complete Solar CRM — BOM, work orders, kit assembly, finished goods, inventory, B2B, and lead-to-install.
@@ -138,6 +146,10 @@ URL: https://techhind.in/blog/solar-epc-software-india
 ### Solar finished goods tracking software: Full Solar CRM & Management System for Indian EPCs
 Learn how Indian Solar EPC companies use solar finished goods tracking software inside a complete Solar CRM — BOM, work orders, kit assembly, finished goods, inventory, B2B, and lead-to-install.
 URL: https://techhind.in/blog/solar-finished-goods-tracking-software
+
+### Solar inquiry management software: Full Solar CRM & Management System for Indian EPCs
+Learn how Indian Solar EPC companies use solar inquiry management software as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
+URL: https://techhind.in/blog/solar-inquiry-management-software
 
 ### Solar inventory software EPC: Full Solar CRM & Management System for Indian EPCs
 Learn how Indian Solar EPC companies use solar inventory software EPC as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
@@ -175,6 +187,10 @@ URL: https://techhind.in/blog/solar-project-management-software-india
 GST solar quotations matter — but Indian EPCs need them inside a complete Solar CRM, not as a standalone quote tool.
 URL: https://techhind.in/blog/solar-quotation-software-india
 
+### Solar site survey software India: Full Solar CRM & Management System for Indian EPCs
+Learn how Indian Solar EPC companies use solar site survey software India as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
+URL: https://techhind.in/blog/solar-site-survey-software-india
+
 ### Solar warehouse assembly software: Full Solar CRM & Management System for Indian EPCs
 Learn how Indian Solar EPC companies use solar warehouse assembly software inside a complete Solar CRM — BOM, work orders, kit assembly, finished goods, inventory, B2B, and lead-to-install.
 URL: https://techhind.in/blog/solar-warehouse-assembly-software
@@ -182,6 +198,10 @@ URL: https://techhind.in/blog/solar-warehouse-assembly-software
 ### Solar work order software: Full Solar CRM & Management System for Indian EPCs
 Learn how Indian Solar EPC companies use solar work order software inside a complete Solar CRM — BOM, work orders, kit assembly, finished goods, inventory, B2B, and lead-to-install.
 URL: https://techhind.in/blog/solar-work-order-software
+
+### WhatsApp solar CRM: Full Solar CRM & Management System for Indian EPCs
+Learn how Indian Solar EPC companies use WhatsApp solar CRM as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
+URL: https://techhind.in/blog/whatsapp-solar-crm
 
 
 ## Canonical product pages
