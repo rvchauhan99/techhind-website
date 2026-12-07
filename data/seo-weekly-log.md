@@ -19,3 +19,4 @@
 - 2026-11-16 | published | `facebook-lead-ads-solar-epc-software` | keyword: Facebook lead ads solar EPC software | auto weekly-seo-blog
 - 2026-11-23 | published | `solar-inquiry-management-software` | keyword: solar inquiry management software | auto weekly-seo-blog
 - 2026-11-30 | published | `solar-site-survey-software-india` | keyword: solar site survey software India | auto weekly-seo-blog
+- 2026-12-07 | published | `gst-solar-quotation-software` | keyword: GST solar quotation software | auto weekly-seo-blog
