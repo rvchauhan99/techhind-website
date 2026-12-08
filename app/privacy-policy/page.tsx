@@ -171,9 +171,9 @@ export default function PrivacyPolicy() {
                       </div>
 
                       <div>
-                        <h3 className="text-xl font-semibold text-white mb-3">SolarCRM: user accounts and business data</h3>
+                        <h3 className="text-xl font-semibold text-white mb-3">SolarCRM and white-label mobile apps: user accounts and business data</h3>
                         <p className="mb-2">
-                          SolarCRM is a mobile application offered by Techhind Private Limited. SolarCRM may collect and process business-related information in order to provide ERP services and business workflow functionality, including:
+                          SolarCRM and white-label field CRM mobile applications offered by Techhind Private Limited (including SolarAce CRM, where Techhind is the technology provider and publisher) may collect and process business-related information in order to provide ERP services and business workflow functionality, including:
                         </p>
                         <ul className="list-disc list-inside space-y-1 ml-4">
                           <li>company details</li>
@@ -183,6 +183,9 @@ export default function PrivacyPolicy() {
                           <li>uploaded content</li>
                         </ul>
                         <p className="mt-2">
+                          Branding on a white-label build (for example SolarAce) identifies the customer-facing product name. Techhind Private Limited remains the software publisher and technology provider. Customer business data belongs to the respective client; Techhind acts as Data Processor for that operational data.
+                        </p>
+                        <p className="mt-2">
                           All transmitted data is protected using industry-standard security practices, as described further in this policy.
                         </p>
                       </div>
@@ -191,9 +194,9 @@ export default function PrivacyPolicy() {
 
                   {/* Section 3 */}
                   <section>
-                    <h2 className="text-2xl font-bold text-white mb-4">3. Camera permission and device media (SolarCRM)</h2>
+                    <h2 className="text-2xl font-bold text-white mb-4">3. Camera permission and device media (SolarCRM / white-label apps)</h2>
                     <p className="mb-4">
-                      SolarCRM is offered by Techhind Private Limited. SolarCRM may request access to your device camera for business-related ERP operations such as:
+                      SolarCRM and white-label CRM apps published by Techhind Private Limited (including SolarAce CRM) may request access to your device camera for business-related ERP operations such as:
                     </p>
                     <ul className="list-disc list-inside space-y-2 ml-4">
                       <li>capturing site images</li>

@@ -240,11 +240,14 @@ export default function TermsConditions() {
                   {/* Section 10 */}
                   <section>
                     <h2 className="text-2xl font-bold text-white mb-4">10. White-Label Deployments</h2>
-                    <p className="mb-4">For white-label deployments:</p>
+                    <p className="mb-4">
+                      For white-label deployments (including SolarAce CRM, where Techhind Private Limited is the technology provider and App Store / Play publisher):
+                    </p>
                     <ul className="list-disc list-inside space-y-2 ml-4">
                       <li>infrastructure responsibility depends on agreement</li>
-                      <li>branding rights remain with client</li>
+                      <li>branding rights remain with the client for the white-label product name</li>
                       <li>core software intellectual property remains with Techhind</li>
+                      <li>privacy, support, and legal terms for published mobile apps remain under Techhind policies unless a separate agreement states otherwise</li>
                     </ul>
                     <p className="mt-4 text-[#00823b]">
                       Clients may not resell software without authorization.
