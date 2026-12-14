@@ -20,3 +20,4 @@
 - 2026-11-23 | published | `solar-inquiry-management-software` | keyword: solar inquiry management software | auto weekly-seo-blog
 - 2026-11-30 | published | `solar-site-survey-software-india` | keyword: solar site survey software India | auto weekly-seo-blog
 - 2026-12-07 | published | `gst-solar-quotation-software` | keyword: GST solar quotation software | auto weekly-seo-blog
+- 2026-12-14 | published | `solar-proposal-software-india` | keyword: solar proposal software India | auto weekly-seo-blog
