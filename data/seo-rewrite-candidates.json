@@ -1,22 +1,12 @@
 {
-  "generatedAt": "2026-12-08T15:44:26.169Z",
+  "generatedAt": "2026-12-16T00:35:16.043Z",
   "mode": "heuristic",
   "siteUrl": "https://techhind.in/",
   "window": {
-    "startDate": "2026-11-10",
-    "endDate": "2026-12-08"
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-16"
   },
   "candidates": [
-    {
-      "slug": "solar-kit-assembly-software",
-      "path": "/blog/solar-kit-assembly-software",
-      "title": "Solar kit assembly software: Full Solar CRM & Management System for Indian EPCs",
-      "reason": "age>=21d_no_gsc",
-      "impressions": null,
-      "clicks": null,
-      "ctr": null,
-      "score": 85
-    },
     {
       "slug": "solar-lead-management-software",
       "path": "/blog/solar-lead-management-software",
@@ -25,7 +15,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 83
+      "score": 91
     },
     {
       "slug": "solar-bom-software-india",
@@ -35,7 +25,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 78
+      "score": 86
     },
     {
       "slug": "solar-project-management-software-india",
@@ -45,7 +35,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 76
+      "score": 84
     },
     {
       "slug": "solar-work-order-software",
@@ -55,7 +45,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 71
+      "score": 79
     },
     {
       "slug": "solar-quotation-software-india",
@@ -65,7 +55,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 69
+      "score": 77
     },
     {
       "slug": "solar-manufacturing-software-epc",
@@ -75,7 +65,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 64
+      "score": 72
     },
     {
       "slug": "end-to-end-solar-crm-for-epc",
@@ -85,7 +75,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 62
+      "score": 70
     },
     {
       "slug": "inverter-kit-assembly-software",
@@ -95,7 +85,7 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 57
+      "score": 65
     },
     {
       "slug": "solar-inventory-software-epc",
@@ -105,7 +95,17 @@
       "impressions": null,
       "clicks": null,
       "ctr": null,
-      "score": 55
+      "score": 63
+    },
+    {
+      "slug": "solar-finished-goods-tracking-software",
+      "path": "/blog/solar-finished-goods-tracking-software",
+      "title": "Solar finished goods tracking software: Full Solar CRM & Management System for Indian EPCs",
+      "reason": "age>=21d_no_gsc",
+      "impressions": null,
+      "clicks": null,
+      "ctr": null,
+      "score": 58
     }
   ]
 }
