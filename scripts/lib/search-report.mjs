@@ -82,7 +82,7 @@ export function buildReport({ periods, current, previous, aiSearch }) {
   const opportunities = findOpportunities(current.queryPages);
 
   return [
-    "## Google Search: last 28 days",
+    "## Google Search in India: last 28 days",
     "",
     `${periods.current.startDate} to ${periods.current.endDate}, compared with the 28 days before.`,
     "",

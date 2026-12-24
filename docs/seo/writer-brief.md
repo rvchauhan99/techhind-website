@@ -15,8 +15,9 @@ You write for the owner or manager of an Indian solar EPC company with 5 to 50 p
 ## Facts
 
 - Product facts come only from `platform-handbook/` and from the pages in `app/data/`. If you cannot find a feature there, do not claim it.
-- Every rule, tax rate, subsidy or date needs a link to an official page (`gov.in` or `nic.in`) in the same section. Open the page and check it. If you cannot open it, leave the figure out and say so in the notes.
+- Every rule, tax rate, subsidy or date needs a link to an official page in the same section: `gov.in`, `nic.in`, or a DISCOM site listed under `OFFICIAL_DOMAINS` in `scripts/lib/quality.mjs`. Open the page and check it. If you cannot open it, leave the figure out and say so in the notes.
 - Label every other number as an example.
+- When a guide talks about GST on a solar system, link to the free calculator at `/tools/solar-gst-calculator`.
 - Never invent customers, quotes, results, percentages or stories. Do not write "one of our customers".
 - techHind needs an internet connection for most work. Do not call it the best, the first, the only one or number 1.
 

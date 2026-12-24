@@ -59,6 +59,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...pillarEntries,
     blogIndex,
     ...blogEntries,
+    {
+      url: `${SITE_URL}/tools/solar-gst-calculator`,
+      lastModified: SITEMAP_LAST_MODIFIED["/tools/solar-gst-calculator"],
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     ...customerEntries,
     {
       url: `${SITE_URL}/pricing`,

@@ -18,6 +18,8 @@ export type PlatformFeature = {
   relatedSlugs: string[];
   /** Blog guide linked from this page. */
   guideSlug?: string;
+  /** Free tool linked from this page. */
+  tool?: { href: string; title: string };
 };
 
 export const platformFeatures: PlatformFeature[] = [
@@ -131,6 +133,7 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     relatedSlugs: ["solar-lead-management", "solar-order-management"],
     guideSlug: "solar-quotation-software-india",
+    tool: { href: "/tools/solar-gst-calculator", title: "Solar GST calculator and Excel quotation format" },
   },
   {
     slug: "solar-order-management",

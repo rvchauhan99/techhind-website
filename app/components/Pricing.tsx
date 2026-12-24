@@ -1,6 +1,7 @@
 "use client";
 
 import { Check, X } from "lucide-react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { pricingFaqItems, pricingPlans, includedCapabilities } from "../data/pricingData";
 
@@ -141,6 +142,15 @@ export default function Pricing() {
               </div>
             ))}
           </div>
+          <p className="mt-10 text-center text-gray-600">
+            Working on a solar quotation?{" "}
+            <Link
+              href="/tools/solar-gst-calculator"
+              className="font-semibold text-[#00662e] underline underline-offset-2"
+            >
+              Use our free solar GST calculator
+            </Link>
+          </p>
         </div>
       </div>
     </section>

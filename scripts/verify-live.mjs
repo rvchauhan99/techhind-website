@@ -28,6 +28,8 @@ const STATIC_PATHS = [
   "/solar-crm",
   "/solar-epc-software",
   "/solar-crm-vs-zoho",
+  "/tools/solar-gst-calculator",
+  "/downloads/solar-quotation-format-gst.xlsx",
   "/blog",
   "/privacy-policy",
   "/terms-conditions",

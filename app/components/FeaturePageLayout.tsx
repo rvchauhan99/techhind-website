@@ -133,6 +133,16 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
             </Link>
           ) : null}
 
+          {feature.tool ? (
+            <Link
+              href={feature.tool.href}
+              className="block mb-12 rounded-xl border border-gray-200 bg-[#f8fafc] p-5 hover:border-[#00823b]/40 transition-colors"
+            >
+              <p className="text-sm text-gray-600 mb-1">Free tool</p>
+              <p className="font-bold text-[#00662e]">{feature.tool.title}</p>
+            </Link>
+          ) : null}
+
           {feature.relatedSlugs.length > 0 && (
             <>
               <h2 className="text-2xl font-bold text-[#0d1b2e] mb-4">Related Features</h2>

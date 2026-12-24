@@ -122,7 +122,24 @@ function findFrontMatterProblems(post) {
   return problems;
 }
 
-const OFFICIAL_SOURCE = /\]\(https:\/\/([a-z0-9-]+\.)*(gov\.in|nic\.in|rbi\.org\.in)(\/|\))/i;
+/** Government sites, the state DISCOMs we write about, and the government loan portal. */
+const OFFICIAL_DOMAINS = [
+  "gov.in",
+  "nic.in",
+  "rbi.org.in",
+  "jansamarth.in",
+  "guvnl.com",
+  "dgvcl.com",
+  "mgvcl.com",
+  "pgvcl.com",
+  "ugvcl.com",
+  "mahadiscom.in",
+  "jbvnl.co.in",
+];
+const OFFICIAL_SOURCE = new RegExp(
+  `\\]\\(https:\\/\\/([a-z0-9-]+\\.)*(${OFFICIAL_DOMAINS.join("|").replaceAll(".", "\\.")})(\\/|\\))`,
+  "i",
+);
 const FIGURE = /₹\s?\d|\bRs\.?\s?\d|\b\d+(\.\d+)?\s?(%|percent\b|per cent\b)/i;
 const LABELLED_EXAMPLE = /\b(example|sample)\b/i;
 
