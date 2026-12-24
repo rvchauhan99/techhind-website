@@ -15,7 +15,7 @@ relatedFeatures:
   - solar-order-management
   - solar-payment-tracking
 linkedin: |
-  The installation is done in one day. The subsidy file then waits three weeks because of one wrong letter in a name.
+  The panels are on the roof. The subsidy file is stuck, because of one wrong letter in a name.
 
   Three checks we would make before the customer registers:
 
@@ -23,16 +23,16 @@ linkedin: |
   → Ask who in the family will receive the OTP calls, and save that number on the file.
   → Write down who in your office owns the portal login. A file with no named owner does not move.
 
-  The guide goes through each step from registration to subsidy credit, with the papers, the owner and the usual wait. It also says when a spreadsheet is enough.
+  The guide goes through each step from registration to subsidy credit, with the papers, the owner and the places where files get stuck. It also says when a spreadsheet is enough.
 
   https://techhind.in/blog/pm-surya-ghar-process-for-solar-vendors
 
   #PMSuryaGhar #SolarEPC #RooftopSolar
 ---
 
-For a home customer who wants the subsidy, the vendor does the work on the roof and most of the paperwork around it. The customer registers and applies on the national portal. You prepare the papers, install after approval, and then chase the net meter, the inspection and the subsidy credit. This guide shows each step, who in your office owns it, and where files usually wait.
+For a home customer who wants the subsidy, the vendor does the work on the roof and most of the paperwork around it. The customer registers and applies on the national portal. You prepare the papers, install when the portal shows that you can, and then chase the net meter, the inspection and the subsidy credit. This guide shows each step, who in your office owns it, and where files usually wait.
 
-The scheme rules, subsidy amounts and vendor conditions change. Do not rely on this page or on a rule you heard in a group chat. Check the current rule on the [official PM Surya Ghar portal](https://pmsuryaghar.gov.in) before you quote. We could not open that portal while writing, so this guide gives no subsidy amounts or dates. Our [quotation guide](/blog/solar-quotation-software-india) shows how to put the subsidy on a quotation as a separate line.
+The scheme rules, subsidy amounts and vendor conditions change, and each DISCOM adds its own details. Before you quote, check the current rule on the [official PM Surya Ghar portal](https://pmsuryaghar.gov.in) and with your DISCOM. Two public examples of the procedure are the one from the [Jharkhand DISCOM, JBVNL](https://www.jbvnl.co.in/SOLAR/SOP%20JBVNL%20Surya%20Ghar_Final_18122024.docx) and the [steps for Delhi](https://eerem.delhi.gov.in/hi/node/12632). Our [quotation guide](/blog/solar-quotation-software-india) shows how to put the subsidy on a quotation as a separate line.
 
 ## Step by step
 
@@ -40,9 +40,9 @@ The scheme rules, subsidy amounts and vendor conditions change. Do not rely on t
 |---|---|---|---|
 | 1. Vendor registration and listing | Owner or documentation lead | Your company shows as a vendor on the portal for your DISCOM area | Old registration details, an expired document |
 | 2. Customer registers and applies | Customer, with your help | Application number saved on the order | Mobile number or email belongs to someone who is not at home |
-| 3. DISCOM feasibility approval | Documentation | Approval message or letter saved | Name or load on the application does not match the bill |
+| 3. Feasibility approved or waived | Documentation | Portal status or approval letter saved | Name or load on the application does not match the bill |
 | 4. Vendor selected, installation | Installer | Photos, serial numbers and test values saved | Serial numbers sent later on WhatsApp |
-| 5. Plant details submitted | Documentation | Submission receipt saved | Missing photo, wrong capacity entered |
+| 5. Plant details and papers submitted | Documentation | Submission receipt saved | Missing photo or DCR paper, wrong capacity entered |
 | 6. Net meter application | Documentation | Application number recorded | Papers not matching the DISCOM list |
 | 7. Meter installed and inspection | Documentation, with the installer | Meter number, date and inspection result recorded | Nobody follows up on the inspection date |
 | 8. Commissioning certificate | Documentation | Certificate downloaded and saved | Waiting on the DISCOM, not on you |
@@ -50,6 +50,8 @@ The scheme rules, subsidy amounts and vendor conditions change. Do not rely on t
 | 10. Subsidy credited | Accounts | Customer confirms the credit | Nobody asks the customer |
 
 The names of the steps and their order can differ by state and DISCOM. Check each one on the portal. Keep the idea: one owner and one proof for every step.
+
+The feasibility step is often automatic for homes. JBVNL, for example, waives it for systems of 1 to 10 kW and allows up to 15 working days for bigger ones. The last step has a time limit too: both procedures say that the subsidy is paid within 30 days of a correct claim. If it is late, check the bank details first.
 
 ## Which papers to collect, and when
 
@@ -63,13 +65,22 @@ Ask for the papers on the day of the order, not after installation. The usual li
 - Consent of other owners if the roof is shared
 - For a loan: the papers the bank asks for
 
+After the installation there is a second set. JBVNL asks for these four, and your DISCOM may ask for others:
+
+- Inspection report
+- DCR undertaking, which says that the panels meet the domestic content requirement
+- Photo of the plant with its location
+- Meter installation report
+
+Ask your supplier for the DCR papers before you buy the panels. It is hard to fix this after they are on the roof.
+
 ## The name check
 
 Take the bill, the identity proof and the bank passbook. Read the three names letter by letter. A missing middle name or a spelling change is enough to stop a file at the DISCOM or at the bank. If they differ, start the correction on the day of the order. A name correction can take longer than the installation.
 
-## Do not install before approval
+## Do not install before the portal says yes
 
-Do not start the installation until the DISCOM approval for that customer is in your file. If you install first and the approval does not come, you carry the cost and the customer carries the delay. Tell the customer this in plain words when you take the advance. Ask your DISCOM office which approval you need to wait for in your area.
+Start the installation only when the portal shows the feasibility of that customer as approved or waived, and save a screenshot of it. If you install first and a problem comes up, you carry the cost and the customer carries the delay. Tell the customer this in plain words when you take the advance.
 
 ## Who owns the portal
 
