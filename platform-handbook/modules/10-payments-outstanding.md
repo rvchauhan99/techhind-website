@@ -18,16 +18,12 @@ Give finance teams clear visibility on receivables, collection follow-ups, and p
 3. Follow-up calls are scheduled and recorded
 4. Payment proofs are reviewed and approved
 
-## Screenshots
+## On Screen
 
-![Payment outstanding](../assets/screenshots/payment-outstanding.png){.hero}
+![Outstanding payments by type with order amounts](../../public/platform/solar-outstanding-report.png)
 
-*Outstanding dashboard with collection KPIs.*
+*Outstanding amounts by direct payment, loan and post-dated cheque.*
 
-![Follow-up dialog](../assets/screenshots/payment-followup-dialog.png){.compact}
+![Payment follow-up form with outcome and next date](../../public/platform/solar-payment-follow-up.png)
 
-*Collection follow-up scheduling dialog.*
-
-![Payment approval](../assets/screenshots/payment-audit-approve.png){.compact}
-
-*Payment proof approval workflow.*
+*Payment follow-up with an outcome and the next date.*

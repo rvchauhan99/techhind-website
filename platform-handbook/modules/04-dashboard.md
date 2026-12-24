@@ -19,8 +19,8 @@ The home dashboard gives leadership and sales managers a real-time view of busin
 | Sales managers | Team pipeline and conversion |
 | Operations | Order backlog visibility |
 
-## Screenshot
+## On Screen
 
-![Home dashboard](../assets/screenshots/dashboard-home.png){.hero}
+![Home dashboard with order stages and charts](../../public/platform/dashboard-home.png)
 
-*Executive dashboard with KPIs, pipeline, and order activity.*
+*Orders by stage, capacity, value and trends on one screen.*

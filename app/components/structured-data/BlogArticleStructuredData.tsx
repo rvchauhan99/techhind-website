@@ -14,11 +14,12 @@ export default function BlogArticleStructuredData({
     "@type": "Article",
     headline: post.title,
     description: post.description,
+    image: `${SITE_URL}/blog/${post.slug}/opengraph-image`,
     datePublished: post.date,
     dateModified: post.updated || post.date,
     author: {
       "@type": "Organization",
-      name: post.author || "techHind",
+      name: post.author,
       url: SITE_URL,
     },
     publisher: {
@@ -34,7 +35,7 @@ export default function BlogArticleStructuredData({
       "@type": "WebPage",
       "@id": `${SITE_URL}/blog/${post.slug}`,
     },
-    keywords: post.keywords?.join(", "),
+    keywords: post.keywords.join(", "),
   };
 
   return <JsonLd data={articleSchema} />;

@@ -8,25 +8,13 @@ TechHind Solar CRM produces branded, print-ready documents at every stage of the
 
 Formal commercial proposals with product line items, pricing, terms and conditions, and technical specifications. Managers approve quotations before PDF generation; sales teams share the document with customers for sign-off.
 
-![Quotation PDF preview](../assets/screenshots/quotation-pdf-preview.png){.hero}
-
-*Branded quotation with inline PDF preview before sharing with the customer.*
-
 ## Order Document
 
 Comprehensive order summary including customer details, project scope, payment schedule, and commercial terms — generated from confirmed project data.
 
-![Order PDF](../assets/screenshots/pdfs/order-sample.png){.hero}
-
-*Order PDF generated from confirmed project data.*
-
 ## B2B Invoice
 
 Tax-compliant invoices for dealer and distributor sales, generated from shipments with GST line-item breakdown.
-
-![B2B invoice detail](../assets/screenshots/b2b-invoice-drawer.png){.hero}
-
-*B2B invoice with line items and client details.*
 
 ## Payment Receipt
 

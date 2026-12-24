@@ -1,5 +1,4 @@
-"use client";
-
+import Link from "next/link";
 import { Target, Lightbulb, Users, Award } from "lucide-react";
 import { siteData } from "../data/siteData";
 
@@ -8,31 +7,31 @@ const values = [
     icon: Target,
     title: "Our Mission",
     description:
-      "To empower solar EPC companies across India with cutting-edge technology that simplifies operations and drives sustainable growth.",
+      "To help solar EPC companies in India finish more projects with fewer phone calls, spreadsheets and surprises.",
   },
   {
     icon: Lightbulb,
     title: "Innovation First",
     description:
-      "We continuously evolve our platform based on industry needs, ensuring you always have access to the latest tools and features.",
+      "We release improvements regularly, based on what solar teams ask us for.",
   },
   {
     icon: Users,
     title: "Customer-Centric",
     description:
-      "Your success is our priority. We build features that solve real problems faced by solar businesses every day.",
+      "You talk to the people who build the product. We help with setup, data import and training.",
   },
   {
     icon: Award,
     title: "Industry Expertise",
     description:
-      "Built by professionals who understand the solar industry inside out, ensuring every feature serves a real purpose.",
+      "The product follows the real steps of an Indian solar project, including DISCOM files, net metering and subsidy.",
   },
 ];
 
 export default function About() {
   return (
-    <section id="about" className="scroll-mt-24 py-24 bg-gradient-to-b from-[#f8fafc] via-white to-white relative overflow-hidden">
+    <section id="about" className="scroll-mt-24 py-14 sm:py-24 bg-gradient-to-b from-[#f8fafc] via-white to-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(0,130,59,0.05),transparent_70%)]"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-5xl mx-auto">
@@ -73,10 +72,12 @@ export default function About() {
               About <span className="gradient-text">{siteData.company.name}</span>
             </h3>
             <p className="text-lg text-gray-700 leading-relaxed mb-6 font-medium">
-              techHind is a solar CRM platform for EPC companies in India that
-              manages leads, projects, quotations, and commissioning from a
-              single cloud dashboard — including the SolarCRM mobile field app
-              for site engineers.
+              techHind is a{" "}
+              <Link href="/solar-crm" className="text-[#00662e] underline underline-offset-2">
+                solar CRM for EPC companies in India
+              </Link>
+              . It manages leads, quotations, projects and commissioning on the web, with a mobile
+              app for site engineers.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
               {siteData.company.description}

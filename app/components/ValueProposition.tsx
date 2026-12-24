@@ -1,15 +1,14 @@
-"use client";
-
-import { Clock, DollarSign, Zap, BarChart3 } from "lucide-react";
+import Link from "next/link";
+import { BarChart3, ClipboardList, Clock, IndianRupee } from "lucide-react";
 import { siteData } from "../data/siteData";
 
-const benefitIcons = [Clock, DollarSign, Zap, BarChart3];
+const benefitIcons = [Clock, IndianRupee, ClipboardList, BarChart3];
 
 export default function ValueProposition() {
   const { valueProposition } = siteData;
 
   return (
-    <section className="py-24 bg-gradient-to-b from-white via-[#f8fafc] to-white relative overflow-hidden">
+    <section className="py-14 sm:py-24 bg-gradient-to-b from-white via-[#f8fafc] to-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_50%,rgba(0,102,46,0.08),transparent_50%)]"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
@@ -23,7 +22,7 @@ export default function ValueProposition() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
           {valueProposition.benefits.map((benefit, index) => {
-            const Icon = benefitIcons[index] || Zap;
+            const Icon = benefitIcons[index] || BarChart3;
             return (
               <div
                 key={index}
@@ -47,9 +46,12 @@ export default function ValueProposition() {
         </div>
 
         <div className="mt-16 text-center">
-          <button className="px-10 py-4 bg-[#00823b] hover:bg-[#00662e] text-white rounded-2xl hover:shadow-glow transition-all duration-200 font-bold text-lg transform hover:scale-105">
-            See How It Works
-          </button>
+          <Link
+            href="/solar-crm"
+            className="inline-block px-10 py-4 bg-[#00823b] hover:bg-[#00662e] text-white rounded-2xl hover:shadow-glow transition-all duration-200 font-bold text-lg"
+          >
+            See How the Solar CRM Works
+          </Link>
         </div>
       </div>
     </section>

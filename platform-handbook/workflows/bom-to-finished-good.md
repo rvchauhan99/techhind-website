@@ -1,39 +1,35 @@
-# Workflow: BOM to Finished Good
+# Workflow: Parts to Finished Kit
 
 ## Overview
 
-In-house production path from bill of materials through assembly bookings until finished goods are in stock and the work order is closed.
+How parts in your warehouse become a finished kit, from the bill of materials to a closed work order.
 
 ## Process Flow
 
 ```
-BOM Master Setup → Work Order Create → Work Order Approve
-    → Print Picklist → Production/Assembly Booking → Post Booking
-    → Stock & Ledger Update → (Repeat bookings until complete)
-    → Work Order Complete or Short Close
+Bill of Materials → Work Order → Approval → Pick List
+    → Kit Booking → Stock Update → Work Order Closed
 ```
 
-## Prerequisites
+## Before You Start
 
-1. Finished good and component products exist in Product Master
-2. Production warehouse is configured
-3. Component stock is available (PO inward, transfer, or adjustment)
-4. Rejection warehouse configured if rejects are expected
-5. Role permissions for BOM Master, Work Orders, and Production/Assembly Booking
+1. The kit and its parts exist in the product list
+2. The production warehouse is set up
+3. The parts are in stock, by purchase or transfer
+4. A warehouse for rejected kits exists, if you expect rejects
 
 ## Stage Summary
 
-| Stage | Module | Outcome |
-|-------|--------|---------|
-| BOM setup | BOM Master | ACTIVE recipe with standard material + operation cost |
-| Create WO | Work Orders | DRAFT work order with planned qty |
-| Approve WO | Work Orders | BOM snapshot frozen; production authorized |
-| Pick | Work Order picklist PDF | Components staged; shortages visible |
-| Book | Production/Assembly Booking | Components issued; FG received; ledger updated |
-| Close | Work Orders | Complete or short-close with history retained |
+| Stage | Result |
+|-------|--------|
+| Bill of materials | An active list of parts with standard cost |
+| Work order | A planned quantity with warehouse and dates |
+| Approval | The BOM version is fixed for this work order |
+| Pick list | Parts are collected and shortages are visible |
+| Kit booking | Parts leave stock and finished kits enter stock |
+| Close | Complete, or closed early with the history kept |
 
-## Boundary Notes
+## Good to Know
 
-- **Production BOM** = manufacturing recipe for FG kitting
-- **Project Bill of Materials** = sales/planning BOM on quotes and orders — different purpose
-- **Fabrication & Installation** = field/project execution after sales — not warehouse assembly
+- The production BOM is the recipe for a kit. The material list in a quotation or order is separate.
+- Fabrication and installation at the site come after the sale and are not part of this workflow.

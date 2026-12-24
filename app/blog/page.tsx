@@ -3,12 +3,12 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import BreadcrumbStructuredData from "../components/structured-data/BreadcrumbStructuredData";
 import { buildPageMetadata } from "../config/metadata";
-import { getAllBlogPosts } from "../lib/blog";
+import { formatBlogDate, getAllBlogPosts } from "../lib/blog";
 
 export const metadata = buildPageMetadata({
-  title: "Solar CRM Blog | Guides for Indian EPC Companies",
+  title: "Guides for Solar EPC Companies",
   description:
-    "Practical guides on Solar CRM, EPC software, lead management, quotations, and operations for Indian solar companies.",
+    "Step-by-step guides for Indian solar EPC teams: lead follow-up, site surveys, GST quotations, net metering, serial tracking, kit assembly and payment collection.",
   path: "/blog",
   keywords: [
     "solar CRM blog",
@@ -32,10 +32,10 @@ export default function BlogIndexPage() {
             Resources
           </p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#0d1b2e] mb-4">
-            Solar CRM Blog
+            Guides for Solar EPC Companies
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            Practical guides for Indian Solar EPC companies — CRM, operations, and growth without the tool chaos.
+            Checklists and formats you can use today, from the first call to the last payment.
           </p>
         </div>
       </section>
@@ -51,9 +51,11 @@ export default function BlogIndexPage() {
                 href={`/blog/${post.slug}`}
                 className="block border border-gray-200 rounded-xl p-5 hover:border-[#00823b]/40 hover:shadow-sm transition-all"
               >
-                <div className="flex flex-wrap items-center gap-3 text-xs text-gray-500 mb-2">
-                  <time dateTime={post.date}>{post.date}</time>
-                  <span>·</span>
+                <div className="flex flex-wrap items-center gap-3 text-xs text-gray-600 mb-2">
+                  <time dateTime={post.updated ?? post.date}>
+                    {formatBlogDate(post.updated ?? post.date)}
+                  </time>
+                  <span aria-hidden="true">·</span>
                   <span>{post.readingMinutes} min read</span>
                 </div>
                 <h2 className="text-xl font-bold text-[#0d1b2e] mb-2">{post.title}</h2>

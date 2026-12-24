@@ -60,7 +60,7 @@ export default function Header() {
         try {
           const element = document.querySelector(href);
           if (element) element.scrollIntoView({ behavior: "smooth", block: "start" });
-        } catch (error) {
+        } catch {
           console.warn("Invalid scroll target:", href);
         }
       } else {
@@ -105,6 +105,7 @@ export default function Header() {
                     <button
                       type="button"
                       onClick={() => setOpenDropdown(openDropdown === item.name ? null : item.name)}
+                      aria-expanded={openDropdown === item.name}
                       className={commonClass}
                     >
                       {item.name}
@@ -178,6 +179,7 @@ export default function Header() {
             </a>
             <button
               onClick={() => handleNavClick("#contact")}
+              data-cta="header-book-demo"
               className="px-5 py-2.5 bg-[#1b365d] hover:bg-[#142847] text-white rounded-lg font-semibold text-sm transition-all duration-200 shadow-sm hover:shadow-md hover:-translate-y-px"
             >
               {bookDemo}
@@ -187,6 +189,8 @@ export default function Header() {
           <button
             className="lg:hidden p-2 rounded-lg text-[#1b365d] hover:bg-gray-100 transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -260,6 +264,7 @@ export default function Header() {
               </a>
               <button
                 onClick={() => handleNavClick("#contact")}
+                data-cta="menu-book-demo"
                 className="w-full px-4 py-3 bg-[#1b365d] text-white rounded-lg font-semibold transition-all hover:bg-[#142847]"
               >
                 {bookDemo}

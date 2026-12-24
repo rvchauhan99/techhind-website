@@ -18,12 +18,12 @@ Handle after-sales support for installed projects — service tickets, warranty 
 3. Site visit and materials if needed
 4. Ticket closed; warranty claim if applicable
 
-## Screenshots
+## On Screen
 
-![Service dashboard](../assets/screenshots/service-dashboard.png){.hero}
+![Service dashboard with ticket counts](../../public/platform/service-dashboard.png)
 
-*Service operations KPIs and workload.*
+*Service workload at a glance.*
 
-![Ticket detail](../assets/screenshots/service-ticket-detail.png){.compact}
+![Service ticket with visit details, material request and payments](../../public/platform/solar-service-ticket.png)
 
-*Service ticket with customer, order, and resolution history.*
+*One ticket holds the visit, the material and the payment.*

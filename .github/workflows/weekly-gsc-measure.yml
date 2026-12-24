@@ -1,58 +1,42 @@
-name: Weekly GSC Measure
+name: Weekly Search Report
 
 on:
   schedule:
-    # Tuesday 10:00 IST = 04:30 UTC
-    - cron: "30 4 * * 2"
+    # Monday 10:00 IST = 04:30 UTC
+    - cron: "30 4 * * 1"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: weekly-gsc-measure
-  cancel-in-progress: false
+  group: weekly-search-report
 
 jobs:
   measure:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
+          cache: npm
 
-      - name: Run GSC / heuristic measure
-        id: report
+      - run: npm ci --no-audit --no-fund
+
+      - name: Check whether the repository is private
+        id: repo
         env:
-          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          GH_TOKEN: ${{ github.token }}
+        run: echo "private=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" >> "$GITHUB_OUTPUT"
+
+      # Fails when Search Console access is missing, so nobody reads made-up numbers.
+      - name: Read Google Search Console
+        env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
-        run: node scripts/gsc-weekly-report.mjs
-
-      - name: Commit report artifacts
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/seo-reports data/seo-rewrite-candidates.json || true
-          if git diff --cached --quiet; then
-            echo "No report changes"
-            exit 0
-          fi
-          git commit -m "chore(seo): weekly GSC measure report"
-          git push origin HEAD:${{ github.ref_name }}
-
-      - name: Summary
-        run: |
-          {
-            echo "## GSC weekly measure"
-            echo ""
-            echo "- Mode: \`${{ steps.report.outputs.mode }}\`"
-            echo "- Candidates: \`${{ steps.report.outputs.candidates }}\`"
-            echo "- Top rewrite slug: \`${{ steps.report.outputs.top_slug }}\`"
-            echo ""
-            echo "Without GSC secrets, heuristic age-based candidates are used."
-            echo "Set \`GSC_SERVICE_ACCOUNT_JSON\` + \`GSC_SITE_URL\` for real Search Console data."
-          } >> "$GITHUB_STEP_SUMMARY"
+          REPO_PRIVATE: ${{ steps.repo.outputs.private }}
+        run: npm run seo:gsc

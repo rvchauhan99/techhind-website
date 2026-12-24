@@ -4,6 +4,13 @@ import { Check, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { pricingFaqItems, pricingPlans, includedCapabilities } from "../data/pricingData";
 
+const cycleLabel: Record<number, string> = {
+  1: "month",
+  3: "3 months",
+  6: "6 months",
+  12: "year",
+};
+
 export default function Pricing() {
   const router = useRouter();
 
@@ -23,7 +30,7 @@ export default function Pricing() {
   };
 
   return (
-    <section className="pt-20 pb-24 bg-gradient-to-b from-[#f8fafc] via-white to-[#f8fafc] relative overflow-hidden">
+    <section className="pt-28 pb-24 bg-gradient-to-b from-[#f8fafc] via-white to-[#f8fafc] relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(0,130,59,0.08),transparent_50%)]"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
@@ -65,8 +72,8 @@ export default function Pricing() {
             >
               {plan.popular && (
                 <div className="absolute -top-5 left-1/2 transform -translate-x-1/2">
-                  <span className="bg-[#00823b] text-white px-5 py-2 rounded-full text-sm font-bold shadow-glow">
-                    Most Popular
+                  <span className="whitespace-nowrap bg-[#00823b] text-white px-5 py-2 rounded-full text-sm font-bold shadow-glow">
+                    Lowest Monthly Price
                   </span>
                 </div>
               )}
@@ -82,7 +89,7 @@ export default function Pricing() {
                 </div>
                 <div className="rounded-xl bg-[#1b365d]/5 border border-[#1b365d]/15 px-3 py-2 mb-3">
                   <p className="text-sm font-semibold text-[#1b365d]">
-                    Billed as {formatCurrency(plan.monthlyPrice * plan.cycleMonths)} every {plan.billingCycle}
+                    Billed as {formatCurrency(plan.monthlyPrice * plan.cycleMonths)} every {cycleLabel[plan.cycleMonths]}
                   </p>
                 </div>
                 <div className="inline-flex items-center rounded-full border border-[#00823b]/25 bg-[#00823b]/10 px-3 py-1">

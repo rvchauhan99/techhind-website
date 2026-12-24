@@ -2,67 +2,51 @@
 
 ## Business Purpose
 
-Plan and execute in-house assembly or kitting of **finished goods (FG)** from component materials at a production warehouse. The module covers BOM definition, work order planning, warehouse picking, component issue, finished-good receipt, cost roll-up, and management visibility — inside the TechHind Solar platform.
+Prepare kits in your own warehouse, such as inverter kits, junction boxes and pre-wired combiner units, and keep stock and cost correct while you do it.
 
-Typical use cases:
+This module is for work inside the warehouse. Fabrication and installation at the customer's site are covered in their own chapter.
 
-- Assembling inverter kits, junction boxes, or pre-wired combiner units from stocked components
-- Converting bulk or lot-tracked materials into serialized finished goods
-- Tracking material consumption, scrap, rejection, and production value for finance and operations
+## What You Can Do
 
-**Not this module:** Field fabrication boards and project installation (see Fabrication & Installation). Sales/project Bill of Materials used in quotations is a separate planning BOM.
+- Save a **bill of materials (BOM)** for each kit, with optional parts, expected scrap, and labour, machine and overhead cost
+- Keep **versions** of a BOM, so a change does not affect work orders that are already approved
+- Plan **work orders** with warehouse, quantity, priority and dates, and follow made, rejected and pending quantity
+- Print a **pick list** that shows required, issued, available and short quantity
+- Record finished kits in **one booking** that takes the parts out of stock and adds the kits
+- Record scrap with a reason, rejected kits and substitute parts
+- See which **serial numbers** went into each kit
+- Review open work orders, rejection rate, production value and shortages on a dashboard, and export to Excel
+
+## How It Works
+
+1. Save the bill of materials and make it active
+2. Create a work order and get it approved
+3. Print the pick list and collect the parts
+4. Book the finished kits, in one or more parts
+5. Complete the work order, or close it early with the reason
 
 ## Who Uses It
 
-| Role | Primary screens |
-|------|-----------------|
-| Production planner | BOM Master, Work Orders, Dashboard |
-| Warehouse / stores | Work Order picklist, Production/Assembly Booking |
-| Shop-floor operator | Production/Assembly Booking |
-| Finance / management | Dashboard KPIs, Work Order cost tabs, Excel exports |
+| Role | Use |
+|------|-----|
+| Production planner | Bills of materials, work orders, dashboard |
+| Store team | Pick lists and bookings |
+| Finance and management | Kit cost, production value, Excel exports |
 
-## Screens
+## How It Connects
 
-| Menu item | Route |
-|-----------|-------|
-| Production/Assembly Dashboard | `/production-dashboard` |
-| BOM Master | `/production-bom` |
-| Work Orders | `/production-orders` |
-| Production/Assembly Booking | `/production-bookings/new` |
-| Booking History | `/production-bookings` |
+| Module | Connection |
+|--------|------------|
+| Procurement & Inventory | Parts arrive by purchase or transfer, and finished kits return to stock |
+| B2B Trading | Finished kits can be sold and dispatched |
+| Service & Warranty | The serial number of a kit leads to the parts inside it |
 
-## Key Capabilities
+## On Screen
 
-- **Versioned BOM Master** — Components, optional lines, scrap %, operation costs (labour/machine/overhead/subcontract), standard cost roll-up; DRAFT → ACTIVE → INACTIVE lifecycle
-- **Work Orders** — Warehouse + FG + planned qty + priority + schedule; approve to freeze BOM snapshot; track produced / rejected / pending
-- **Shortage-aware picklists** — Branded PDF with required / issued / outstanding / on-hand / shortage flags
-- **Atomic booking** — One post issues components and receives good FG (and optional rejects); inventory ledger and WAC updated
-- **Shop-floor variance** — System backflush for consumed qty; editable scrap + reason; rejection warehouse; component substitutes
-- **Serial genealogy** — Capture component + FG serials; trace FG → booking → consumed serials
-- **Ops dashboard** — Open WOs, rejection rate, production value, shortage count, overdue, analytics, Excel export
-- **Documents** — Work Order PDF, Picklist PDF, multi-sheet Excel
+![Bill of materials screen with kit and version](../../public/platform/solar-bill-of-materials.png)
 
-## Core Workflow
+*Bill of materials for a kit.*
 
-```
-BOM ACTIVE → Work Order DRAFT → Approve (BOM snapshot frozen)
-  → Print Picklist → Post Booking(s) → Stock & cost update
-  → Complete or Short Close
-```
+![Stock dashboard with quantity and value by warehouse](../../public/platform/solar-stock-dashboard.png)
 
-## How It Fits the Platform
-
-| Adjacent module | Relationship |
-|-----------------|--------------|
-| Procurement & inventory | Components arrive via PO inward / transfer; production consumes them and returns FG to stock |
-| Product Master / serials | FG and components must exist; serial rules enforced at booking |
-| B2B / sales orders | Soft demand reference optional; FG stock then feeds dispatch and sales |
-| Fabrication & installation | Field/project execution after sales — not warehouse kitting |
-
-## Differentiators
-
-- Manufacturing inside the solar CRM — same tenants, warehouses, serials, users, and branded PDFs
-- Approval-gated BOM snapshot — recipe changes do not rewrite open work
-- Atomic booking — no spreadsheet reconciliation between issue and FG receipt
-- Shortage-aware picking before post
-- Serial genealogy for warranty and quality traceability
+*Stock by warehouse, including finished kits.*

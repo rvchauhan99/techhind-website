@@ -19,16 +19,12 @@ Create formal commercial proposals from qualified inquiries — with pricing, te
 4. Share PDF with customer
 5. Convert to order on acceptance
 
-## Screenshots
+## On Screen
 
-![Quotation form](../assets/screenshots/quotation-add-form.png){.hero}
+![Quotation form with customer, project and panel details](../../public/platform/solar-quotation-form.png)
 
-*Quotation builder with technical and commercial sections.*
+*Quotation form with technical and price details.*
 
-![Quotation PDF](../assets/screenshots/quotation-pdf-preview.png){.hero}
+![List of quotations that wait for manager approval](../../public/platform/solar-quotation-approval.png)
 
-*Inline PDF preview of the approved quotation.*
-
-![Manager approval](../assets/screenshots/quotation-manager-approval.png){.compact}
-
-*Manager approval queue with quotation detail sidebar.*
+*Quotations that wait for a manager.*

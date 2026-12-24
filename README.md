@@ -123,21 +123,17 @@ This Next.js application can be deployed to:
 - **Netlify**: Use the Next.js build preset
 - **Any Node.js hosting**: Build and deploy the production build
 
-### Weekly SEO blog (full auto)
+### Search and content
 
-See [docs/RANK-LOOP.md](docs/RANK-LOOP.md) for the full Rank loop (Ship → Measure → Improve → AEO).
-
-GitHub Actions:
-- **Weekly SEO Blog** — Monday — 1 new post
-- **Weekly GSC Measure** — Tuesday — GSC/heuristic report
-- **Weekly SEO Rewrite** — Wednesday — 1 rewrite
-- **Monthly AEO Refresh** — 1st — `llms.txt` refresh
+Two GitHub Actions run each week. One reports the Google Search numbers, the other writes one guide or page improvement and opens a pull request. Nothing goes live until you merge it. Setup and rules: [docs/RANK-LOOP.md](docs/RANK-LOOP.md).
 
 ```bash
-npm run seo:gsc
-npm run seo:rewrite:dry
-npm run seo:aeo
+npm run seo:gate   # check guides, page copy and LinkedIn texts
+npm run seo:gsc    # Google Search report (needs GSC_SERVICE_ACCOUNT_JSON)
+npm run seo:task   # show the next content task
 ```
+
+Customer names and usage numbers: [content/proof/README.md](content/proof/README.md).
 
 ## Technologies Used
 

@@ -19,16 +19,12 @@ Track sales opportunities from first contact through site assessment and qualifi
 3. Attach supporting documents
 4. Generate quotation when customer is ready
 
-## Screenshots
+## On Screen
 
-![Inquiry kanban](../assets/screenshots/inquiry-kanban.png){.hero}
+![New inquiry form with project and customer details](../../public/platform/solar-inquiry-form.png)
 
-*Stage-based inquiry pipeline.*
+*New inquiry with scheme, capacity, DISCOM and customer details.*
 
-![Inquiry form](../assets/screenshots/inquiry-add-form.png){.compact}
+![List of site visits with status](../../public/platform/solar-site-visit-list.png)
 
-*New inquiry capture form with customer and project fields.*
-
-![Inquiry detail](../assets/screenshots/inquiry-detail.png){.compact}
-
-*Inquiry hub with tabs for follow-ups, site visits, and documents.*
+*Site visits with date and status.*

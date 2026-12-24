@@ -12,7 +12,7 @@ export const pricingPlans = [
     monthlyPrice: 14999,
     cycleMonths: 1,
     userLimit: "Up to 200 users",
-    description: "Best for teams that prefer maximum billing flexibility.",
+    description: "Pay month by month and stop when you want.",
     features: [
       ...includedCapabilities,
       "Lead-to-project lifecycle management",
@@ -31,7 +31,7 @@ export const pricingPlans = [
     monthlyPrice: 14499,
     cycleMonths: 3,
     userLimit: "Up to 200 users",
-    description: "Balanced pricing for teams planning a quarter ahead.",
+    description: "A lower monthly cost, billed every three months.",
     features: [
       ...includedCapabilities,
       "Lead-to-project lifecycle management",
@@ -50,7 +50,7 @@ export const pricingPlans = [
     monthlyPrice: 13999,
     cycleMonths: 6,
     userLimit: "Up to 200 users",
-    description: "Lower monthly cost with stronger half-year commitment.",
+    description: "A lower monthly cost, billed every six months.",
     features: [
       ...includedCapabilities,
       "Lead-to-project lifecycle management",
@@ -69,7 +69,7 @@ export const pricingPlans = [
     monthlyPrice: 12999,
     cycleMonths: 12,
     userLimit: "Up to 200 users",
-    description: "Best value plan for long-term growth and planning.",
+    description: "The lowest monthly cost, for teams ready to commit for a year.",
     features: [
       ...includedCapabilities,
       "Lead-to-project lifecycle management",

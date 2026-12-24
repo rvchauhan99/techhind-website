@@ -16,9 +16,3 @@ Automate sales partner and channel incentive tracking — from accrual through m
 2. Finance batches unsettled entries
 3. Manager approves in review drawer
 4. Payout recorded and archived
-
-## Screenshot
-
-![Commission review drawer](../assets/screenshots/commission-review-drawer.png){.hero}
-
-*Settlement approval drawer with order-level commission detail.*

@@ -1,28 +1,29 @@
-Google Search Console — URL Inspection list for techhind.in
-===========================================================
+Search Console: URL Inspection list for techhind.in
+===================================================
 
-Paste each URL into GSC → URL Inspection → Request indexing
+Paste each address into URL Inspection and select "Request indexing".
+Google allows about 10 a day, so start at the top.
 
-https://techhind.in/
-https://techhind.in/pricing
-https://techhind.in/features
 https://techhind.in/solar-crm
 https://techhind.in/solar-epc-software
-https://techhind.in/solar-crm-vs-zoho
-https://techhind.in/blog
-https://techhind.in/blog/complete-solar-crm-india
-https://techhind.in/blog/solar-epc-software-india
+https://techhind.in/
 https://techhind.in/blog/solar-crm-for-epc-companies-checklist
+https://techhind.in/blog/solar-inventory-software-epc
 https://techhind.in/blog/solar-lead-management-software
+https://techhind.in/blog/solar-payment-tracking-software
+https://techhind.in/blog/solar-production-assembly-software
+https://techhind.in/blog/solar-project-management-software-india
+https://techhind.in/blog/solar-quotation-software-india
+https://techhind.in/blog/solar-site-survey-software-india
+https://techhind.in/pricing
+https://techhind.in/features
 https://techhind.in/features/solar-lead-management
 https://techhind.in/features/solar-quotation-software
 https://techhind.in/features/solar-order-management
 https://techhind.in/features/solar-inventory-software
+https://techhind.in/features/solar-production-assembly
 https://techhind.in/features/b2b-solar-trading
 https://techhind.in/features/solar-payment-tracking
 https://techhind.in/features/solar-service-warranty
-https://techhind.in/privacy-policy
-https://techhind.in/terms-conditions
-https://techhind.in/data-deletion
-
-For each URL confirm: Google-selected canonical = https://techhind.in/...
+https://techhind.in/solar-crm-vs-zoho
+https://techhind.in/blog

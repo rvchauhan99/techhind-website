@@ -14,15 +14,15 @@ Run after every production deploy:
 2. Google Search Console — Sitemap
    - Indexing → Sitemaps → https://techhind.in/sitemap.xml
    - Status: Success
-   - Confirm new pillar + blog URLs appear (count grows beyond the old ~13)
+   - Confirm that it lists the 8 guides and none of the removed posts
 
 3. GSC URL Inspection (use scripts/gsc-url-inspection-list.txt)
    - Priority: /solar-crm, /solar-epc-software, /blog, new blog posts
-   - Then /features and all 7 /features/* pages
+   - Then /features and all 8 /features/* pages
    - Confirm canonical = https://techhind.in/... (not www)
 
 4. Rich Results Test
-   - https://techhind.in/ → Organization, SoftwareApplication, FAQPage, HowTo
+   - https://techhind.in/ → Organization, SoftwareApplication, FAQPage
    - https://techhind.in/pricing → Product/Offer, FAQPage
    - https://search.google.com/test/rich-results
 
@@ -43,6 +43,6 @@ Run after every production deploy:
    - GSC email alerts enabled
 
 8. Re-benchmark (4–8 weeks)
-   - GSC Performance vs baseline (128 impressions / 27 clicks)
-   - Queries: "crm price in india", "solar CRM pricing India"
+   - Run npm run seo:gsc and compare with the report from before the deploy
+   - Queries: "solar crm", "solar crm software", "solar epc software"
    - AI spot checks per scripts/aeo-manual-tests.txt

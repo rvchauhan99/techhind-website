@@ -7,7 +7,7 @@ import { buildPageMetadata } from "../config/metadata";
 import { platformFeatures } from "../data/platformFeatures";
 
 export const metadata = buildPageMetadata({
-  title: "Solar CRM Features | Complete Solar Management System",
+  title: "Solar CRM Features and Modules",
   description:
     "Explore techHind Solar CRM features — lead management, Meta ads, quotations, orders, inventory, B2B trading, payments, and service warranty for Indian EPC companies.",
   path: "/features",
@@ -49,7 +49,7 @@ export default function FeaturesHubPage() {
                 <h2 className="text-xl font-bold text-[#0d1b2e] mb-3 group-hover:text-[#00823b] transition-colors">
                   {feature.title}
                 </h2>
-                <p className="text-gray-500 text-sm leading-relaxed mb-4">{feature.summary}</p>
+                <p className="text-gray-600 text-sm leading-relaxed mb-4">{feature.summary}</p>
                 <span className="text-[#00823b] text-sm font-semibold group-hover:underline">
                   Learn more →
                 </span>

@@ -1,7 +1,7 @@
 import { siteData } from "../../data/siteData";
 import { SITE_URL } from "../../config/siteUrl";
 import { pricingPlans } from "../../data/pricingData";
-import { platformWorkflow } from "../../data/platformHandbook";
+import { platformDifferentiators } from "../../data/platformHandbook";
 import JsonLd from "./JsonLd";
 
 function buildFaqSchema(items: ReadonlyArray<{ question: string; answer: string }>) {
@@ -20,7 +20,7 @@ function buildFaqSchema(items: ReadonlyArray<{ question: string; answer: string 
 }
 
 export default function HomeStructuredData() {
-  const { company, seo, faq, whyTechHind } = siteData;
+  const { company, seo, faq } = siteData;
   const priceValidUntil = `${new Date().getFullYear()}-12-31`;
   const lowestPrice = Math.min(...pricingPlans.map((plan) => plan.monthlyPrice));
   const highestPrice = Math.max(...pricingPlans.map((plan) => plan.monthlyPrice));
@@ -33,7 +33,7 @@ export default function HomeStructuredData() {
     operatingSystem: "Web",
     description: seo.description,
     url: SITE_URL,
-    featureList: whyTechHind.features,
+    featureList: platformDifferentiators,
     offers: {
       "@type": "AggregateOffer",
       lowPrice: lowestPrice,
@@ -50,24 +50,10 @@ export default function HomeStructuredData() {
     },
   };
 
-  const howToSchema = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: "Solar project lifecycle in techHind Solar CRM",
-    description: platformWorkflow.subtitle,
-    step: platformWorkflow.steps.map((step, index) => ({
-      "@type": "HowToStep",
-      position: index + 1,
-      name: step.title,
-      text: `${step.module}: ${step.description}`,
-    })),
-  };
-
   return (
     <>
       <JsonLd data={softwareSchema} />
       <JsonLd data={buildFaqSchema(faq.items)} />
-      <JsonLd data={howToSchema} />
     </>
   );
 }

@@ -6,6 +6,10 @@ type PageMetadataInput = {
   description: string;
   path: string;
   keywords?: string[];
+  /** Use the title as it is, without " | techHind" at the end. */
+  exactTitle?: boolean;
+  /** Dates for blog guides. The share image then comes from opengraph-image.tsx. */
+  article?: { publishedTime: string; modifiedTime?: string };
 };
 
 const ogImage = siteData.seo.ogImage;
@@ -15,9 +19,13 @@ export function buildPageMetadata({
   description,
   path,
   keywords,
+  exactTitle,
+  article,
 }: PageMetadataInput): Metadata {
+  const images = [{ url: ogImage, width: 1200, height: 630, alt: title }];
+
   return {
-    title,
+    title: exactTitle ? { absolute: title } : title,
     description,
     ...(keywords ? { keywords } : {}),
     alternates: {
@@ -27,23 +35,15 @@ export function buildPageMetadata({
       title,
       description,
       url: path,
-      type: "website",
       locale: "en_IN",
       siteName: siteData.company.name,
-      images: [
-        {
-          url: ogImage,
-          width: 1200,
-          height: 630,
-          alt: title,
-        },
-      ],
+      ...(article ? { type: "article", ...article } : { type: "website", images }),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [ogImage],
+      ...(article ? {} : { images: [ogImage] }),
     },
   };
 }

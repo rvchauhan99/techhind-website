@@ -13,10 +13,10 @@ export default function FAQ() {
   };
 
   return (
-    <section id="faq" className="scroll-mt-24 py-24 bg-gradient-to-b from-white via-slate-50/40 to-white relative overflow-hidden">
+    <section id="faq" className="scroll-mt-24 py-14 sm:py-24 bg-gradient-to-b from-white via-slate-50/40 to-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(27,54,93,0.06),transparent_60%)]" />
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1b365d]/10 border border-[#1b365d]/20 mb-6">
             <HelpCircle className="h-4 w-4 text-[#1b365d]" />
             <span className="text-sm font-bold text-[#1b365d]">Got Questions?</span>
@@ -92,16 +92,12 @@ export default function FAQ() {
               <p className="font-bold text-slate-800 text-lg">Still have questions?</p>
               <p className="text-gray-500 text-sm">Our team is happy to help. Reach out anytime.</p>
             </div>
-            <button
-              type="button"
-              onClick={() => {
-                const element = document.querySelector("#contact");
-                if (element) element.scrollIntoView({ behavior: "smooth" });
-              }}
+            <a
+              href="#contact"
               className="px-6 py-3 bg-[#00823b] hover:bg-[#00662e] text-white rounded-xl font-bold hover:shadow-glow transition-all duration-200 transform hover:scale-105 whitespace-nowrap"
             >
               Contact Us →
-            </button>
+            </a>
           </div>
         </div>
       </div>

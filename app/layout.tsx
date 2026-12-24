@@ -4,6 +4,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { SITE_URL } from "./config/siteUrl";
 import { rootMetadata } from "./config/metadata";
+import ClickTracking from "./components/ClickTracking";
 import GlobalStructuredData from "./components/structured-data/GlobalStructuredData";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -30,6 +31,7 @@ export default function RootLayout({
         {children}
         {gaId ? (
           <>
+            <ClickTracking />
             <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
               strategy="afterInteractive"

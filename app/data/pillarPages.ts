@@ -5,22 +5,31 @@ export type PillarFaq = { question: string; answer: string };
 export type PillarPage = {
   slug: string;
   path: string;
+  /** Shown in Google as "<metaTitle> | techHind". Keep it under 50 characters. */
   metaTitle: string;
   metaDescription: string;
   keywords: string[];
   eyebrow: string;
   h1: string;
   intro: string;
+  /** Short, direct answer to "what is this?" near the top of the page. */
+  definition?: { title: string; paragraphs: string[] };
   problemTitle: string;
   problemBody: string;
   problemPoints: string[];
   workflowTitle: string;
   workflowSteps: { title: string; body: string }[];
+  screenshots?: { title: string; items: { src: string; alt: string; caption: string }[] };
+  roles?: { title: string; items: { role: string; body: string }[] };
   modulesTitle: string;
   modules: { title: string; body: string; href: string }[];
   comparisonTitle: string;
   comparisonIntro: string;
-  comparisonRows: { capability: string; techhind: string; generic: string }[];
+  /** Column heading for `generic`. */
+  comparisonLabel: string;
+  comparisonRows: { capability: string; techhind: string; generic: string; sheets?: string }[];
+  showPricing?: boolean;
+  guides?: { title: string; href: string }[];
   faqs: PillarFaq[];
   ctaTitle: string;
   ctaBody: string;
@@ -29,298 +38,428 @@ export type PillarPage = {
 export const solarCrmPillar: PillarPage = {
   slug: "solar-crm",
   path: "/solar-crm",
-  metaTitle: "Solar CRM for EPC Companies in India | techHind",
+  metaTitle: "Solar CRM Software for EPC Companies in India",
   metaDescription:
-    "Solar CRM built for Indian EPC companies — leads, site visits, GST quotations, orders, inventory, B2B dealers, payments, and AMC in one Solar Management System.",
+    "Solar CRM software for Indian EPC companies: leads, site surveys, GST quotations, orders, serial stock, net meter, payments and service. From ₹12,999 a month.",
   keywords: [
     "solar CRM",
+    "solar CRM software",
+    "CRM for solar business",
     "solar CRM India",
-    "solar CRM for EPC companies",
-    "CRM for solar EPC",
-    "solar management system India",
+    "solar CRM system",
   ],
-  eyebrow: "Solar CRM · India",
-  h1: "Solar CRM for EPC Companies in India",
+  eyebrow: "Solar CRM software",
+  h1: "Solar CRM Software for EPC Companies in India",
   intro:
-    "techHind is a Solar CRM and complete Solar Management System built exclusively for Indian Solar EPC companies. Run leads, site visits, GST quotations, orders, serialized inventory, in-house kit assembly, B2B dealer trading, payments, and after-sales — in one cloud platform designed for residential and commercial solar.",
-  problemTitle: "Why Solar EPCs Outgrow Excel, WhatsApp, and Generic CRM",
+    "techHind keeps every solar job on one record, from the first enquiry to the net meter, the last payment and the service call three years later. Your sales, site, warehouse and accounts teams all work from it.",
+  definition: {
+    title: "What is a solar CRM?",
+    paragraphs: [
+      "A solar CRM is customer management software made for companies that sell and install solar systems. Like any CRM, it stores leads, calls and quotations. The difference is what it knows about solar: the DISCOM, the sanctioned load, the roof, the panel serial numbers, the net meter and the subsidy.",
+      "This matters because a solar sale does not end when the customer says yes. Material has to be bought, delivered and installed. Papers go to the DISCOM. Money comes in parts. If your CRM stops at the deal, all of this goes back to Excel and WhatsApp.",
+      "techHind covers both halves. That is why we also call it a solar management system.",
+    ],
+  },
+  problemTitle: "Signs that Excel and WhatsApp are no longer enough",
   problemBody:
-    "When rooftop volume rises under schemes like PM Surya Ghar, the bottleneck is execution — not just more leads. Teams lose follow-ups in WhatsApp, quotes live in spreadsheets, stock and serials drift, and finance cannot see outstanding cleanly.",
+    "Most solar companies start with a spreadsheet and a WhatsApp group, and that works for a while. These are the usual signs that you have outgrown them.",
   problemPoints: [
-    "Leads from Meta ads, dealers, and walk-ins scatter across tools",
-    "Site survey → quotation → order handoffs break without a solar pipeline",
-    "Panels and inverters need serial tracking generic CRMs do not offer",
-    "Kit assembly and finished-good stock stay in spreadsheets outside the CRM",
-    "DISCOM, subsidy, and document checklists do not fit Zoho/HubSpot out of the box",
-    "Multi-branch EPC teams need role-based access and one source of truth",
+    "Two people call the same lead, or nobody does",
+    "Survey photos are lost in a chat with twenty other customers",
+    "The installer finds out on site that material is missing",
+    "A customer asks about warranty and nobody can find the serial number",
+    "A file is stuck at the DISCOM and no one noticed for two weeks",
+    "It takes hours to work out who still has to pay",
   ],
-  workflowTitle: "Solar CRM Workflow Built for Indian EPC",
+  workflowTitle: "How a solar job moves through techHind",
   workflowSteps: [
     {
-      title: "Leads & inquiries",
-      body: "Capture Meta Lead Ads and marketing leads, assign owners, and convert to qualified inquiries with capacity, location, and DISCOM context.",
+      title: "Lead and inquiry",
+      body: "Leads come in from Facebook and Instagram forms, Excel files, dealers or a phone call. Each one gets an owner, a call history and a next date. A good lead becomes an inquiry with capacity, location and DISCOM.",
     },
     {
-      title: "Site visit & quotation",
-      body: "Schedule surveys, build GST-ready solar quotations with approval, and send branded PDFs customers actually understand.",
+      title: "Site visit and survey",
+      body: "The engineer records roof type, area, shade, cable route and photos from the phone. The design and sales teams see the same record.",
     },
     {
-      title: "Order → delivery → install",
-      body: "Confirm orders, reserve stock, track fabrication/installation with serial capture, and issue delivery challans.",
+      title: "Quotation with GST",
+      body: "The quotation is made from the inquiry, with make, model, warranty, GST and subsidy shown separately. A manager can approve it before the PDF goes to the customer.",
     },
     {
-      title: "Payments, B2B & AMC",
-      body: "Track outstanding balances, run dealer quotes/shipments/invoices, and manage service tickets and warranty after commissioning.",
+      title: "Order, stock and delivery",
+      body: "The accepted quotation becomes the order. Stock is reserved, purchase orders cover what is missing, and a delivery challan records the serial numbers that leave the warehouse.",
+    },
+    {
+      title: "Installation, net meter and subsidy",
+      body: "Fabrication and installation are tracked with photos and approval. Then the order moves through net meter application, installation, subsidy claim and payment of the subsidy.",
+    },
+    {
+      title: "Payments and service",
+      body: "Every receipt, balance and follow-up stays on the order. Later, a service ticket or warranty claim opens the same record, including the serial numbers on that roof.",
     },
   ],
-  modulesTitle: "What You Get in techHind Solar CRM",
+  screenshots: {
+    title: "See the software",
+    items: [
+      {
+        src: "/platform/solar-order-stages.png",
+        alt: "Solar CRM order screen with eleven stages from estimate to subsidy disbursed",
+        caption: "Each order shows what is done, what is current and what is pending.",
+      },
+      {
+        src: "/platform/solar-lead-follow-up-log.png",
+        alt: "Solar CRM lead screen with call form and call history",
+        caption: "Every call is saved with an outcome and the next follow-up date.",
+      },
+      {
+        src: "/platform/solar-serial-inventory-report.png",
+        alt: "Solar CRM serial number report for panels and inverters",
+        caption: "Panels and inverters are tracked by serial number, warehouse and order.",
+      },
+    ],
+  },
+  roles: {
+    title: "What each person in your company gets",
+    items: [
+      { role: "Owner", body: "Orders by stage, installed kW, stock value and total outstanding on one dashboard." },
+      { role: "Sales", body: "A daily follow-up list, quick quotations and the status of every customer they sold to." },
+      { role: "Site engineer", body: "Assigned visits and installations on the phone, with photos and serial number scanning." },
+      { role: "Store", body: "Goods receipt, stock by warehouse, transfers and delivery challans." },
+      { role: "Accounts", body: "Receipts, payment approval, and dues split by direct payment, loan and PDC." },
+      { role: "Service", body: "Tickets, warranty claims and the full history of the installed system." },
+    ],
+  },
+  modulesTitle: "Modules included in every plan",
   modules: [
     {
       title: "Lead management",
-      body: "Kanban pipelines, Meta Lead Ads sync, bulk import, and follow-up discipline.",
+      body: "Lead board, Meta lead forms, Excel import and follow-ups.",
       href: "/features/solar-lead-management",
     },
     {
-      title: "Quotations & orders",
-      body: "GST quotations, approvals, PDF proposals, and full order lifecycle.",
+      title: "Quotations",
+      body: "GST quotations with templates, approval and PDF.",
       href: "/features/solar-quotation-software",
     },
     {
-      title: "Inventory & serials",
-      body: "PO, inward, warehouses, and serialized panels/inverters.",
+      title: "Orders and installation",
+      body: "Eleven project stages, documents, photos and delivery challans.",
+      href: "/features/solar-order-management",
+    },
+    {
+      title: "Inventory and serial numbers",
+      body: "Purchase orders, goods receipt, warehouses and serial tracking.",
       href: "/features/solar-inventory-software",
     },
     {
-      title: "Production / Assembly",
-      body: "Versioned BOMs, work orders, picklists, and kit assembly booking into finished-good stock.",
+      title: "Production and kit assembly",
+      body: "Bill of materials, work orders and pick lists for your own kits.",
       href: "/features/solar-production-assembly",
     },
     {
-      title: "B2B trading",
-      body: "Dealer quotes, orders, shipments, invoices, and outstanding.",
+      title: "Dealer sales (B2B)",
+      body: "Dealer quotes, orders, shipments, invoices and dues.",
       href: "/features/b2b-solar-trading",
     },
     {
       title: "Payments",
-      body: "Receipts, outstanding tracking, audits, and follow-up reminders.",
+      body: "Receipts, approval, outstanding and payment follow-ups.",
       href: "/features/solar-payment-tracking",
     },
     {
-      title: "Service & warranty",
-      body: "After-sales tickets, warranty claims, and spare parts with traceability.",
+      title: "Service and warranty",
+      body: "Tickets, warranty claims and spare parts linked to serial numbers.",
       href: "/features/solar-service-warranty",
     },
   ],
-  comparisonTitle: "Solar CRM vs Generic CRM",
+  comparisonTitle: "Solar CRM, general CRM or spreadsheet?",
   comparisonIntro:
-    "Generic CRMs manage contacts and pipelines. A Solar CRM must also understand EPC execution — stock, serials, kit assembly, GST solar quotes, dealer trading, and India-first field workflows.",
+    "All three can work, depending on your size. A general CRM can be extended with setup work and add-ons, so ask each vendor to show these steps with your own job.",
+  comparisonLabel: "General CRM",
   comparisonRows: [
     {
-      capability: "Solar lead → install pipeline",
-      techhind: "Native stages",
-      generic: "Custom fields only",
-    },
-    {
-      capability: "GST solar quotations + PDF",
-      techhind: "Built-in",
-      generic: "Templates / add-ons",
-    },
-    {
-      capability: "Panel / inverter serial tracking",
-      techhind: "Built-in inventory",
-      generic: "Not available",
-    },
-    {
-      capability: "In-house kit assembly / BOM",
-      techhind: "Production module",
-      generic: "Spreadsheet / separate MES",
-    },
-    {
-      capability: "B2B dealer orders & invoices",
+      capability: "Leads and follow-ups",
       techhind: "Included",
-      generic: "Separate ERP usually",
+      generic: "Included",
+      sheets: "By hand",
     },
     {
-      capability: "India DISCOM / subsidy-aware ops context",
-      techhind: "Designed for EPC teams",
-      generic: "Bolt-on configuration",
+      capability: "Leads from Meta forms",
+      techhind: "Included",
+      generic: "Often available",
+      sheets: "Download and copy",
     },
+    {
+      capability: "Site survey with photos",
+      techhind: "Included",
+      generic: "Form add-on",
+      sheets: "WhatsApp photos",
+    },
+    {
+      capability: "GST quotation with subsidy line",
+      techhind: "Included",
+      generic: "Template or add-on",
+      sheets: "Excel or Word file",
+    },
+    {
+      capability: "Net meter and subsidy stages",
+      techhind: "Included",
+      generic: "You build them",
+      sheets: "Extra columns",
+    },
+    {
+      capability: "Panel and inverter serial numbers",
+      techhind: "Included",
+      generic: "Separate inventory app",
+      sheets: "Possible for one warehouse",
+    },
+    {
+      capability: "Kit assembly with BOM",
+      techhind: "Included",
+      generic: "Separate software",
+      sheets: "By hand",
+    },
+    {
+      capability: "Dealer orders and invoices",
+      techhind: "Included",
+      generic: "Separate app or ERP",
+      sheets: "Separate files",
+    },
+    {
+      capability: "Outstanding by loan, PDC and direct",
+      techhind: "Included",
+      generic: "Custom reports",
+      sheets: "By hand",
+    },
+    {
+      capability: "Best for",
+      techhind: "Companies that sell and install",
+      generic: "Companies that only sell",
+      sheets: "A few jobs a month",
+    },
+  ],
+  showPricing: true,
+  guides: [
+    { title: "How to choose a solar CRM: a checklist", href: "/blog/solar-crm-for-epc-companies-checklist" },
+    { title: "How to follow up Meta and WhatsApp leads", href: "/blog/solar-lead-management-software" },
+    { title: "Solar quotation format with GST", href: "/blog/solar-quotation-software-india" },
+    { title: "Project stages from order to net meter", href: "/blog/solar-project-management-software-india" },
   ],
   faqs: [
     {
-      question: "What is a Solar CRM?",
+      question: "What does solar CRM software do that a general CRM does not?",
       answer:
-        "A Solar CRM is software built for solar sales and delivery — not only contacts. techHind combines CRM with EPC operations: inquiries, site visits, quotations, orders, inventory, payments, B2B dealers, and after-sales in one system.",
+        "It already has the fields and steps of a solar project: DISCOM, sanctioned load, roof survey, panel serial numbers, delivery challans, net meter and subsidy. In a general CRM you add these yourself or buy other apps for them.",
     },
     {
-      question: "Is techHind only a CRM or a full Solar Management System?",
+      question: "How much does solar CRM software cost in India?",
       answer:
-        "techHind is marketed as Solar CRM and operates as a complete Solar Management System for Indian EPC companies — covering pre-sales through installation, stock, finance visibility, and service.",
+        "techHind costs ₹12,999 per month plus tax on the yearly plan and ₹14,999 per month plus tax on the monthly plan. Every plan includes all modules and up to 200 users.",
     },
     {
-      question: "Who is techHind Solar CRM for?",
+      question: "Is it suitable for a small solar business?",
       answer:
-        "Indian Solar EPC companies, distributors, and integrators running residential and commercial projects who need one platform for sales, warehouse, finance, and field teams.",
+        "Yes, if you sell and install regularly and more than one person works on each job. If you complete only a few jobs a month, a good spreadsheet may be enough for now. Our checklist explains how to decide.",
     },
     {
-      question: "Does techHind support a free trial?",
+      question: "Can we move our data from Excel or another CRM?",
       answer:
-        "Yes. techHind offers a 14-day free trial with no payment required. You can book a demo or start from the pricing page.",
+        "Yes. We help you import customers, open orders and stock when you start. Clean lists with one row for each customer make this faster.",
     },
     {
-      question: "How is pricing structured for Solar CRM in India?",
+      question: "Does it have a mobile app?",
       answer:
-        "Plans start from ₹12,999/month on the yearly plan (₹14,999 monthly), including core modules and up to 200 users. See current details on the pricing page.",
+        "Yes. Sales and site teams can use the mobile app for leads, surveys, photos, serial numbers and stage updates. It needs an internet connection for most work.",
+    },
+    {
+      question: "Does it replace Tally?",
+      answer:
+        "No. techHind tracks customer payments, purchases and dealer invoices, but it is not accounting software. Most companies keep Tally or their CA's system for the books.",
+    },
+    {
+      question: "Can I try it before buying?",
+      answer:
+        "Yes. You can open the live demo now, or start a 14-day free trial. No credit card is needed.",
     },
   ],
-  ctaTitle: "See Solar CRM working on your EPC workflow",
+  ctaTitle: "Try it with one of your own jobs",
   ctaBody:
-    "Book a 10-minute demo or start a 14-day free trial. Replace WhatsApp chaos with one India-first Solar CRM.",
+    "Bring one finished job to the demo. We will enter it together, from the lead to the last payment, and you can judge for yourself.",
 };
 
 export const solarEpcSoftwarePillar: PillarPage = {
   slug: "solar-epc-software",
   path: "/solar-epc-software",
-  metaTitle: "Solar EPC Software India | Complete Solar Management System",
+  metaTitle: "Solar EPC Software for Indian Installers",
   metaDescription:
-    "Solar EPC software for Indian installers — project lifecycle, inventory, B2B trading, payments, and after-sales. techHind Solar Management System.",
+    "Solar EPC software to run projects after the sale: planning, purchase, stock with serial numbers, installation, net meter, dealer sales and payments in one system.",
   keywords: [
     "solar EPC software",
     "solar EPC software India",
-    "solar project management software India",
+    "solar project management software",
     "solar installer software",
-    "solar management system",
   ],
-  eyebrow: "Solar EPC Software · India",
+  eyebrow: "Solar EPC software",
   h1: "Solar EPC Software for Indian Installers",
   intro:
-    "techHind is solar EPC software that connects sales and operations. Manage the full project lifecycle — from marketing lead to installation, serialized stock, in-house kit assembly, dealer trading, outstanding payments, and service — without stitching Zoho + Excel + WhatsApp.",
-  problemTitle: "EPC Software Must Match How Solar Companies Actually Work",
+    "Selling the project is one part of the work. techHind helps you deliver it: plan the job, buy the material, send it to the right site, install it, finish the net meter file and collect the money.",
+  definition: {
+    title: "What is solar EPC software?",
+    paragraphs: [
+      "EPC means engineering, procurement and construction. Solar EPC software manages these three parts for a solar company: the design and survey details, the purchase and stock of material, and the work at the site, along with the documents and payments for each project.",
+      "It is different from design software, which draws the layout and estimates generation. You can keep using your design tool and attach its output to the project in techHind.",
+    ],
+  },
+  problemTitle: "Where projects lose time and money",
   problemBody:
-    "Install capacity is rising across India. EPCs that win are the ones that process surveys, quotes, procurement, installs, and documents faster — with fewer dropped balls between office and field.",
+    "The roof work itself is often the quickest part. The delays happen between teams, when one person is waiting for something that another person does not know about.",
   problemPoints: [
-    "Project stages are solar-specific — not generic task boards",
-    "Procurement and warehouse must sync with confirmed orders",
-    "In-house kit assembly needs BOMs and work orders tied to the same stock",
-    "Field teams need serial capture and clear work queues",
-    "Finance needs outstanding and document audit on every project",
-    "Dealer / distributor lines often sit beside retail EPC work",
+    "The team is ready, but the structure or inverter is not in stock",
+    "Material goes to the wrong site and no one can trace it",
+    "Purchase orders are placed without checking what is already reserved",
+    "The net meter file waits for one missing document",
+    "Finished projects still have a balance that nobody follows up",
+    "Dealer orders and project orders use the same stock without a clear split",
   ],
-  workflowTitle: "From Lead to Commissioning in One System",
+  workflowTitle: "Run the project in four parts",
   workflowSteps: [
     {
-      title: "Win the job",
-      body: "Leads, inquiries, site visits, GST quotations, and order confirmation with document collection.",
+      title: "Plan",
+      body: "The confirmed order carries the survey, system size, bill of materials and payment terms. Set the dates and assign the fabricator and installer.",
     },
     {
-      title: "Supply the job",
-      body: "Purchase orders, inward, warehouse stock, transfers, serial tracking, and kit assembly into finished goods.",
+      title: "Buy and stock",
+      body: "Raise purchase orders, receive goods with serial numbers, move stock between warehouses and reserve it for each order.",
     },
     {
-      title: "Deliver the job",
-      body: "Fabrication, installation approvals, delivery challans, and commissioning handoff.",
+      title: "Deliver and install",
+      body: "Send material with a delivery challan. The site team records photos, checklists and serial numbers, and a manager approves the installation.",
     },
     {
-      title: "Run the company",
-      body: "Payments, B2B shipments/invoices, commissions, dashboards, and after-sales service.",
+      title: "Close",
+      body: "Track the net meter, inspection and subsidy, collect the balance, and keep the record ready for service and warranty.",
     },
   ],
-  modulesTitle: "Solar EPC Modules Inside techHind",
+  screenshots: {
+    title: "See the software",
+    items: [
+      {
+        src: "/platform/solar-order-stages.png",
+        alt: "Solar EPC software showing project stages from estimate to subsidy",
+        caption: "One project with all its stages. This demo order is waiting for a document.",
+      },
+      {
+        src: "/platform/solar-stock-dashboard.png",
+        alt: "Solar stock dashboard with available, reserved and damaged quantities",
+        caption: "Stock by product type and warehouse, with reserved quantity shown separately.",
+      },
+      {
+        src: "/platform/solar-bill-of-materials.png",
+        alt: "Bill of materials list for standard solar system sizes",
+        caption: "Standard material lists for the system sizes you install most.",
+      },
+    ],
+  },
+  modulesTitle: "The parts of techHind that EPC teams use",
   modules: [
     {
-      title: "Order & project execution",
-      body: "Confirm orders, amendments, installation workflows, and delivery.",
+      title: "Orders and installation",
+      body: "Project stages, documents, photos, challans and approvals.",
       href: "/features/solar-order-management",
     },
     {
-      title: "Inventory for solar BOM",
-      body: "PO to warehouse with serialised components.",
+      title: "Inventory and purchase",
+      body: "Purchase orders, goods receipt, warehouses and serial numbers.",
       href: "/features/solar-inventory-software",
     },
     {
-      title: "Production / Assembly",
-      body: "BOM recipes, work orders, picklists, and finished-good booking.",
+      title: "Production and kit assembly",
+      body: "BOM, work orders and pick lists for kits built in your warehouse.",
       href: "/features/solar-production-assembly",
     },
     {
-      title: "B2B solar trading",
-      body: "Dealers, shipments, invoices, and outstanding in one place.",
+      title: "Dealer sales (B2B)",
+      body: "Dealer orders, shipments and invoices from the same stock.",
       href: "/features/b2b-solar-trading",
     },
     {
-      title: "Solar CRM front office",
-      body: "Leads, Meta ads, quotations — connected to operations.",
+      title: "Payments",
+      body: "Receipts, approval and outstanding for every project.",
+      href: "/features/solar-payment-tracking",
+    },
+    {
+      title: "Solar CRM",
+      body: "Leads, site visits and quotations that feed the projects.",
       href: "/solar-crm",
     },
   ],
-  comparisonTitle: "Solar EPC Software vs Spreadsheet Ops",
+  comparisonTitle: "Solar EPC software compared with spreadsheets",
   comparisonIntro:
-    "Spreadsheets scale until parallel projects explode. purpose-built solar EPC software keeps sales, warehouse, production, and finance on one timeline.",
+    "Spreadsheets are fine when one person knows every project. They become risky when several people change the same information.",
+  comparisonLabel: "Spreadsheets",
   comparisonRows: [
-    {
-      capability: "Single project truth",
-      techhind: "Yes",
-      generic: "Multiple files",
-    },
-    {
-      capability: "Stock reserved to order",
-      techhind: "Yes",
-      generic: "Manual",
-    },
-    {
-      capability: "Serial history",
-      techhind: "Yes",
-      generic: "Rarely tracked",
-    },
-    {
-      capability: "In-house kit assembly / BOM",
-      techhind: "Production module",
-      generic: "Spreadsheet / separate tool",
-    },
-    {
-      capability: "Dealer + retail together",
-      techhind: "B2B module included",
-      generic: "Separate tools",
-    },
+    { capability: "Project status", techhind: "One live record", generic: "Depends on the last update" },
+    { capability: "Stock reserved for a project", techhind: "Automatic from the order", generic: "Marked by hand" },
+    { capability: "Serial number history", techhind: "From receipt to roof", generic: "Rarely complete" },
+    { capability: "Site photos and documents", techhind: "On the project", generic: "In chats and folders" },
+    { capability: "Approvals", techhind: "Saved with name and date", generic: "Phone or message" },
+    { capability: "Balance to collect", techhind: "Shown with the project stage", generic: "Separate file" },
+    { capability: "Dealer and project stock", techhind: "Same system", generic: "Separate files" },
+  ],
+  showPricing: true,
+  guides: [
+    { title: "Project stages from order to net meter", href: "/blog/solar-project-management-software-india" },
+    { title: "Panel and inverter serial number tracking", href: "/blog/solar-inventory-software-epc" },
+    { title: "Solar BOM and kit assembly", href: "/blog/solar-production-assembly-software" },
+    { title: "How to collect outstanding payments", href: "/blog/solar-payment-tracking-software" },
   ],
   faqs: [
     {
-      question: "What is solar EPC software?",
+      question: "Is solar EPC software the same as solar design software?",
       answer:
-        "Software that helps Engineering, Procurement, and Construction solar companies run sales and delivery — quotations, procurement, install tracking, inventory, and after-sales — not just a contact list.",
+        "No. Design software draws the panel layout and estimates generation. EPC software runs the project: material, people, documents and payments. Many companies use both.",
     },
     {
-      question: "Is techHind suitable for small and mid-size EPCs?",
+      question: "Is techHind suitable for small and mid-size installers?",
       answer:
-        "Yes. techHind is priced and designed for Indian EPC teams that need full lifecycle coverage without enterprise SAP complexity.",
+        "Yes. It is made for Indian installers who run several projects at the same time and have separate people for sales, store, site and accounts. You can start with orders and stock, and add the other parts later.",
     },
     {
-      question: "Does it replace both CRM and operations tools?",
+      question: "Can it handle both residential and commercial projects?",
       answer:
-        "For many mid-size EPCs, yes — techHind covers Solar CRM plus inventory, B2B trading, payments, and service in one Solar Management System. Accounting can still pair with your CA / Tally stack as needed.",
+        "Yes. You choose the scheme and capacity for each inquiry and order. Residential orders can use the net meter and subsidy stages.",
+    },
+    {
+      question: "Does it replace our CRM and our accounting software?",
+      answer:
+        "It can replace your CRM, because leads and quotations are included. It does not replace accounting software. Most companies keep Tally or their CA's system for the books.",
+    },
+    {
+      question: "What does it cost?",
+      answer:
+        "Plans start from ₹12,999 per month plus tax on the yearly plan, with all modules and up to 200 users. There is a 14-day free trial.",
     },
   ],
-  ctaTitle: "Run more solar installs with less chaos",
+  ctaTitle: "See a full project from order to net meter",
   ctaBody:
-    "See techHind solar EPC software on a live demo — or start a 14-day free trial.",
+    "Open the live demo, or book a call and we will show you the parts your team needs first.",
 };
 
 export const solarCrmVsZohoPillar: PillarPage = {
   slug: "solar-crm-vs-zoho",
   path: "/solar-crm-vs-zoho",
-  metaTitle: "Solar CRM vs Zoho for Indian EPC Companies | techHind",
+  metaTitle: "Solar CRM vs Zoho for Indian EPC Companies",
   metaDescription:
-    "Compare Solar CRM vs Zoho for Indian EPC companies. techHind covers lead-to-install, GST quotes, serial inventory, B2B dealers, and AMC — Solar Management System depth Zoho lacks out of the box.",
+    "Compare Solar CRM vs Zoho for Indian EPC companies. See what each one covers, from leads and GST quotations to serial numbers, net meter and service.",
   keywords: [
     "solar CRM vs Zoho",
     "solar CRM vs Zoho India",
     "Zoho for solar EPC",
-    "best Solar CRM India",
   ],
   eyebrow: "Comparison · Solar CRM vs Zoho",
   h1: "Solar CRM vs Zoho for Indian EPC Companies",
   intro:
-    "Zoho is a strong generic CRM. Indian Solar EPCs still need site visits, GST solar quotations, serialized panels/inverters, dealer trading, and after-sales tied to the same project. That is where a Solar CRM / Solar Management System like techHind wins.",
+    "Zoho is a strong general CRM, and you can extend it. A solar EPC company also needs site surveys, stock with serial numbers, net meter tracking, dealer orders and after-sales on the same project. This page compares both, so you can decide which one fits your company.",
   problemTitle: "Where Zoho alone creates parallel systems",
   problemBody:
     "Many EPC teams start on Zoho for contacts and deals, then still run WhatsApp + Excel for surveys, stock serials, challans, and outstanding. Parallel systems are the cost.",
@@ -329,7 +468,7 @@ export const solarCrmVsZohoPillar: PillarPage = {
     "GST solar proposal + approval is bolted on",
     "Panel/inverter serial tracking is not a Zoho CRM default",
     "B2B dealer shipments/invoices usually need another product",
-    "India DISCOM / subsidy document context is missing",
+    "DISCOM and subsidy documents need custom fields and stages",
   ],
   workflowTitle: "What to evaluate in a side-by-side demo",
   workflowSteps: [
@@ -354,7 +493,7 @@ export const solarCrmVsZohoPillar: PillarPage = {
   modules: [
     {
       title: "Solar CRM overview",
-      body: "Full Solar Management System positioning for EPC buyers.",
+      body: "What a solar CRM includes, with screenshots and prices.",
       href: "/solar-crm",
     },
     {
@@ -375,7 +514,8 @@ export const solarCrmVsZohoPillar: PillarPage = {
   ],
   comparisonTitle: "techHind Solar CRM vs Zoho (at a glance)",
   comparisonIntro:
-    "Zoho is excellent as a general CRM suite. techHind is purpose-built for Indian solar EPC operations end to end.",
+    "Zoho has many products, and features change. Please check the current details with Zoho before you decide.",
+  comparisonLabel: "Zoho CRM",
   comparisonRows: [
     {
       capability: "Solar lead → install stages",
@@ -407,12 +547,12 @@ export const solarCrmVsZohoPillar: PillarPage = {
     {
       question: "Can Zoho be customized for solar?",
       answer:
-        "Yes, with enough configuration and extra tools. Most mid-size EPCs still end up with WhatsApp/Excel for stock, serials, and field execution. techHind ships those workflows as product.",
+        "Yes. With custom fields, workflows and other Zoho apps you can build many of these steps. You need someone to set it up and keep it running. techHind includes the solar steps from the start.",
     },
     {
       question: "Is techHind only a CRM?",
       answer:
-        "techHind is marketed as Solar CRM and operates as a complete Solar Management System — sales, ops, inventory, B2B, payments, and service.",
+        "No. It also covers projects, stock, dealer sales, payments and service. The CRM is the starting point.",
     },
     {
       question: "How should we compare in a demo?",
@@ -420,9 +560,9 @@ export const solarCrmVsZohoPillar: PillarPage = {
         "Ask both vendors to walk lead → quote → order → serial install → payment → service ticket on one project record.",
     },
   ],
-  ctaTitle: "See the Solar CRM difference in 10 minutes",
+  ctaTitle: "Compare them with one of your own jobs",
   ctaBody:
-    "Book a techHind demo focused on your EPC workflow — or start a 14-day free trial.",
+    "Book a demo with one of your own jobs, or start a 14-day free trial.",
 };
 
 export const pillarPages: PillarPage[] = [

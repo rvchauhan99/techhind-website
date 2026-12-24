@@ -1,54 +1,122 @@
 ---
-title: "Solar Production & Kit Assembly Software for Indian EPCs"
-description: "Assemble inverter kits and finished goods inside techHind Solar CRM — versioned BOMs, work orders, shortage picklists, atomic booking, and serial genealogy for Indian EPC warehouses."
-slug: "solar-production-assembly-software"
-date: "2026-09-05"
-status: "published"
-author: "techHind"
-keywords: ["solar production assembly software", "solar kit assembly", "solar BOM work order", "solar CRM India"]
-updated: "2026-11-18"
+title: "Solar BOM and kit assembly: a guide for EPC warehouses"
+metaTitle: "Solar BOM & Kit Assembly: A Guide for EPC Warehouses"
+description: "How to prepare solar kits in your own warehouse: a sample bill of materials for a 3.24 kW system, work orders, shortage checks, kit cost and serial tracking."
+slug: solar-production-assembly-software
+date: 2026-09-05
+updated: 2026-12-24
+status: published
+author: techHind
+keywords:
+  - solar BOM
+  - solar bill of materials
+  - solar kit assembly
+  - solar work order
+relatedFeatures:
+  - solar-production-assembly
+  - solar-inventory-software
+linkedin: |
+  The team reaches the site at 9. At 11 someone drives back for four MC4 connectors.
+
+  A kit packed in the warehouse prevents this. Three things make it work:
+
+  🔧 One standard BOM for each system size, so nobody packs from memory
+  🔧 A shortage check the day before, not on the morning of dispatch
+  🔧 One person who counts and signs the kit
+
+  You do not need a factory for this. A table, a list and a rule are enough to start.
+
+  The guide has a sample bill of materials for a 3.24 kW rooftop system, a way to work out the kit cost, and the point where a spreadsheet stops being enough.
+
+  https://techhind.in/blog/solar-production-assembly-software
+
+  #SolarEPC #SolarBOM #SolarIndia
 ---
 
-*(Updated 2026-11-18 — refreshed for clarity and search intent.)*
+If your installers regularly go back for a missing connector, you do not have an installer problem. You have a packing problem. Preparing kits in the warehouse, from a fixed bill of materials (BOM), solves most of it. This guide explains how to start, with a sample BOM you can change.
 
-Indian Solar EPC teams researching **solar production assembly software** usually need more than a single-feature tool. They need a **complete Solar CRM / Solar Management System** that connects lead → site visit → quotation → order → install → stock → payments → after-sales.
+## When kit assembly makes sense
 
-## What changed in this refresh
+It is useful when you:
 
-- Stronger full-platform positioning (not a point solution)
-- Clearer buyer checklist for EPC owners
-- Tighter internal links to money pages
+- Install the same few system sizes again and again
+- Wire your own ACDB and DCDB boxes instead of buying them ready
+- Send material to several sites on the same day
+- Supply dealers who want a complete set
 
-## Why this topic matters for EPCs
+It is not useful when every job is different, such as large industrial roofs. There, a separate material list for each project is better.
 
-Assemble inverter kits and finished goods inside techHind Solar CRM — versioned BOMs, work orders, shortage picklists, atomic booking, and serial genealogy for Indian EPC warehouses.
+## A sample BOM for a 3.24 kW on-grid system
 
-## What a full Solar CRM should include
+This example uses 6 panels of 540 W. Quantities depend on the roof, the structure and your DISCOM's rules, so treat them as a starting point and let your engineer approve them.
 
-- Pre-Sales — Marketing leads, Meta campaigns, inquiries, site visits, quotations
-- Sales — Orders from quotation to confirmation, amendments, payments
-- Execution — Fabrication, installation approval, delivery challans
-- Supply chain — Suppliers, purchase orders, stock, serialized inventory
-- Production / Assembly — BOM Master, work orders, picklists, kit booking into finished goods
-- B2B — Dealer quotes, orders, shipments, invoices
+| Item | Example quantity | Track by serial? |
+|---|---|---|
+| Solar panel, 540 W | 6 | Yes |
+| On-grid inverter, 3 to 3.3 kW | 1 | Yes |
+| Mounting structure set for 6 panels | 1 | No |
+| DCDB with fuse and surge protection | 1 | Optional |
+| ACDB with breaker and surge protection | 1 | Optional |
+| DC cable, red and black | As measured in the survey | No |
+| AC cable | As measured in the survey | No |
+| MC4 connector pairs | 4, including spares | No |
+| Earthing electrodes with compound | 3 | No |
+| Earthing cable or strip | As measured in the survey | No |
+| Lightning arrester | 1 | No |
+| Conduit, clamps, ties and lugs | 1 set | No |
+| Danger boards and labels | 1 set | No |
 
-## How techHind covers it
+Split the list into two parts. The fixed part goes into the kit. The measured part, mainly cables, comes from the [site survey](/blog/solar-site-survey-software-india) and is cut for each order.
 
-techHind is a Solar Management System for Indian EPC companies, distributors, and integrators. Evaluate the full path on [Solar CRM](/solar-crm), [Solar EPC software](/solar-epc-software), and [features](/features) — then [pricing](/pricing).
+![Bill of materials list for standard solar systems](/platform/solar-bill-of-materials.png "Standard BOMs for common system sizes in techHind. Demo data")
 
-## Practical next step
+## Keep versions of your BOM
 
-Book a demo of the full lead-to-install walkthrough, or start a 14-day free trial. Judge daily ops — not one screen.
+A BOM changes when you switch inverter brand or a new rule asks for a different protection device. Do not edit the old list. Make version 2 with a start date and stop using version 1. Otherwise, when a customer calls next year, you cannot say what was inside their kit.
 
-## FAQ
+Also record wastage. If you usually lose a little cable in cutting, add that percentage to the BOM. Your purchase plan and your cost will then be closer to reality.
 
-### Is techHind only about solar production assembly software?
-No. That search phrase is one entry point. techHind covers the full solar EPC lifecycle.
+## The work order, in six steps
 
-### Does techHind offer a free trial?
-Yes — 14 days, no payment required.
+1. **Plan.** Decide the finished item, the quantity and the date. For example, ten DCDB boxes by Friday.
+2. **Check shortages.** Compare the BOM with stock today, not on the morning of assembly.
+3. **Pick.** Print the pick list and collect everything on one table.
+4. **Assemble and test.** Test every box before it is closed.
+5. **Record the result.** Good pieces, rejected pieces and extra material used.
+6. **Update stock.** Components go down and finished kits go up, at the same time.
 
+Step 6 is where spreadsheets fail. If someone reduces the components but forgets to add the kits, the stock is wrong in two places.
 
-### Related reading
-- [B2B solar trading software: Full Solar CRM & Management System for Indian EPCs](/blog/b2b-solar-trading-software)
-- [Complete Solar CRM India: One System from Lead to AMC](/blog/complete-solar-crm-india)
+## Work out the real cost of a kit
+
+Use this simple formula:
+
+**Kit cost = material used + wastage + labour + share of overhead**
+
+An example with made-up numbers for ten DCDB boxes:
+
+| Example cost | Amount |
+|---|---|
+| Material for 10 boxes | ₹14,000 |
+| Wastage | ₹400 |
+| Labour, one person for one day | ₹900 |
+| Overhead | ₹300 |
+| Total | ₹15,600 |
+| Cost for each good box, if 1 is rejected | ₹1,733 |
+
+Compare the last number with the price of a ready-made box. Many teams discover that rejection, and not labour, decides whether in-house work is worth it.
+
+## Make every kit traceable
+
+Give each finished box its own serial number and note the serial numbers of the main parts inside. When a surge protector from one batch fails, you can then find every site that has it. Combined with [panel and inverter serial tracking](/blog/solar-inventory-software-epc), you can answer any service call from the desk.
+
+## Common mistakes
+
+- **Packing from memory.** Experienced people forget too, usually on the busiest day.
+- **Taking parts from a finished kit.** The next team finds the gap at the site. If you must do it, open the kit in the system as well.
+- **Substituting without a note.** Using a different breaker may be fine, but the record must show it.
+- **Mixing sales and production lists.** The list in your quotation tells the customer what they get. The production BOM tells the store what to pick. Keep both.
+
+## Doing this in techHind
+
+techHind has a production section inside the same system as your stock. You create a BOM with versions, wastage and labour cost, then raise a work order. Approving it locks the BOM for that order. The pick list shows shortages, and one booking reduces the components and adds the finished kits, including rejected pieces and substitutes. It is made for kits and boxes assembled in your warehouse, not for a panel manufacturing line. See the [production and assembly page](/features/solar-production-assembly) for details.

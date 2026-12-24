@@ -43,3 +43,15 @@ data/outreach/logs/
 
 # OpenOutreach local secrets (never commit)
 docs/outreach/.env.outreach.local
+
+# Playwright login state for the demo (never commit)
+platform-handbook/scripts/storageState.json
+
+# Working files of the SEO scripts (can hold private search data)
+/.seo/
+
+# Original demo screenshots show names and phone numbers. Keep them on your computer only.
+# The public versions are made by `npm run screenshots`.
+/platform-handbook/assets/
+/platform-handbook/output/
+/platform-handbook/scripts/coverage-report.json

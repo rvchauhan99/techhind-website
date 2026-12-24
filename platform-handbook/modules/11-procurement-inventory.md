@@ -18,16 +18,16 @@ Manage solar component supply — from purchase orders and goods receipt through
 3. Serial numbers registered at inward
 4. Stock reserved and issued against orders and challans
 
-## Screenshots
+## On Screen
 
-![Purchase order form](../assets/screenshots/purchase-order-form.png){.hero}
+![Purchase order form with supplier, warehouse and product lines](../../public/platform/solar-purchase-order-form.png)
 
-*Purchase order creation with product lines.*
+*Purchase order with supplier, warehouse and items.*
 
-![PO inward form](../assets/screenshots/po-inward-form.png){.compact}
+![Goods receipt form for a purchase order](../../public/platform/solar-goods-receipt-form.png)
 
-*Goods receipt against purchase order.*
+*Goods receipt against a purchase order.*
 
-![Stocks](../assets/screenshots/stocks.png){.compact}
+![Report of serial numbers by product, warehouse and status](../../public/platform/solar-serial-inventory-report.png)
 
-*Current stock levels by warehouse.*
+*Serial numbers by product, warehouse and status.*

@@ -1,48 +1,36 @@
-"use client";
-// This section is intentionally hidden from homepage for startup phase.
-// Keep this component and logic for quick future re-enable.
+import Image from "next/image";
+import type { Customer } from "../lib/proofRules";
 
-import { siteData } from "../data/siteData";
-
-export default function SocialProof() {
-  const { socialProof } = siteData;
-
-  if (!socialProof.logos || socialProof.logos.length === 0) {
-    return null;
-  }
-
-  // Duplicate logos for seamless infinite loop
-  const doubled = [...socialProof.logos, ...socialProof.logos];
+/** Customer names and logos. Hidden until content/proof/customers.json has a published entry. */
+export default function SocialProof({ customers }: { customers: Customer[] }) {
+  if (customers.length === 0) return null;
 
   return (
-    <section className="py-16 bg-white border-y border-gray-200/50 overflow-hidden">
+    <section className="py-14 bg-white border-b border-gray-200/50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
-          <p className="text-sm font-semibold text-gray-400 uppercase tracking-widest">
-            {socialProof.title}
-          </p>
-        </div>
-      </div>
-
-      {/* Full-width marquee — no container constraint */}
-      <div className="relative w-full overflow-hidden">
-        <div className="flex animate-marquee gap-6 w-max">
-          {doubled.map((logo, index) => (
-            <div
-              key={index}
-              className="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-gradient-to-br from-slate-50 to-white border border-gray-200/70 rounded-2xl shadow-sm hover:border-[#00823b]/40 hover:shadow-md transition-all duration-300 group min-w-[160px]"
+        <h2 className="text-center text-base font-semibold text-gray-600 mb-8">
+          Solar companies that use techHind
+        </h2>
+        <ul className="flex flex-wrap items-center justify-center gap-6">
+          {customers.map((customer) => (
+            <li
+              key={customer.id}
+              className="flex items-center justify-center h-20 min-w-[160px] px-6 rounded-2xl border border-gray-200 bg-white"
             >
-              <div className="flex items-center gap-3">
-                <div className="w-8 h-8 bg-gradient-to-br from-[#00823b] to-[#1b365d] rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
-                  <span className="text-white font-bold text-xs">{logo.placeholder.slice(0, 2)}</span>
-                </div>
-                <span className="text-slate-700 font-semibold text-sm whitespace-nowrap">
-                  {logo.name}
-                </span>
-              </div>
-            </div>
+              {customer.logo ? (
+                <Image
+                  src={customer.logo}
+                  alt={customer.company}
+                  width={160}
+                  height={56}
+                  className="h-12 w-auto object-contain"
+                />
+              ) : (
+                <span className="font-semibold text-slate-700">{customer.company}</span>
+              )}
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

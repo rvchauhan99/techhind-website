@@ -18,12 +18,12 @@ Capture and qualify digital marketing leads before they enter the formal sales p
 2. Team qualifies and records follow-up calls
 3. Qualified lead converts to an **Inquiry**
 
-## Screenshots
+## On Screen
 
-![Marketing leads kanban](../assets/screenshots/marketing-leads-kanban.png){.hero}
+![Marketing lead board with one column for each stage](../../public/platform/marketing-leads-kanban.png)
 
-*Visual pipeline for marketing leads by stage.*
+*Lead board, one column for each stage.*
 
-![Lead detail](../assets/screenshots/marketing-lead-detail.png){.compact}
+![Lead details with a call form and call history](../../public/platform/solar-lead-follow-up-log.png)
 
-*Lead detail with contact info, source, and follow-up history.*
+*Each call is saved with an outcome and the next follow-up date.*

@@ -2,8 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "./Header";
 import Footer from "./Footer";
-import type { PlatformFeature } from "../data/platformFeatures";
+import { getFeatureBySlug, type PlatformFeature } from "../data/platformFeatures";
 import { siteData } from "../data/siteData";
+import { getBlogPostBySlug } from "../lib/blog";
+import { getPublicPngSize } from "../lib/imageSize";
 
 type FeaturePageLayoutProps = {
   feature: PlatformFeature;
@@ -11,6 +13,7 @@ type FeaturePageLayoutProps = {
 
 export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
   const demoUrl = siteData.navigation.demoUrl;
+  const guide = getBlogPostBySlug(feature.guideSlug);
 
   return (
     <main className="min-h-screen bg-white">
@@ -19,7 +22,7 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
       <section className="pt-28 pb-16 bg-gradient-to-b from-[#f8fafc] to-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl">
-            <p className="text-sm font-semibold text-[#00823b] mb-3 uppercase tracking-wide">
+            <p className="text-sm font-semibold text-[#00662e] mb-3">
               techHind Solar CRM
             </p>
             <h1 className="text-4xl sm:text-5xl font-extrabold text-[#0d1b2e] mb-6">
@@ -29,9 +32,10 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
                 href="/#contact"
+                data-cta="feature-book-demo"
                 className="inline-flex items-center justify-center px-8 py-3.5 bg-[#00823b] hover:bg-[#00662e] text-white rounded-xl font-bold transition-colors"
               >
-                Get Started
+                Book a Demo
               </Link>
               <a
                 href={demoUrl}
@@ -46,19 +50,17 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
         </div>
       </section>
 
-      {feature.screenshots.map((shot) => (
+      {feature.screenshots.map((shot, index) => (
         <section key={shot.src} className="pb-12">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="relative max-w-5xl mx-auto aspect-video rounded-2xl overflow-hidden border border-gray-200 shadow-lg">
-              <Image
-                src={shot.src}
-                alt={shot.alt}
-                fill
-                className="object-cover object-top"
-                sizes="(max-width: 1200px) 100vw, 1024px"
-                priority
-              />
-            </div>
+            <Image
+              src={shot.src}
+              alt={shot.alt}
+              {...getPublicPngSize(shot.src)}
+              sizes="(max-width: 1056px) 100vw, 1024px"
+              priority={index === 0}
+              className="w-full max-w-5xl h-auto mx-auto rounded-2xl border border-gray-200 shadow-lg"
+            />
           </div>
         </section>
       ))}
@@ -90,6 +92,16 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
             ))}
           </ol>
 
+          {guide ? (
+            <Link
+              href={`/blog/${guide.slug}`}
+              className="block mb-12 rounded-xl border border-gray-200 bg-[#f8fafc] p-5 hover:border-[#00823b]/40 transition-colors"
+            >
+              <p className="text-sm text-gray-600 mb-1">Free guide</p>
+              <p className="font-bold text-[#00662e]">{guide.title}</p>
+            </Link>
+          ) : null}
+
           {feature.relatedSlugs.length > 0 && (
             <>
               <h2 className="text-2xl font-bold text-[#0d1b2e] mb-4">Related Features</h2>
@@ -100,7 +112,7 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
                     href={`/features/${slug}`}
                     className="px-4 py-2 rounded-full border border-[#1b365d]/20 bg-[#1b365d]/5 text-[#1b365d] text-sm font-semibold hover:bg-[#00823b]/10 hover:border-[#00823b]/30 transition-colors"
                   >
-                    {slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())}
+                    {getFeatureBySlug(slug)?.title}
                   </Link>
                 ))}
               </div>
@@ -108,8 +120,8 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
           )}
 
           <div className="rounded-2xl bg-[#0b1c33] p-8 text-center">
-            <h3 className="text-2xl font-bold text-white mb-3">Ready to see it in action?</h3>
-            <p className="text-gray-400 mb-6">
+            <h2 className="text-2xl font-bold text-white mb-3">Ready to see it in action?</h2>
+            <p className="text-gray-300 mb-6">
               Start a 14-day free trial or explore our live demo environment.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

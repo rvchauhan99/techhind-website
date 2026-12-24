@@ -7,6 +7,8 @@
 
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
+import path from "node:path";
+import { DATA_DIR, FEATURE_SLUGS, loadPosts, readJson } from "./lib/seo-common.mjs";
 
 const execFileAsync = promisify(execFile);
 
@@ -40,16 +42,6 @@ const STATIC_PATHS = [
   "/logo.png",
   "/favicon.ico",
   "/TechHind-Solar-CRM-Handbook.pdf",
-];
-
-const FEATURE_SLUGS = [
-  "solar-lead-management",
-  "solar-quotation-software",
-  "solar-order-management",
-  "solar-inventory-software",
-  "b2b-solar-trading",
-  "solar-payment-tracking",
-  "solar-service-warranty",
 ];
 
 let failed = 0;
@@ -157,14 +149,14 @@ async function requestText(url) {
   }
 }
 
-async function checkUrl(path) {
-  const url = `${SITE_URL}${path}`;
+async function checkUrl(pagePath) {
+  const url = `${SITE_URL}${pagePath}`;
   try {
     const { status } = await requestStatus(url, { follow: true });
-    if (status >= 200 && status < 400) ok(`${path} → ${status}`);
-    else fail(`${path} → HTTP ${status}`);
+    if (status >= 200 && status < 400) ok(`${pagePath} → ${status}`);
+    else fail(`${pagePath} → HTTP ${status}`);
   } catch (err) {
-    fail(`${path} → ${formatErr(err)}`);
+    fail(`${pagePath} → ${formatErr(err)}`);
   }
 }
 
@@ -172,8 +164,9 @@ async function main() {
   console.log(`\nLive verification for ${SITE_URL}\n`);
 
   console.log("Core pages & assets");
-  for (const path of STATIC_PATHS) await checkUrl(path);
+  for (const pagePath of STATIC_PATHS) await checkUrl(pagePath);
   for (const slug of FEATURE_SLUGS) await checkUrl(`/features/${slug}`);
+  for (const { slug, status } of loadPosts()) if (status === "published") await checkUrl(`/blog/${slug}`);
 
   console.log("\nRedirects");
   try {
@@ -188,6 +181,17 @@ async function main() {
     } else fail(`www.techhind.in → HTTP ${www.status} (expected 301/308)`);
   } catch (err) {
     fail(`www redirect → ${formatErr(err)}`);
+  }
+
+  for (const [from, to] of Object.entries(readJson(path.join(DATA_DIR, "blog-redirects.json")))) {
+    try {
+      const { status, headers } = await requestStatus(`${SITE_URL}${from}`, { follow: false });
+      const target = new URL(headers.get("location") || "/", SITE_URL).pathname;
+      if (status === 301 && target === to) ok(`${from} → ${to}`);
+      else fail(`${from} → HTTP ${status} ${target} (expected 301 to ${to})`);
+    } catch (err) {
+      fail(`${from} → ${formatErr(err)}`);
+    }
   }
 
   console.log("\nSitemap");

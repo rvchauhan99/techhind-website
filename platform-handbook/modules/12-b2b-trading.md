@@ -18,16 +18,12 @@ Support dealer and distributor sales — quotes, orders, shipments, and invoicin
 3. Ship against order with serial tracking
 4. Generate invoice and record payment
 
-## Screenshots
+## On Screen
 
-![B2B quote form](../assets/screenshots/b2b-quote-form.png){.hero}
+![Dealer quotation form with items, discount and GST](../../public/platform/solar-dealer-quote-form.png)
 
-*B2B quotation builder.*
+*Dealer quotation with items, discount and GST.*
 
-![B2B order detail](../assets/screenshots/b2b-order-detail.png){.compact}
+![List of dealer sales orders with status and amounts](../../public/platform/b2b-sales-orders.png)
 
-*B2B sales order with payment tabs.*
-
-![B2B invoice drawer](../assets/screenshots/b2b-invoice-drawer.png){.compact}
-
-*Invoice detail sidebar with line items.*
+*Dealer orders with status and amounts.*

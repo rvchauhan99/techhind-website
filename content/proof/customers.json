@@ -1,0 +1,18 @@
+{
+  "customers": [
+    {
+      "id": "example-solar",
+      "published": false,
+      "company": "Example Solar",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "website": "",
+      "logo": "",
+      "installedKw": 0,
+      "quote": "",
+      "personName": "",
+      "personRole": "",
+      "permissionDate": ""
+    }
+  ]
+}

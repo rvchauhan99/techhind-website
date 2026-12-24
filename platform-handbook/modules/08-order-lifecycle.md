@@ -19,24 +19,8 @@ Manage the complete B2C project journey from pending order through confirmation,
 3. Progress through fabrication, delivery, and installation stages
 4. Record payments and close project
 
-## Screenshots
+## On Screen
 
-![Confirm order pipeline](../assets/screenshots/confirm-order-pipeline.png){.hero}
+![Order stages from estimate to subsidy with the current stage marked](../../public/platform/solar-order-stages.png)
 
-*Full project command center with lifecycle stages.*
-
-![Delivery stage](../assets/screenshots/confirm-order-delivery.png){.compact}
-
-*Delivery stage with challan management.*
-
-![Installation stage](../assets/screenshots/confirm-order-installation.png){.compact}
-
-*Installation tracking and serial capture.*
-
-![Payment tab](../assets/screenshots/order-payment-tab.png){.compact}
-
-*Receive payment against order milestones.*
-
-![Order detail drawer](../assets/screenshots/confirm-order-drawer.png){.compact}
-
-*Quick-view drawer for order summary from list.*
+*Each order shows what is finished, current and pending.*

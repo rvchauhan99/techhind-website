@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "pm-surya-ghar-process-for-solar-vendors",
+    "title": "PM Surya Ghar: the process for solar vendors, step by step",
+    "query": "pm surya ghar vendor process",
+    "angle": "What the installer has to do at each step from the customer's registration to the subsidy, which papers to collect, and where files usually wait. Link official pages for every rule and amount.",
+    "handbook": [
+      "workflows/lead-to-installation.md",
+      "modules/08-order-lifecycle.md"
+    ]
+  },
+  {
+    "slug": "solar-amc-checklist",
+    "title": "Solar AMC checklist: what to inspect and how often",
+    "query": "solar amc checklist",
+    "angle": "A visit checklist that a technician can print, a simple yearly plan, what to include in the contract, and how to record findings.",
+    "handbook": [
+      "modules/14-service-warranty.md"
+    ]
+  },
+  {
+    "slug": "solar-installation-checklist",
+    "title": "Rooftop solar installation checklist for site teams",
+    "query": "solar installation checklist",
+    "angle": "Before leaving the warehouse, on the roof, electrical checks, photos and serial numbers to record, and the handover to the customer.",
+    "handbook": [
+      "modules/09-fabrication-installation-delivery.md"
+    ]
+  },
+  {
+    "slug": "solar-delivery-challan-format",
+    "title": "Delivery challan format for solar material: what to include",
+    "query": "delivery challan format for solar material",
+    "angle": "The fields a challan needs under the GST rules, with the official rule linked, a filled example for one rooftop job, part deliveries and returns.",
+    "handbook": [
+      "modules/09-fabrication-installation-delivery.md",
+      "modules/17-document-outputs.md"
+    ]
+  },
+  {
+    "slug": "net-metering-documents-list",
+    "title": "Net metering documents: a collection list for solar installers",
+    "query": "net metering documents list",
+    "angle": "Which papers to collect from the customer and which the installer prepares, how to check them once, and how to avoid a rejected file. State clearly that lists differ by DISCOM.",
+    "handbook": [
+      "modules/08-order-lifecycle.md",
+      "modules/06-inquiry-management.md"
+    ]
+  },
+  {
+    "slug": "solar-panel-warranty-claim-process",
+    "title": "Solar panel and inverter warranty claims: how to prepare a complete file",
+    "query": "solar panel warranty claim process",
+    "angle": "Product and performance warranty in plain words, the proof a manufacturer asks for, steps from complaint to replacement, and tracking the replaced serial number.",
+    "handbook": [
+      "modules/14-service-warranty.md",
+      "modules/11-procurement-inventory.md"
+    ]
+  },
+  {
+    "slug": "solar-dealer-order-management",
+    "title": "Selling solar material to dealers: from quote to invoice",
+    "query": "solar dealer order management",
+    "angle": "Quote, order, part shipments, invoice and dues for dealer sales, and why this work should stay separate from rooftop projects.",
+    "handbook": [
+      "modules/12-b2b-trading.md",
+      "workflows/b2b-order-to-invoice.md"
+    ]
+  },
+  {
+    "slug": "solar-channel-partner-commission",
+    "title": "Channel partner commission in solar: rules that avoid arguments",
+    "query": "solar channel partner commission",
+    "angle": "When commission becomes due, what happens on cancellation, an example calculation labelled as an example, approval before payout, and a monthly statement.",
+    "handbook": [
+      "modules/13-commission.md"
+    ]
+  },
+  {
+    "slug": "weekly-reports-for-solar-business-owners",
+    "title": "Weekly reports for a solar business owner: what to check in 30 minutes",
+    "query": "solar business reports",
+    "angle": "The few numbers that show trouble early in sales, projects, stock, payments and service, and which question each one answers.",
+    "handbook": [
+      "modules/04-dashboard.md",
+      "modules/15-reports-audit.md"
+    ]
+  },
+  {
+    "slug": "move-from-excel-to-solar-crm",
+    "title": "Moving from Excel to a solar CRM: a two-week plan",
+    "query": "excel to solar crm",
+    "angle": "What to clean first, which old jobs to import and which to leave, one person per area, a day-by-day plan, and how to stop people going back to the sheet.",
+    "handbook": [
+      "01-executive-overview.md",
+      "modules/16-settings-administration.md"
+    ]
+  },
+  {
+    "slug": "solar-company-roles-and-approvals",
+    "title": "Roles and approvals in a growing solar company",
+    "query": "solar company roles and responsibilities",
+    "angle": "Who should create, check and approve quotations, discounts, purchases, payments and stock changes, with one table for a team of 5 and one for a team of 20.",
+    "handbook": [
+      "modules/16-settings-administration.md",
+      "modules/07-quotations.md"
+    ]
+  },
+  {
+    "slug": "solar-material-purchase-planning",
+    "title": "Planning solar panel and inverter purchases without blocking cash",
+    "query": "solar material purchase planning",
+    "angle": "Reading confirmed orders and stock together, a reorder point with a labelled example, comparing supplier quotes, and checking goods on arrival.",
+    "handbook": [
+      "modules/11-procurement-inventory.md",
+      "workflows/procurement-to-stock.md"
+    ]
+  }
+]

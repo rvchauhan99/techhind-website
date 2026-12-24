@@ -5,7 +5,7 @@ import { buildPageMetadata } from "../config/metadata";
 import { solarCrmVsZohoPillar } from "../data/pillarPages";
 
 export const metadata = buildPageMetadata({
-  title: solarCrmVsZohoPillar.metaTitle.replace(" | techHind", ""),
+  title: solarCrmVsZohoPillar.metaTitle,
   description: solarCrmVsZohoPillar.metaDescription,
   path: solarCrmVsZohoPillar.path,
   keywords: solarCrmVsZohoPillar.keywords,

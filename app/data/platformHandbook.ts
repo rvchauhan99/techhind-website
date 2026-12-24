@@ -14,6 +14,22 @@ export const platformDifferentiators = [
   "Dashboards, KPIs, and management reports",
 ] as const;
 
+/** Rows for "techHind vs. Generic CRMs" on the home page. Keep the right side fair. */
+export const platformComparison = [
+  { capability: "Project stages from estimate to net meter and subsidy", generic: "You build them yourself" },
+  { capability: "DISCOM, sanctioned load and scheme on every customer", generic: "Custom fields" },
+  { capability: "Site survey with roof, shade and photos", generic: "Form add-on or separate app" },
+  { capability: "GST quotation PDF with manager approval", generic: "Template or add-on" },
+  { capability: "Panel and inverter serial numbers", generic: "Separate inventory app" },
+  { capability: "Delivery challans and stock kept for each order", generic: "Separate inventory app" },
+  { capability: "Kit assembly with BOM and work orders", generic: "Separate production software" },
+  { capability: "Dealer quotes, shipments and invoices", generic: "Separate app or ERP" },
+  { capability: "Warranty claims linked to serial numbers", generic: "Help-desk app with setup" },
+  { capability: "Commission for sales partners", generic: "Custom setup" },
+  { capability: "Leads from Facebook and Instagram forms", generic: "Often available" },
+  { capability: "Dashboards and reports", generic: "Available" },
+] as const;
+
 export const platformModules = [
   {
     icon: "Megaphone",
@@ -75,8 +91,8 @@ export const platformModules = [
     icon: "Factory",
     title: "Production / Assembly",
     description:
-      "Assemble finished goods from warehouse components with versioned BOMs, work orders, picklists, and atomic production booking.",
-    subFeatures: ["Versioned BOM Master", "Work orders & picklists", "Atomic assembly booking", "Serial genealogy"],
+      "Assemble finished goods from warehouse components with saved BOM versions, work orders, pick lists and one-step stock booking.",
+    subFeatures: ["BOM with versions", "Work orders and pick lists", "Kit booking in one step", "Serial numbers inside each kit"],
     slug: "solar-production-assembly",
   },
   {
@@ -230,7 +246,7 @@ export const platformFaqs = [
   {
     question: "Can techHind handle in-house kit assembly and production?",
     answer:
-      "Yes. Production / Assembly covers versioned BOMs, work orders, shortage picklists, and atomic booking that issues components and receives finished goods — including scrap, rejection, substitutes, and serial genealogy. This is warehouse kitting, separate from field fabrication and installation on project sites.",
+      "Yes. You save a bill of materials, create a work order and print a pick list that shows what is short. When the kit is ready, one booking takes the parts out of stock and adds the finished kit, with scrap, rejected parts and substitutes. You can also see which serial numbers went into each kit.",
   },
 ] as const;
 

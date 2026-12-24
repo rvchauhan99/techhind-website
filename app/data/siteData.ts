@@ -2,7 +2,7 @@
 // Update this file to change content across the entire website
 
 import {
-  platformDifferentiators,
+  platformComparison,
   platformFaqs,
   platformModules,
   platformWorkflow,
@@ -14,7 +14,7 @@ export const siteData = {
   company: {
     name: "techHind",
     shortName: "TH",
-    tagline: "India's complete Solar Management System for EPC companies.",
+    tagline: "Solar Management System for Indian EPC companies.",
     description:
       "techHind Solar CRM is a complete Solar Management System for EPC companies, distributors, and integrators. It manages the full business journey — from marketing lead to installed project, payment collection, and after-sales service — including in-house kit assembly and warehouse production, in one platform built for the Indian solar market.",
     additionalInfo:
@@ -23,23 +23,14 @@ export const siteData = {
 
   // SEO & Metadata
   seo: {
-    title: "Solar CRM for EPC Companies in India | techHind",
+    title: "techHind: Solar Management System for EPC Companies",
     description:
-      "Complete Solar Management System for Indian EPC companies — leads, Meta ads, quotations, orders, inventory, kit assembly, B2B trading, payments, and service in one platform.",
+      "One system for Indian solar EPC companies: leads, site surveys, GST quotations, orders, stock with serial numbers, net meter and subsidy tracking, payments and service.",
     keywords: [
-      "solar CRM India",
-      "CRM for solar EPC companies",
-      "solar project management software India",
-      "solar lead management software",
-      "solar EPC software",
-      "WhatsApp solar CRM",
-      "solar inventory software",
-      "solar production software India",
-      "solar kit assembly software",
-      "Meta lead ads CRM",
-      "B2B solar trading",
-      "solar quotation software India",
+      "techHind",
+      "solar management system",
       "solar management system India",
+      "solar EPC management software",
     ],
     ogImage: "/og-image.png?v=20260805",
   },
@@ -72,6 +63,9 @@ export const siteData = {
           { name: "Order Management", href: "/features/solar-order-management" },
           { name: "Inventory", href: "/features/solar-inventory-software" },
           { name: "Production / Assembly", href: "/features/solar-production-assembly" },
+          { name: "B2B Trading", href: "/features/b2b-solar-trading" },
+          { name: "Payment Tracking", href: "/features/solar-payment-tracking" },
+          { name: "Service & Warranty", href: "/features/solar-service-warranty" },
         ],
       },
       {
@@ -101,31 +95,28 @@ export const siteData = {
 
   // Hero Section
   hero: {
-    banner: {
-      icon: "⚡",
-      text: "Built for Solar EPC Companies",
-    },
+    banner: "Built for solar EPC companies",
     headline: {
-      prefix: "India's Most Powerful",
-      crm: "Solar CRM",
-      middle: "for",
-      industry: "EPC",
-      suffix: "Companies",
+      prefix: "One",
+      highlight: "Solar Management System",
+      suffix: "for EPC Companies",
     },
     subheadline:
-      "From Lead generation to project completion — Manage your entire solar business with one powerful, cloud-based platform designed specifically for Indian solar companies.",
+      "Run every job from the first lead to the net meter, the last payment and after-sales service. Sales, site, warehouse and accounts work on the same customer record.",
     ctaButtons: {
-      primary: "Get Started Today",
+      primary: "Book a Demo",
       secondary: "Try Live Demo",
     },
     featureHighlights: ["Residential", "Commercial", "Ground Mounted"],
+    trustIndicators: ["14-day free trial", "No credit card", "Up to 200 users in every plan"],
+    // Sample numbers for the picture in the hero. The card is labelled "Sample data".
     kpis: [
-      { label: "Active Orders", value: "214", helper: "Live operations", trend: "up", status: "green" },
-      { label: "Project Value", value: "₹368.25L", helper: "Current pipeline", trend: "up", status: "blue" },
+      { label: "Active Orders", value: "214", helper: "In progress", trend: "up", status: "green" },
+      { label: "Project Value", value: "₹368.25L", helper: "Active orders", trend: "up", status: "blue" },
       { label: "Active Capacity", value: "840.8 kW", helper: "Under execution", trend: "up", status: "teal" },
-      { label: "Completed Orders", value: "366", helper: "This cycle", trend: "neutral", status: "blue" },
+      { label: "Completed Orders", value: "366", helper: "This year", trend: "neutral", status: "blue" },
       { label: "Completed Capacity", value: "1522.6 kW", helper: "Commissioned", trend: "up", status: "green" },
-      { label: "Payment Outstanding", value: "143", helper: "Needs attention", trend: "down", status: "amber" },
+      { label: "Payment Outstanding", value: "143", helper: "Orders to follow up", trend: "down", status: "amber" },
     ],
     pipelinePreview: [
       { stage: "Estimate", value: 93, tone: "success" },
@@ -136,54 +127,37 @@ export const siteData = {
     energyHighlights: [
       { label: "Monthly Installed", value: "620 kW", tone: "green" },
       { label: "Subsidy Pending", value: "5", tone: "amber" },
-      { label: "Netmeter Pending", value: "2", tone: "blue" },
-    ],
-    colorStops: {
-      meshA: "rgba(255,190,92,0.28)",
-      meshB: "rgba(0,130,59,0.22)",
-      meshC: "rgba(27,54,93,0.22)",
-    },
-    badges: [
-      "Startup-friendly onboarding",
-      "India-first workflow design",
-      "Field-ready operations"
-    ],
-    trustIndicators: [
-      { label: "14-day free trial" },
-      { label: "No credit card" },
-      { label: "Cancel anytime" },
-      { label: "India-first platform" },
-      { label: "MNRE aligned" },
+      { label: "Net Meter Pending", value: "2", tone: "blue" },
     ],
   },
 
-  // Highlights Section (NEW)
+  // Highlights Section
   highlights: {
     title: "Why Solar Companies Choose techHind",
-    subtitle: "Built ground-up for India's booming solar industry",
+    subtitle: "Built around the way Indian solar EPC teams work",
     items: [
       {
         icon: "☀️",
-        stat: "India's #1",
-        title: "Solar-Specific CRM",
+        stat: "Made for solar",
+        title: "Solar fields and stages",
         description:
-          "The only CRM built exclusively for Solar EPC businesses — not a generic tool retrofitted for solar.",
+          "DISCOM, sanctioned load, scheme, roof type, net meter and subsidy are normal fields and stages. You do not have to build them yourself.",
         color: "from-[#00823b] to-[#1b365d]",
       },
       {
         icon: "🔄",
-        stat: "End-to-End",
-        title: "Complete Workflow",
+        stat: "End to end",
+        title: "One customer record",
         description:
-          "From first lead to final commissioning, handle every stage in one unified platform.",
+          "The inquiry becomes the quotation, the quotation becomes the order, and stock, payments and service stay on the same record.",
         color: "from-[#00823b] to-[#1b365d]",
       },
       {
         icon: "📱",
-        stat: "100% Mobile",
-        title: "Field Team Ready",
+        stat: "Mobile app",
+        title: "Ready for site teams",
         description:
-          "Your site teams can capture surveys, photos, and updates directly from the field — even offline.",
+          "Engineers record surveys, take photos, scan serial numbers and update stages from their phone.",
         color: "from-[#00823b] to-[#1b365d]",
       },
     ],
@@ -194,7 +168,7 @@ export const siteData = {
     title: "Everything You Need to Manage Your Solar Business",
     titleHighlight: "Manage Your Solar Business",
     description:
-      "A complete Solar Management System — 13 integrated modules from marketing leads and Meta ads through installation, inventory, kit assembly, B2B trading, and after-sales service.",
+      "Thirteen connected modules, from Meta leads and quotations to installation, stock, kit assembly, dealer sales and after-sales service.",
     items: platformModules.map(({ icon, title, description, subFeatures, slug }) => ({
       icon,
       title,
@@ -208,59 +182,21 @@ export const siteData = {
   about: {
     title: "Why Choose techHind?",
     subtitle:
-      "We're not just another CRM. We're your partner in building a more efficient and profitable solar business.",
+      "We build one product, for one industry, and we work closely with the teams who use it.",
   },
 
-  // Why techHind (NEW)
+  // Why techHind
   whyTechHind: {
     title: "techHind vs. Generic CRMs",
-    subtitle: "See why solar companies switch from generic tools to techHind",
-    features: [...platformDifferentiators],
+    subtitle:
+      "A general CRM is good at contacts and deals. This is what a solar EPC company needs on top of that.",
+    features: platformComparison,
   },
 
-  // Process Flow (NEW)
+  // Process Flow
   processFlow: platformWorkflow,
 
-  // Testimonials (kept for future enablement; currently hidden on homepage)
-  testimonials: {
-    title: "Trusted by Leading Solar EPC Companies Across India",
-    description:
-      "We proudly support EPC companies, manufacturers, and service providers from every corner of the solar industry.",
-    items: [
-      {
-        name: "Rajesh Patel",
-        company: "SunPower EPC Pvt. Ltd.",
-        role: "Managing Director",
-        content:
-          "techHind has completely transformed how we manage our projects. We went from chaotic WhatsApp groups to a streamlined system. Our team saves 3-4 hours every single day.",
-        rating: 5,
-        initials: "RP",
-        location: "Ahmedabad, Gujarat",
-      },
-      {
-        name: "Priya Sharma",
-        company: "GreenVolt Solar Solutions",
-        role: "Operations Head",
-        content:
-          "The quotation module alone was worth the switch. We now generate professional proposals in under 5 minutes and our close rate has improved by over 30% since using techHind.",
-        rating: 5,
-        initials: "PS",
-        location: "Jaipur, Rajasthan",
-      },
-      {
-        name: "Amit Desai",
-        company: "Surya EPC India",
-        role: "Project Director",
-        content:
-          "Finally a CRM that understands solar! The inventory tracking and field team mobile app are game changers for us. Our site engineers love the offline mode.",
-        rating: 5,
-        initials: "AD",
-        location: "Surat, Gujarat",
-      },
-    ],
-  },
-
-  // FAQ (NEW)
+  // FAQ
   faq: {
     title: "Frequently Asked Questions",
     subtitle: "Everything you need to know about techHind",
@@ -268,52 +204,52 @@ export const siteData = {
       {
         question: "Is techHind built specifically for solar companies?",
         answer:
-          "Yes! techHind is built exclusively for Solar EPC companies in India. Unlike generic CRMs, every feature — from lead management to commissioning checklists — is designed around the solar project lifecycle.",
+          "Yes. techHind is made for solar EPC companies, distributors and integrators in India. Leads, site surveys, quotations, orders, stock, net metering, subsidy and service all follow the steps of a solar project.",
       },
       {
         question: "Can my field engineers use techHind on mobile?",
         answer:
-          "Absolutely. techHind has a dedicated mobile app for field teams. Site engineers can capture survey data, upload photos, update project stages, and check in to job sites — even without an internet connection.",
+          "Yes. The techHind mobile app is made for field teams. Engineers can record surveys, take photos, scan serial numbers and update project stages from the site. The app needs an internet connection for most work.",
       },
       {
-        question: "Does techHind generate GST-compliant quotations?",
+        question: "Does techHind generate GST quotations?",
         answer:
-          "Yes. The quotation module is fully GST-ready. You can configure component pricing, add GST rates, include subsidy details, and generate branded PDF proposals in minutes.",
+          "Yes. The quotation has separate fields for equipment, price, GST rate, discount and subsidy. A manager can approve it, and you share a PDF with your own logo.",
       },
       {
         question: "How long does it take to get started?",
         answer:
-          "Most teams are fully onboarded within 1-2 days. We provide guided setup, data import assistance, and hands-on training for your team. You can also start with a 14-day free trial with no credit card required.",
+          "It depends on how much old data you want to bring in. We help you with the setup, data import and team training. You can start with a 14-day free trial, and no credit card is needed.",
       },
       {
         question: "Can techHind handle multiple branches or teams?",
         answer:
-          "Yes. techHind supports multi-branch structures with role-based access control. You can have different team members access specific projects, regions, or departments based on their role.",
+          "Yes. You can create branches, warehouses and roles. Each person sees only the screens and records that their role allows.",
       },
       {
         question: "Is my data secure?",
         answer:
-          "Data security is our top priority. techHind uses encrypted data storage, secure HTTPS connections, regular backups, and role-based access permissions to ensure your business data is always protected.",
+          "techHind works over a secure HTTPS connection. Access depends on the role you give each user, and approvals show who took the decision. You can remove a user's access at any time.",
       },
       {
-        question: "Does techHind integrate with WhatsApp or other tools?",
+        question: "Does techHind work with WhatsApp?",
         answer:
-          "Yes. techHind provides WhatsApp notifications for new leads, follow-up reminders, and project updates. We also offer API integrations for connecting with your existing tools.",
+          "Yes. techHind can send payment reminders to your customers through the WhatsApp Business platform, using approved message templates and your own WhatsApp Business number. Ask us about it during the demo.",
       },
       {
         question: "What kind of support do you provide?",
         answer:
-          "We offer email support, live chat, phone support, and dedicated onboarding assistance. Our support team has deep knowledge of the solar industry and can help with both technical and business process questions.",
+          "You can reach us by phone and email. We also help with setup and train your team when you start.",
       },
       {
-        question: "What is the price of solar CRM in India?",
+        question: "What is the price of techHind in India?",
         answer:
-          "techHind Solar CRM plans start from ₹12,999 per month (plus applicable taxes) on the yearly plan, with monthly plans from ₹14,999 per month. All plans include up to 200 users, lead management, project tracking, inventory, and a 14-day free trial. See full pricing at techhind.in/pricing.",
+          "Plans start from ₹12,999 per month plus tax on the yearly plan. The monthly plan is ₹14,999 per month plus tax. Every plan includes all modules, up to 200 users and a 14-day free trial. See the pricing page for details.",
       },
       {
         question: "How is techHind different from a generic CRM?",
         answer:
-          "Unlike generic CRMs such as Zoho or HubSpot, techHind Solar CRM is built exclusively for Indian solar EPC companies. It includes solar-specific workflows — site surveys, GST-ready quotations, MNRE compliance, subsidy tracking, DISCOM approvals, B2B trading, serialized inventory, commission management, and a SolarCRM mobile field app — that generic CRMs do not offer out of the box.",
+          "A general CRM such as Zoho or HubSpot manages contacts and deals, and you can extend it with setup work and other apps. techHind already includes what happens after the sale in a solar company: site surveys, stock with serial numbers, delivery challans, installation, net meter and subsidy stages, dealer orders, payments and warranty claims.",
       },
       ...platformFaqs,
     ],
@@ -323,82 +259,57 @@ export const siteData = {
   contactSection: {
     title: "Get in Touch",
     subtitle:
-      "Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
-  },
-
-  // Stats Section
-  stats: {
-    title: "Trusted by Solar EPC Companies Across India",
-    items: [
-      { value: "500", suffix: "+", label: "Active Projects", icon: "📊" },
-      { value: "50", suffix: "+", label: "EPC Companies", icon: "🏢" },
-      { value: "95", suffix: "%", label: "Customer Satisfaction", icon: "⭐" },
-      { value: "40", suffix: "%", label: "Time Saved", icon: "⚡" },
-    ],
+      "Tell us about your company and the part that takes the most time today. We will show you how it works in techHind.",
   },
 
   // Value Proposition
   valueProposition: {
-    title: "Transform Your Solar Business Operations",
-    subtitle: "See measurable results in weeks, not months",
+    title: "What Changes When Everything Is in One Place",
+    subtitle: "No separate sheets for sales, stock, sites and payments",
     benefits: [
       {
-        title: "Reduce Project Delays",
-        description: "Cut project completion time by up to 40% with real-time tracking and automated workflows",
-        icon: "⏱️",
+        title: "Fewer stuck projects",
+        description:
+          "See which orders have not moved, who owns the next step and which document is missing.",
       },
       {
-        title: "Increase Revenue",
-        description: "Close 30% more deals with intelligent lead management and automated follow-ups",
-        icon: "💰",
+        title: "Clear outstanding",
+        description:
+          "See what each customer still has to pay, split by direct payment, loan and post-dated cheque.",
       },
       {
-        title: "Improve Efficiency",
-        description: "Eliminate manual data entry and reduce administrative overhead by 60%",
-        icon: "🚀",
+        title: "Less typing",
+        description:
+          "Customer and system details move from the inquiry to the quotation, the order and the delivery challan.",
       },
       {
-        title: "Better Decision Making",
-        description: "Make data-driven decisions with comprehensive analytics and real-time insights",
-        icon: "📈",
+        title: "Numbers you can use",
+        description:
+          "Orders by stage, installed capacity, stock value and collections are ready on the dashboard.",
       },
-    ],
-  },
-
-  // Social Proof (kept for future enablement; currently hidden on homepage)
-  socialProof: {
-    title: "Trusted by Leading Solar Companies",
-    logos: [
-      { name: "SunPower EPC", placeholder: "SEPC" },
-      { name: "GreenVolt Solar", placeholder: "GVS" },
-      { name: "Surya EPC India", placeholder: "SEI" },
-      { name: "SolarTech Gujarat", placeholder: "STG" },
-      { name: "RenewMax Energy", placeholder: "RME" },
-      { name: "BrightSun EPC", placeholder: "BSE" },
-      { name: "EcoSolar India", placeholder: "ESI" },
-      { name: "SunRise Power", placeholder: "SRP" },
     ],
   },
 
   // Use Cases
   useCases: {
-    title: "Built for Every Solar Business Need",
-    subtitle: "Whether you're a startup or enterprise, techHind scales with you",
+    title: "Where techHind Fits",
+    subtitle: "Every plan has all the modules. Start with the ones you need first.",
     cases: [
       {
-        title: "Small EPC Companies",
-        description: "Start managing up to 50 projects efficiently with our Starter plan",
-        features: ["Basic lead management", "Project tracking", "Mobile access"],
+        title: "Residential Rooftop EPCs",
+        description:
+          "Many small jobs at the same time, each with a DISCOM file, a subsidy claim and a balance to collect.",
+        features: ["Stage view for every order", "Net meter and subsidy tracking", "Payment follow-ups"],
       },
       {
-        title: "Growing Businesses",
-        description: "Scale operations with unlimited projects and advanced features",
-        features: ["Advanced analytics", "Team collaboration", "Custom integrations"],
+        title: "Commercial and Multi-Branch EPCs",
+        description: "Larger projects with more people, more warehouses and more approvals.",
+        features: ["Branches and user roles", "Quotation approval", "Purchase orders and stock transfers"],
       },
       {
-        title: "Enterprise Organizations",
-        description: "Enterprise-grade solution with dedicated support and custom development",
-        features: ["Dedicated account manager", "Custom features", "On-premise option"],
+        title: "Distributors and Dealers",
+        description: "Trading in panels and inverters, with or without your own installation work.",
+        features: ["Dealer quotes, orders and invoices", "Stock with serial numbers", "Shipments and dealer outstanding"],
       },
     ],
   },
@@ -407,10 +318,17 @@ export const siteData = {
   footer: {
     links: {
       product: [
-        { name: "All Features", href: "/features" },
         { name: "Solar CRM", href: "/solar-crm" },
+        { name: "Solar EPC Software", href: "/solar-epc-software" },
+        { name: "All Features", href: "/features" },
         { name: "Lead Management", href: "/features/solar-lead-management" },
+        { name: "Quotations", href: "/features/solar-quotation-software" },
+        { name: "Order Management", href: "/features/solar-order-management" },
+        { name: "Inventory", href: "/features/solar-inventory-software" },
         { name: "Production / Assembly", href: "/features/solar-production-assembly" },
+        { name: "B2B Trading", href: "/features/b2b-solar-trading" },
+        { name: "Payment Tracking", href: "/features/solar-payment-tracking" },
+        { name: "Service & Warranty", href: "/features/solar-service-warranty" },
         { name: "Pricing", href: "/pricing" },
       ],
       company: [
@@ -420,7 +338,6 @@ export const siteData = {
       resources: [
         { name: "Blog", href: "/blog" },
         { name: "Solar CRM vs Zoho", href: "/solar-crm-vs-zoho" },
-        { name: "Solar EPC Software", href: "/solar-epc-software" },
         { name: "FAQ", href: "/#faq" },
         { name: "Platform Handbook", href: handbookPdfUrl },
       ],

@@ -11,13 +11,15 @@ export type PlatformFeature = {
   howItWorks: string[];
   screenshots: { src: string; alt: string }[];
   relatedSlugs: string[];
+  /** Blog guide linked from this page. */
+  guideSlug: string;
 };
 
 export const platformFeatures: PlatformFeature[] = [
   {
     slug: "solar-lead-management",
     title: "Solar Lead Management & Meta Integration",
-    metaTitle: "Solar Lead Management Software India | Meta Lead Ads CRM",
+    metaTitle: "Solar Lead Management Software with Meta Ads",
     metaDescription:
       "Capture and qualify solar leads with kanban pipeline, Meta Facebook Instagram Lead Ads sync, bulk import, and assignment — built for Indian EPC companies.",
     keywords: [
@@ -46,16 +48,21 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     screenshots: [
       {
+        src: "/platform/solar-lead-follow-up-log.png",
+        alt: "Solar lead screen with call form, outcome and call history in techHind",
+      },
+      {
         src: "/platform/marketing-leads-kanban.png",
-        alt: "Solar marketing leads kanban pipeline in techHind CRM",
+        alt: "Solar leads board with New, Viewed, Follow Up and Converted columns in techHind",
       },
     ],
     relatedSlugs: ["solar-quotation-software", "solar-order-management"],
+    guideSlug: "solar-lead-management-software",
   },
   {
     slug: "solar-quotation-software",
     title: "Solar Quotation Software",
-    metaTitle: "Solar Quotation Software India | GST-Ready Proposals",
+    metaTitle: "Solar Quotation Software with GST",
     metaDescription:
       "Generate GST-ready solar quotation PDFs with dynamic pricing, manager approval, and branded templates. Built for Indian solar EPC companies.",
     keywords: [
@@ -85,16 +92,17 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     screenshots: [
       {
-        src: "/platform/quotation-pdf-preview.png",
-        alt: "GST-ready solar quotation PDF preview in techHind",
+        src: "/platform/solar-quotation-form.png",
+        alt: "Solar quotation form with customer, project, panel and warranty fields in techHind",
       },
     ],
     relatedSlugs: ["solar-lead-management", "solar-order-management"],
+    guideSlug: "solar-quotation-software-india",
   },
   {
     slug: "solar-order-management",
     title: "Solar Order & Project Management",
-    metaTitle: "Solar EPC Project Management Software India",
+    metaTitle: "Solar Project Management Software India",
     metaDescription:
       "Manage solar orders from quotation to installation — confirmation pipeline, fabrication, serial capture, delivery challans, and commission tracking for EPC companies.",
     keywords: [
@@ -125,11 +133,12 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     screenshots: [
       {
-        src: "/platform/confirm-order-pipeline.png",
-        alt: "Solar order confirmation pipeline in techHind CRM",
+        src: "/platform/solar-order-stages.png",
+        alt: "Solar order with eleven stages from estimate to subsidy in techHind",
       },
     ],
     relatedSlugs: ["solar-quotation-software", "solar-inventory-software", "solar-production-assembly"],
+    guideSlug: "solar-project-management-software-india",
   },
   {
     slug: "solar-inventory-software",
@@ -164,18 +173,23 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     screenshots: [
       {
-        src: "/platform/stocks.png",
-        alt: "Solar component stock levels by warehouse in techHind",
+        src: "/platform/solar-serial-inventory-report.png",
+        alt: "Serial number report for solar panels and inverters in techHind",
+      },
+      {
+        src: "/platform/solar-stock-dashboard.png",
+        alt: "Solar stock dashboard by product type and warehouse in techHind",
       },
     ],
     relatedSlugs: ["solar-order-management", "b2b-solar-trading", "solar-production-assembly"],
+    guideSlug: "solar-inventory-software-epc",
   },
   {
     slug: "solar-production-assembly",
     title: "Solar Production & Kit Assembly",
-    metaTitle: "Solar Production & Kit Assembly Software India | BOM & Work Orders",
+    metaTitle: "Solar Kit Assembly and BOM Software",
     metaDescription:
-      "Plan in-house solar kit assembly with versioned BOMs, work orders, shortage picklists, atomic production booking, scrap control, and serial genealogy — inside techHind Solar CRM.",
+      "Assemble solar kits in your own warehouse: bill of materials, work orders, shortage pick lists, one-step stock booking, scrap and serial number tracking.",
     keywords: [
       "solar production software India",
       "solar kit assembly software",
@@ -190,11 +204,11 @@ export const platformFeatures: PlatformFeature[] = [
       "Give warehouse and production teams a manufacturing loop inside the same Solar Management System that runs inventory, B2B, and project dispatch — without spreadsheets or a separate MES.",
     capabilities: [
       "Versioned BOM Master with material and operation standard costs",
-      "Work orders with approval-gated BOM snapshot freeze",
+      "Work orders with approval that keep the BOM version they started with",
       "Shortage-aware picklist PDFs for warehouse picking",
-      "Atomic production booking — component issue + finished-good receipt",
-      "Backflush consumption with scrap, rejection, and substitute components",
-      "Serial genealogy from finished good back to consumed component serials",
+      "One booking that takes parts out of stock and adds the finished kit",
+      "Automatic use of parts, with scrap, rejected and substitute parts",
+      "Serial history from the finished kit back to each part inside it",
       "Production dashboard KPIs, pipeline board, and Excel exports",
       "Branded work order and picklist PDF documents",
     ],
@@ -206,16 +220,17 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     screenshots: [
       {
-        src: "/platform/stocks.png",
-        alt: "Warehouse stock levels that feed solar kit assembly and finished goods in techHind",
+        src: "/platform/solar-bill-of-materials.png",
+        alt: "Bill of materials list for standard solar system sizes in techHind",
       },
     ],
     relatedSlugs: ["solar-inventory-software", "b2b-solar-trading", "solar-order-management"],
+    guideSlug: "solar-production-assembly-software",
   },
   {
     slug: "b2b-solar-trading",
     title: "B2B Solar Trading",
-    metaTitle: "B2B Solar Dealer Software India | Quotes, Orders & Invoices",
+    metaTitle: "Solar Dealer and Distributor Software",
     metaDescription:
       "B2B solar trading module for dealer quotes, sales orders, shipments, invoices, and payment outstanding — integrated with EPC operations in techHind.",
     keywords: [
@@ -246,10 +261,11 @@ export const platformFeatures: PlatformFeature[] = [
     screenshots: [
       {
         src: "/platform/b2b-sales-orders.png",
-        alt: "B2B solar sales orders list in techHind CRM",
+        alt: "Solar dealer sales orders with status and warehouse in techHind",
       },
     ],
     relatedSlugs: ["solar-inventory-software", "solar-payment-tracking"],
+    guideSlug: "solar-inventory-software-epc",
   },
   {
     slug: "solar-payment-tracking",
@@ -265,7 +281,7 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     headline: "Payments & Outstanding Tracking",
     summary:
-      "Record customer payments, monitor outstanding balances across all orders, run payment audits with approval, and automate follow-up reminders for collections.",
+      "Record customer payments, monitor outstanding balances across all orders, run payment audits with approval, and plan follow-ups for every balance.",
     businessPurpose:
       "Give finance teams real-time visibility into collections and outstanding amounts tied to every solar project.",
     capabilities: [
@@ -284,11 +300,16 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     screenshots: [
       {
-        src: "/platform/confirm-order-pipeline.png",
-        alt: "Solar order and payment pipeline in techHind CRM",
+        src: "/platform/solar-outstanding-report.png",
+        alt: "Outstanding payments split by direct, loan and PDC in techHind",
+      },
+      {
+        src: "/platform/solar-payment-follow-up.png",
+        alt: "Payment follow-up form with outcome and next date in techHind",
       },
     ],
     relatedSlugs: ["solar-order-management", "b2b-solar-trading"],
+    guideSlug: "solar-payment-tracking-software",
   },
   {
     slug: "solar-service-warranty",
@@ -323,11 +344,12 @@ export const platformFeatures: PlatformFeature[] = [
     ],
     screenshots: [
       {
-        src: "/platform/service-tickets.png",
-        alt: "Solar service ticket management in techHind CRM",
+        src: "/platform/service-dashboard.png",
+        alt: "Solar service dashboard with ticket status and warranty claims in techHind",
       },
     ],
     relatedSlugs: ["solar-order-management", "solar-inventory-software"],
+    guideSlug: "solar-inventory-software-epc",
   },
 ];
 

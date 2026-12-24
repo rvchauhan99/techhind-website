@@ -20,7 +20,7 @@ export default function FeaturesHubStructuredData() {
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Solar CRM Features | techHind",
+    name: "Solar CRM Features and Modules",
     url: `${SITE_URL}/features`,
     description:
       "Complete Solar Management System features for Indian EPC companies — leads, quotations, orders, inventory, B2B, payments, and service.",

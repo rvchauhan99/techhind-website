@@ -1,5 +1,3 @@
-"use client";
-
 import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -18,7 +16,7 @@ function FooterLink({ href, name }: { href: string; name: string }) {
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-gray-400 hover:text-[#00823b] transition-colors text-sm"
+        className="text-gray-300 hover:text-[#4ade80] transition-colors text-sm"
       >
         {name}
       </a>
@@ -26,13 +24,13 @@ function FooterLink({ href, name }: { href: string; name: string }) {
   }
   if (href.startsWith("/") && !href.startsWith("/#")) {
     return (
-      <Link href={href} className="text-gray-400 hover:text-[#00823b] transition-colors text-sm">
+      <Link href={href} className="text-gray-300 hover:text-[#4ade80] transition-colors text-sm">
         {name}
       </Link>
     );
   }
   return (
-    <a href={href} className="text-gray-400 hover:text-[#00823b] transition-colors text-sm">
+    <a href={href} className="text-gray-300 hover:text-[#4ade80] transition-colors text-sm">
       {name}
     </a>
   );
@@ -50,7 +48,7 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
             {/* Company Info */}
             <div className="lg:col-span-2">
-              <div className="flex items-center mb-6">
+              <div className="inline-flex items-center mb-6 rounded-lg bg-white px-3 py-2">
                 <Image
                   src="/logo-transparent.png"
                   alt="techHind - Solar CRM for EPC Companies"
@@ -59,24 +57,24 @@ export default function Footer() {
                   className="h-10 w-auto"
                 />
               </div>
-              <p className="text-gray-400 mb-6 max-w-md leading-relaxed">{company.tagline}</p>
+              <p className="text-gray-300 mb-6 max-w-md leading-relaxed">{company.tagline}</p>
 
               {/* Contact Info */}
               <div className="space-y-3 mb-8">
                 <div className="flex items-center space-x-3 text-sm group">
-                  <Mail className="h-5 w-5 text-[#00823b]" />
-                  <a href={`mailto:${contact.email}`} className="hover:text-[#00823b] transition-colors">
+                  <Mail className="h-5 w-5 text-[#4ade80]" />
+                  <a href={`mailto:${contact.email}`} className="hover:text-[#4ade80] transition-colors">
                     {contact.email}
                   </a>
                 </div>
                 <div className="flex items-center space-x-3 text-sm group">
-                  <Phone className="h-5 w-5 text-[#00823b]" />
-                  <a href={`tel:${contact.phone}`} className="hover:text-[#00823b] transition-colors">
+                  <Phone className="h-5 w-5 text-[#4ade80]" />
+                  <a href={`tel:${contact.phone}`} className="hover:text-[#4ade80] transition-colors">
                     {contact.phone}
                   </a>
                 </div>
                 <div className="flex items-center space-x-3 text-sm">
-                  <MapPin className="h-5 w-5 text-[#00823b]" />
+                  <MapPin className="h-5 w-5 text-[#4ade80]" />
                   <span>{contact.address}</span>
                 </div>
               </div>
@@ -95,7 +93,7 @@ export default function Footer() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`techHind on ${platform}`}
-                      className="text-gray-400 hover:text-[#00823b] transition-colors"
+                      className="text-gray-300 hover:text-[#4ade80] transition-colors"
                     >
                       <Icon className="h-5 w-5" />
                     </a>
@@ -106,7 +104,7 @@ export default function Footer() {
 
             {/* Product Links */}
             <div>
-              <h3 className="text-white font-bold mb-6 text-lg">Product</h3>
+              <h2 className="text-white font-bold mb-6 text-lg">Product</h2>
               <ul className="space-y-3">
                 {footer.links.product.map((link) => (
                   <li key={link.name}>
@@ -118,7 +116,7 @@ export default function Footer() {
 
             {/* Company Links */}
             <div>
-              <h3 className="text-white font-bold mb-6 text-lg">Company</h3>
+              <h2 className="text-white font-bold mb-6 text-lg">Company</h2>
               <ul className="space-y-3">
                 {footer.links.company.map((link) => (
                   <li key={link.name}>
@@ -130,7 +128,7 @@ export default function Footer() {
 
             {/* Resources Links */}
             <div>
-              <h3 className="text-white font-bold mb-6 text-lg">Resources</h3>
+              <h2 className="text-white font-bold mb-6 text-lg">Resources</h2>
               <ul className="space-y-3">
                 {footer.links.resources.map((link) => (
                   <li key={link.name}>
@@ -144,8 +142,8 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-gray-700/50 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-              <p className="text-gray-400 text-sm">
-                © {currentYear} <span className="text-[#00823b]">{company.name}</span>. All rights reserved.
+              <p className="text-gray-300 text-sm">
+                © {currentYear} <span className="text-[#4ade80]">{company.name}</span>. All rights reserved.
                 Made with ❤️ for Indian Solar Industry.
               </p>
               <div className="flex space-x-6">
@@ -161,7 +159,7 @@ export default function Footer() {
                         ? "/data-deletion"
                         : "#"
                     }
-                    className="text-gray-400 hover:text-[#00823b] transition-colors text-sm"
+                    className="text-gray-300 hover:text-[#4ade80] transition-colors text-sm"
                   >
                     {link}
                   </a>

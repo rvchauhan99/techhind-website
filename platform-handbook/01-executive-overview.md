@@ -34,7 +34,7 @@ TechHind Solar CRM is a complete **Solar Management System** for EPC companies, 
 
 **Built for solar** — Project schemes, DISCOM, subsidy docs, panel/inverter serial tracking, installation sign-off.
 
-**In-house kit assembly** — Versioned BOMs, work orders, shortage picklists, and atomic production booking with serial genealogy.
+**In-house kit assembly** — Bills of materials with saved versions, work orders, pick lists that show shortages, and serial numbers for every part inside a kit.
 
 **Role-based access** — Each team sees what they need; management controls permissions.
 
@@ -44,4 +44,4 @@ TechHind Solar CRM is a complete **Solar Management System** for EPC companies, 
 
 ## Demo Environment
 
-Screenshots in this handbook are from the live demo at **https://demo.techhind.in**.
+Screenshots in this handbook are from the demo system at **https://demo.techhind.in**. Names and phone numbers are hidden.

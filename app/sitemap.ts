@@ -4,6 +4,7 @@ import { SITEMAP_LAST_MODIFIED } from "./config/sitemapDates";
 import { featureSlugs } from "./data/platformFeatures";
 import { pillarPages } from "./data/pillarPages";
 import { getAllBlogPosts } from "./lib/blog";
+import { getCaseStudies } from "./lib/proof";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const featureEntries = featureSlugs.map((slug) => ({
@@ -34,6 +35,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.65,
   }));
 
+  const customerEntries = getCaseStudies().map((story) => ({
+    url: `${SITE_URL}/customers/${story.slug}`,
+    lastModified: story.date,
+    changeFrequency: "yearly" as const,
+    priority: 0.6,
+  }));
+
   return [
     {
       url: SITE_URL,
@@ -51,6 +59,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...pillarEntries,
     blogIndex,
     ...blogEntries,
+    ...customerEntries,
     {
       url: `${SITE_URL}/pricing`,
       lastModified: SITEMAP_LAST_MODIFIED["/pricing"],

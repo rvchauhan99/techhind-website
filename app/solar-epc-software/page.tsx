@@ -5,7 +5,7 @@ import { buildPageMetadata } from "../config/metadata";
 import { solarEpcSoftwarePillar } from "../data/pillarPages";
 
 export const metadata = buildPageMetadata({
-  title: solarEpcSoftwarePillar.metaTitle.replace(" | techHind", ""),
+  title: solarEpcSoftwarePillar.metaTitle,
   description: solarEpcSoftwarePillar.metaDescription,
   path: solarEpcSoftwarePillar.path,
   keywords: solarEpcSoftwarePillar.keywords,

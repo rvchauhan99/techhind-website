@@ -1,8 +1,9 @@
 "use client";
 
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { siteData } from "../data/siteData";
+import { trackEvent } from "../lib/analytics";
 
 export default function Contact() {
   const { contact, contactSection } = siteData;
@@ -36,6 +37,7 @@ export default function Contact() {
       const data = await response.json();
 
       if (response.ok) {
+        trackEvent("generate_lead", { method: "contact_form" });
         setSubmitStatus({
           type: "success",
           message: data.message || "Thank you for your message! We'll get back to you soon.",
@@ -47,7 +49,7 @@ export default function Contact() {
           message: data.error || "Failed to send message. Please try again.",
         });
       }
-    } catch (error) {
+    } catch {
       setSubmitStatus({
         type: "error",
         message: "An error occurred. Please try again later.",
@@ -101,7 +103,7 @@ export default function Contact() {
   }, []);
 
   return (
-    <section id="contact" className="scroll-mt-24 py-24 bg-gradient-to-b from-white via-[#f8fafc] to-white relative overflow-hidden">
+    <section id="contact" className="scroll-mt-24 py-14 sm:py-24 bg-gradient-to-b from-white via-[#f8fafc] to-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(0,102,46,0.1),transparent_50%)]"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-6xl mx-auto">
@@ -152,6 +154,25 @@ export default function Contact() {
                     <h4 className="font-bold text-dark-900 mb-1 text-lg">Phone</h4>
                     <a href={`tel:${contact.phone}`} className="text-gray-600 hover:text-primary-teal transition-colors">
                       {contact.phone}
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start space-x-4 group">
+                  <div className="w-14 h-14 bg-gradient-to-br from-[#00823b] to-[#1b365d] rounded-xl flex items-center justify-center flex-shrink-0 shadow-soft group-hover:scale-110 transition-transform">
+                    <MessageCircle className="h-7 w-7 text-white" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-dark-900 mb-1 text-lg">WhatsApp</h4>
+                    <a
+                      href={`https://wa.me/${contact.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
+                        "Hello techHind, I would like to know more about the solar CRM."
+                      )}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-600 hover:text-primary-teal transition-colors"
+                    >
+                      Chat with us
                     </a>
                   </div>
                 </div>

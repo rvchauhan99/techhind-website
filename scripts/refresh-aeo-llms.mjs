@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase 4 — Refresh public/llms.txt and llms-full.txt from handbook + site facts.
+ * Refresh public/llms.txt and llms-full.txt from handbook + site facts.
  *
  * Usage:
  *   node scripts/refresh-aeo-llms.mjs
@@ -13,8 +13,7 @@ import {
   PUBLIC_DIR,
   HANDBOOK_DIR,
   todayISO,
-  loadBlogPosts,
-  appendGithubOutput,
+  loadPosts,
 } from "./lib/seo-common.mjs";
 
 const dryRun = process.argv.includes("--dry-run");
@@ -31,7 +30,6 @@ function buildLlmsTxt(posts) {
 
   const blogLines = posts
     .filter((p) => p.status === "published")
-    .slice(0, 12)
     .map((p) => `- ${p.title}: https://techhind.in/blog/${p.slug}`)
     .join("\n");
 
@@ -43,7 +41,7 @@ function buildLlmsTxt(posts) {
 
 ${about}
 
-techHind (Techhind Private Limited) is a cloud Solar CRM built exclusively for Indian solar EPC companies, distributors, and integrators.
+techHind (Techhind Private Limited) makes a cloud solar CRM for Indian solar EPC companies, distributors and integrators.
 
 ## Integrated Modules
 
@@ -98,7 +96,7 @@ https://techhind.in/TechHind-Solar-CRM-Handbook.pdf
 - Service & Warranty: https://techhind.in/features/solar-service-warranty
 - Pricing: https://techhind.in/pricing
 
-## Recent Blog Posts
+## Guides
 
 ${blogLines || "- https://techhind.in/blog"}
 
@@ -147,7 +145,7 @@ ${blog}
 }
 
 function main() {
-  const posts = loadBlogPosts();
+  const posts = loadPosts();
   const llms = buildLlmsTxt(posts);
   const full = buildLlmsFull(posts);
   const llmsPath = path.join(PUBLIC_DIR, "llms.txt");
@@ -155,7 +153,6 @@ function main() {
 
   if (dryRun) {
     console.log(llms.slice(0, 500) + "\n...");
-    appendGithubOutput({ changed: "false", dry_run: "true" });
     return;
   }
 
@@ -163,7 +160,6 @@ function main() {
   fs.writeFileSync(fullPath, full);
   console.log(`Updated ${llmsPath}`);
   console.log(`Updated ${fullPath}`);
-  appendGithubOutput({ changed: "true" });
 }
 
 main();

@@ -19,7 +19,7 @@ Generate branded **quotation PDFs**, **order documents**, **work order / picklis
 Connect **Meta (Facebook/Instagram) Lead Ads** so campaign leads flow directly into your sales pipeline with source tracking and assignment.
 
 ### In-house production / assembly
-Define versioned **BOMs**, plan **work orders**, print shortage-aware **picklists**, and post atomic **production bookings** that issue components and receive finished goods with serial genealogy.
+Save each **bill of materials** with versions, plan **work orders** and print **pick lists** that show shortages. One **booking** takes the parts out of stock and adds the finished kit, with the serial numbers inside it.
 
 ### Real-time visibility
 Dashboards, pipeline boards, and KPI strips give management an up-to-date picture of sales, execution backlog, production value, outstanding payments, and service workload.
@@ -34,7 +34,7 @@ Approval workflows for quotations, installations, payments, commissions, and wor
 | Sales & marketing | Leads, inquiries, quotations, follow-ups |
 | Operations | Orders, fabrication, installation, delivery |
 | Warehouse | Stock, purchase orders, challans, serial tracking |
-| Production | BOM Master, work orders, assembly booking, FG stock |
+| Production | Bills of materials, work orders, kit booking, finished stock |
 | Finance | Payments, outstanding, B2B invoicing, commission |
 | Service | Tickets, warranty claims, material requests |
 | Management | Dashboards, reports, approvals |

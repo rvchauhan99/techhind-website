@@ -10,8 +10,8 @@ Provide management and finance with standardized reports and compliance visibili
 - Review **payment audit** for approval history
 - Track **document audit** for upload and approval trail
 
-## Screenshot
+## On Screen
 
-![Payments report](../assets/screenshots/reports-payments.png){.hero}
+![Payments report with charts by month and payment mode](../../public/platform/reports-payments.png)
 
-*B2C payments report for finance review.*
+*Payments report for collection review.*

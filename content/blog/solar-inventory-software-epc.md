@@ -1,54 +1,118 @@
 ---
-title: "Solar inventory software EPC: Full Solar CRM & Management System for Indian EPCs"
-description: "Learn how Indian Solar EPC companies use solar inventory software EPC as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC."
-slug: "solar-inventory-software-epc"
-date: "2026-08-17"
-status: "published"
-author: "techHind"
-keywords: ["solar inventory software EPC", "solar CRM India", "solar management system India"]
-updated: "2026-10-14"
+title: "Solar panel and inverter serial number tracking: a guide for EPC companies"
+metaTitle: "Solar Panel & Inverter Serial Number Tracking Guide"
+description: "How to track solar panel and inverter serial numbers from goods receipt to warranty claim: five recording points, a stock check routine and how to handle swaps."
+slug: solar-inventory-software-epc
+date: 2026-08-17
+updated: 2026-12-24
+status: published
+author: techHind
+keywords:
+  - solar panel serial number tracking
+  - inverter serial number tracking
+  - solar inventory management
+  - solar warranty claim
+relatedFeatures:
+  - solar-inventory-software
+  - solar-service-warranty
+linkedin: |
+  A customer calls in the third year. One panel has a fault. The manufacturer asks for the serial number and proof of supply.
+
+  Can your team find both in five minutes?
+
+  Serial tracking only works if you record the number at five points:
+
+  1. When material arrives
+  2. When it moves between warehouses
+  3. When it leaves for the site
+  4. When it is installed
+  5. When it is replaced
+
+  Miss one point and the chain is broken.
+
+  The guide covers what to record at each point, how to check stock without closing the warehouse, and what to do when an installer swaps a panel on site.
+
+  https://techhind.in/blog/solar-inventory-software-epc
+
+  #SolarEPC #SolarInventory #SolarIndia
 ---
 
-*(Updated 2026-10-14 — refreshed for clarity and search intent.)*
+Panels and inverters are the most expensive things in your warehouse, and each one carries its own identity. If you know where every serial number is, warranty claims are simple and missing stock is found in a day. If you do not, both become arguments.
 
-Indian Solar EPC teams researching **solar inventory software EPC** usually need more than a single-feature tool. They need a **complete Solar CRM / Solar Management System** that connects lead → site visit → quotation → order → install → stock → payments → after-sales.
+## Why the serial number matters
 
-## What changed in this refresh
+- **Warranty.** The manufacturer asks for the serial number and proof of supply. Without them, you may pay for the replacement yourself.
+- **Theft and mix-ups.** A count tells you that two panels are missing. A serial number tells you which two, and who handled them last.
+- **Project papers.** Installation reports usually ask for the serial numbers of panels and inverters.
+- **Recalls and bad batches.** If one batch has a fault, you can list every customer who received it.
 
-- Stronger full-platform positioning (not a point solution)
-- Clearer buyer checklist for EPC owners
-- Tighter internal links to money pages
+## Record it at five points
 
-## Why this topic matters for EPCs
+| Point | Who | What to record |
+|---|---|---|
+| 1. Goods receipt | Store | Serial number, model, supplier invoice, date, warehouse |
+| 2. Transfer | Both stores | Serial numbers sent and received, with any difference |
+| 3. Dispatch | Store | Serial numbers on the delivery challan, order number, vehicle |
+| 4. Installation | Installer | Serial numbers fixed on this roof, with photos |
+| 5. Replacement | Service | Old serial, new serial, reason, claim number |
 
-Learn how Indian Solar EPC companies use solar inventory software EPC as part of a complete Solar CRM / Solar Management System — lead to install, stock, B2B, payments, and AMC.
+The fourth point is the one most teams skip. Material sent to a site is not always the material installed there. Match point 3 and point 4 on the day of installation, while the team is still near the site.
 
-## What a full Solar CRM should include
+## How to receive a truck properly
 
-- Pre-Sales — Marketing leads, Meta campaigns, inquiries, site visits, quotations
-- Sales — Orders from quotation to confirmation, amendments, payments
-- Execution — Fabrication, installation approval, delivery challans
-- Supply chain — Suppliers, purchase orders, stock, serialized inventory
-- Production / Assembly — BOM Master, work orders, picklists, kit booking into finished goods
-- B2B — Dealer quotes, orders, shipments, invoices
+1. Match the vehicle's papers with your purchase order before unloading.
+2. Count the boxes, and check each one for wet or broken corners.
+3. Scan the barcodes. Typing fifty long serial numbers by hand will create mistakes.
+4. Compare the scanned list with the supplier's packing list.
+5. Write any shortage or damage on the delivery receipt before the driver leaves, and take photos.
+6. Keep damaged pieces in a separate place, marked as not for dispatch.
 
-## How techHind covers it
+Only then add the stock. If you add it first and check it later, somebody will dispatch a cracked panel.
 
-techHind is a Solar Management System for Indian EPC companies, distributors, and integrators. Evaluate the full path on [Solar CRM](/solar-crm), [Solar EPC software](/solar-epc-software), and [features](/features) — then [pricing](/pricing).
+![Serial number report with status and warehouse](/platform/solar-serial-inventory-report.png "Each serial number has a status, a warehouse and the order it was issued to. Demo data")
 
-## Practical next step
+## Use four clear statuses
 
-Book a demo of the full lead-to-install walkthrough, or start a 14-day free trial. Judge daily ops — not one screen.
+Every serial number should be in exactly one of these:
 
-## FAQ
+- **Available:** in the warehouse, free to use
+- **Reserved:** kept for a confirmed order
+- **Issued:** sent to a customer order or a dealer
+- **Blocked:** damaged, under claim or waiting for a decision
 
-### Is techHind only about solar inventory software EPC?
-No. That search phrase is one entry point. techHind covers the full solar EPC lifecycle.
+"Reserved" is the status that prevents fights. Without it, the salesperson sees 40 panels and promises them, while operations has already planned them for two other houses.
 
-### Does techHind offer a free trial?
-Yes — 14 days, no payment required.
+## Check stock without closing the warehouse
 
+A full yearly count is painful, so teams avoid it. Do a small one often instead:
 
-### Related reading
-- [B2B solar trading software: Full Solar CRM & Management System for Indian EPCs](/blog/b2b-solar-trading-software)
-- [Complete Solar CRM India: One System from Lead to AMC](/blog/complete-solar-crm-india)
+- **Every week:** pick one panel model and one inverter model. Count them and scan ten random pieces.
+- **Every month:** count all inverters. They are few, small and costly.
+- **Every quarter:** count all panels, one warehouse at a time.
+
+When the count is wrong, find the reason before you correct the number. The usual ones are a dispatch without a challan, a return that nobody entered, or a transfer that was sent but never received.
+
+## When the site uses a different panel
+
+It happens. A panel breaks on the roof and the installer takes one meant for another house. Do not punish the swap. Punish the silence. Give the installer a simple rule: send a photo of both serial numbers before leaving the site. The store then updates both orders the same day.
+
+Handle returns in the same way. Extra panels that come back must be scanned in again and not simply added back to the count.
+
+## A warranty claim, step by step
+
+1. The customer reports a fault. Open their order and get the serial number and installation date.
+2. Check whether the product warranty or the performance warranty applies.
+3. Collect photos, readings and the supply invoice.
+4. Send the claim and note the claim number against the serial number.
+5. When the replacement arrives, record the new serial number on the customer's order.
+6. Keep the old one as blocked until the manufacturer takes it back or closes the claim.
+
+If the information is ready, steps 1 to 3 take minutes. For most companies without tracking, they take days.
+
+## Is a spreadsheet enough?
+
+For one warehouse and a few jobs a month, yes. Use one row for each serial number, and never one row for each delivery. A spreadsheet stops working when two people update it at once, when you have a second warehouse, or when dealers also take stock from you.
+
+## Doing this in techHind
+
+In techHind you enter or scan serial numbers when goods arrive against a purchase order. Confirmed orders reserve stock. The delivery challan issues the serial numbers, and the installer records them at the site. Every serial number has its own history, and a [service ticket or warranty claim](/features/solar-service-warranty) can open the original order directly. If you build your own kits, the next step is our guide to [solar BOM and kit assembly](/blog/solar-production-assembly-software).

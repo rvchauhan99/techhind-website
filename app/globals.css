@@ -126,30 +126,6 @@
     animation-delay: 1.5s;
   }
 
-  /* === NEW: Infinite Marquee === */
-  @keyframes marquee {
-    0% {
-      transform: translateX(0);
-    }
-    100% {
-      transform: translateX(-50%);
-    }
-  }
-
-  .animate-marquee {
-    animation: marquee 28s linear infinite;
-  }
-
-  .animate-marquee:hover {
-    animation-play-state: paused;
-  }
-
-  /* === NEW: Scroll-triggered entrance === */
-  .highlight-card.animate-in {
-    opacity: 1 !important;
-    transform: translateY(0) !important;
-  }
-
   /* === NEW: Gradient primary utility (referenced by some components) === */
   .bg-gradient-primary {
     background: linear-gradient(135deg, #00823b 0%, #1b365d 100%);

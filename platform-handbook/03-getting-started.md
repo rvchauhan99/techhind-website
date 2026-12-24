@@ -4,8 +4,6 @@
 
 Open your organization URL (e.g. `https://demo.techhind.in`) and sign in with your email and password.
 
-![Login screen](../assets/screenshots/auth-login.png){.hero}
-
 ## Navigation
 
 The **sidebar** shows modules assigned to your role. Use **menu search** to find any screen quickly. The **notification bell** shows alerts; **global search** finds records across modules.
@@ -14,7 +12,7 @@ The **sidebar** shows modules assigned to your role. Use **menu search** to find
 
 Your landing page shows KPIs, sales pipeline, and recent orders — a daily snapshot for management and sales.
 
-![Home dashboard](../assets/screenshots/dashboard-home.png){.hero}
+![Home dashboard with order stages and charts](../public/platform/dashboard-home.png)
 
 ## Typical First Steps
 

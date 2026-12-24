@@ -1,0 +1,28 @@
+{
+  "metrics": [
+    {
+      "published": false,
+      "label": "kW installed by our customers",
+      "value": 0,
+      "suffix": " kW",
+      "asOf": "",
+      "source": ""
+    },
+    {
+      "published": false,
+      "label": "Solar projects managed",
+      "value": 0,
+      "suffix": "",
+      "asOf": "",
+      "source": ""
+    },
+    {
+      "published": false,
+      "label": "Quotations created",
+      "value": 0,
+      "suffix": "",
+      "asOf": "",
+      "source": ""
+    }
+  ]
+}

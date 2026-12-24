@@ -18,20 +18,8 @@ Coordinate field execution after order confirmation — shop fabrication, on-sit
 3. Manager approves installation
 4. Warehouse creates challan and confirms delivery
 
-## Screenshots
+## On Screen
 
-![Execution board](../assets/screenshots/fabrication-installation.png){.hero}
+![New delivery challan form linked to an order](../../public/platform/solar-delivery-challan-form.png)
 
-*Fabrication and installation progress board.*
-
-![Installation approval](../assets/screenshots/installation-approval-drawer.png){.compact}
-
-*Manager review drawer for installation sign-off.*
-
-![Delivery execution](../assets/screenshots/delivery-execution-drawer.png){.compact}
-
-*Delivery kanban with order detail drawer.*
-
-![Challan form](../assets/screenshots/delivery-challan-form.png){.compact}
-
-*New delivery challan creation.*
+*A delivery challan loads the material list of the order.*

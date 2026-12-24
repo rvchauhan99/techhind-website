@@ -1,33 +1,10 @@
-"use client";
-
-import { useEffect, useRef } from "react";
 import { siteData } from "../data/siteData";
 
 export default function Highlights() {
   const { highlights } = siteData;
-  const sectionRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("animate-in");
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
-
-    const cards = sectionRef.current?.querySelectorAll(".highlight-card");
-    cards?.forEach((card) => observer.observe(card));
-
-    return () => observer.disconnect();
-  }, []);
 
   return (
     <section
-      ref={sectionRef}
       className="py-20 bg-gradient-to-br from-[#0b1c33] via-[#1b365d] to-[#0b1c33] relative overflow-hidden"
     >
       {/* Background accents */}
@@ -48,7 +25,7 @@ export default function Highlights() {
           <h2 className="text-4xl sm:text-5xl font-extrabold text-white mb-4">
             {highlights.title}
           </h2>
-          <p className="text-lg text-slate-400 max-w-2xl mx-auto">
+          <p className="text-lg text-slate-300 max-w-2xl mx-auto">
             {highlights.subtitle}
           </p>
         </div>
@@ -57,8 +34,7 @@ export default function Highlights() {
           {highlights.items.map((item, index) => (
             <div
               key={index}
-              className="highlight-card opacity-0 translate-y-8 transition-all duration-700 group relative rounded-3xl p-8 border border-white/10 bg-white/5 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 hover:shadow-2xl"
-              style={{ transitionDelay: `${index * 150}ms` }}
+              className="group transition-colors relative rounded-3xl p-8 border border-white/10 bg-white/5 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 hover:shadow-2xl"
             >
               {/* Gradient accent top bar */}
               <div
@@ -82,7 +58,7 @@ export default function Highlights() {
               <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-white transition-colors">
                 {item.title}
               </h3>
-              <p className="text-slate-400 leading-relaxed group-hover:text-slate-300 transition-colors">
+              <p className="text-slate-300 leading-relaxed group-hover:text-slate-300 transition-colors">
                 {item.description}
               </p>
             </div>

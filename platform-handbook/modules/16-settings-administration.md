@@ -17,9 +17,3 @@ Configure your organization in the platform — company details, branches, wareh
 2. Roles defined for job functions
 3. Module permissions assigned per role
 4. Users created and linked to roles and branches
-
-## Screenshot
-
-![Company profile](../assets/screenshots/company-profile.png){.hero}
-
-*Organization setup with company, branches, warehouses, and bank accounts.*

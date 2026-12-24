@@ -1,66 +1,23 @@
-# TechHind Solar CRM — Platform Handbook
+# techHind Solar CRM Handbook
 
-Customer-facing platform documentation for the TechHind Solar Management System. Source Markdown chapters compile into a presentation-ready PDF.
-
-## Structure
+The chapters here become the public PDF at `public/TechHind-Solar-CRM-Handbook.pdf`. The weekly content writer also uses them as the source for product facts, so keep them correct.
 
 | Path | Purpose |
 |------|---------|
-| `00-cover-and-toc.md` | Cover page metadata and table of contents |
-| `01-executive-overview.md` | Platform value proposition |
-| `02-platform-architecture.md` | High-level architecture for stakeholders |
-| `03-getting-started.md` | Login, navigation, search |
-| `modules/` | 13 module chapters (04–16) |
-| `workflows/` | End-to-end business workflows |
-| `assets/screenshots/` | Demo screenshots from `demo.techhind.in` |
-| `scripts/` | Screenshot capture and PDF build |
-| `output/` | Generated PDF (gitignored) |
+| `01-…` to `03-…`, `modules/`, `workflows/` | The chapters, in the order of the PDF |
+| `scripts/build-pdf.mjs` | Builds the PDF |
+| `scripts/capture-screenshots.mjs` | Takes screenshots of the demo system |
+| `assets/screenshots/` | Original screenshots. They show names and phone numbers, so git ignores them. |
 
-## Prerequisites
+## Change the handbook
 
-- Node.js 20+
-- Playwright browsers: `npx playwright install chromium`
-- PDF build (preferred): [Pandoc](https://pandoc.org/) + LaTeX (MacTeX / TeX Live)
-- PDF build (fallback): `md-to-pdf` via npm script
+1. Edit the chapter.
+2. Run `npm run handbook`. It needs Google Chrome.
+3. Open the PDF and look at every page that you changed.
 
-## Capture Screenshots
+## Add a screenshot
 
-Export a logged-in session **or** provide demo credentials:
-
-```bash
-# Option A: credentials (recommended for CI)
-export DEMO_BASE_URL=https://demo.techhind.in
-export DEMO_EMAIL=your@email.com
-export DEMO_PASSWORD=yourpassword
-export DEMO_TENANT_KEY=your-tenant-key   # if required
-
-# Option B: reuse browser session
-# Save storageState.json in scripts/ (see Playwright docs)
-
-npm run docs:screenshots
-```
-
-Output: `assets/screenshots/*.png` and `scripts/coverage-report.json`.
-
-## Build PDF
-
-```bash
-npm run docs:pdf
-```
-
-Output:
-- `output/TechHind-Solar-CRM-Handbook.pdf` — final customer presentation PDF
-- `output/handbook-preview.html` — HTML preview (optional)
-
-Uses **Pandoc** when installed; otherwise **Playwright** renders PDF from combined Markdown.
-
-## Screenshot Coverage
-
-After capture, review `scripts/coverage-report.json`. Latest demo run: **64/65** screens captured from [demo.techhind.in](https://demo.techhind.in). `/reports/deliveries` returned access-denied for the demo superadmin role; the handbook uses the delivery execution screen for related logistics documentation.
-
-## Refresh When Platform Changes
-
-1. Update `scripts/screenshot-manifest.json` for new routes.
-2. Re-run `npm run docs:screenshots`.
-3. Update affected module chapters in `modules/`.
-4. Re-run `npm run docs:pdf`.
+1. Save the original in `assets/screenshots/`.
+2. Add it to `SHOTS` in `scripts/prepare-platform-screenshots.mjs`, with a `hide` box over every name, phone number, email and address.
+3. Run `npm run screenshots` and check the result in `public/platform/`.
+4. Use that picture in the chapter: `![What it shows](../../public/platform/name.png)`. The PDF build refuses any other folder.

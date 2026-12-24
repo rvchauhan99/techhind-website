@@ -1,5 +1,3 @@
-"use client";
-
 import { Check } from "lucide-react";
 import { siteData } from "../data/siteData";
 
@@ -7,7 +5,7 @@ export default function UseCases() {
   const { useCases } = siteData;
 
   return (
-    <section className="py-24 bg-gradient-to-b from-white via-[#f8fafc] to-white relative overflow-hidden">
+    <section className="py-14 sm:py-24 bg-gradient-to-b from-white via-[#f8fafc] to-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(0,130,59,0.06),transparent_50%)]"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
