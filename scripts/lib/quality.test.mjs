@@ -124,6 +124,8 @@ describe("findUnsourcedFigures", () => {
     assert.equal(findUnsourcedFigures("## GST\n\nThe rate is 5% ([PIB](https://www.pib.gov.in/x)).").length, 0);
     assert.equal(findUnsourcedFigures("## Cost\n\nIn this example the kit costs ₹12,000.").length, 0);
     assert.equal(findUnsourcedFigures("## GST\n\n5% ([source](https://gov.in.example.com/x)).").length, 1);
+    assert.equal(findUnsourcedFigures("## GST\n\n5% ([MSEDCL](https://www.mahadiscom.in/x)).").length, 0);
+    assert.equal(findUnsourcedFigures("## GST\n\n5% ([blog](https://notmahadiscom.in/x)).").length, 1);
   });
 });
 

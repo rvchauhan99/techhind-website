@@ -342,6 +342,7 @@ export const siteData = {
         { name: "Contact", href: "/#contact" },
       ],
       resources: [
+        { name: "Solar GST Calculator", href: "/tools/solar-gst-calculator" },
         { name: "Blog", href: "/blog" },
         { name: "Solar CRM vs Zoho", href: "/solar-crm-vs-zoho" },
         { name: "FAQ", href: "/#faq" },

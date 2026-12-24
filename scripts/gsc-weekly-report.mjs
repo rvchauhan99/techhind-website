@@ -13,13 +13,16 @@ import { buildReport, findOpportunities, getPeriods } from "./lib/search-report.
 
 const SITE = process.env.GSC_SITE_URL || "sc-domain:techhind.in";
 
+/** The customers are in India, so other countries must not change the topics or the numbers. */
+const INDIA_ONLY = [{ filters: [{ dimension: "country", operator: "equals", expression: "ind" }] }];
+
 async function query(token, body) {
   const response = await fetch(
     `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE)}/searchAnalytics/query`,
     {
       method: "POST",
       headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify(body),
+      body: JSON.stringify({ ...body, dimensionFilterGroups: INDIA_ONLY }),
     },
   );
   if (response.status === 401) throw new Error("Google did not accept the token. It is valid for one hour.");
@@ -65,7 +68,7 @@ async function main() {
   if (isPublicRun) {
     const notice =
       "Search Console access works. The numbers are not shown here because this repository is public. See them in Search Console: " +
-      "https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Atechhind.in&num_of_days=28&compare_date=PREV";
+      "https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Atechhind.in&num_of_days=28&compare_date=PREV&country=ind";
     console.log(notice);
     addGithubSummary(notice);
     return;

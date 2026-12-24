@@ -124,6 +124,10 @@ Sales, execution, inventory, production / assembly, B2B trading, commission, ser
 
 ## Blog index
 
+### PM Surya Ghar: the process for solar vendors, step by step
+What a solar vendor does at each PM Surya Ghar step, from the customer's registration to the subsidy: papers to collect, who owns the step, where files wait.
+URL: https://techhind.in/blog/pm-surya-ghar-process-for-solar-vendors
+
 ### How to choose a solar CRM: a checklist for EPC companies
 A practical way to compare solar CRM software: 12 things to test in the demo with your own job, questions on cost and data, and when you do not need one yet.
 URL: https://techhind.in/blog/solar-crm-for-epc-companies-checklist
@@ -164,4 +168,5 @@ URL: https://techhind.in/blog/solar-site-survey-software-india
 - https://techhind.in/solar-crm-vs-zoho
 - https://techhind.in/features
 - https://techhind.in/pricing
+- https://techhind.in/tools/solar-gst-calculator
 - https://techhind.in/blog

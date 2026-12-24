@@ -68,7 +68,8 @@ Show three lines: the price before tax, the GST with its rate, and the total pay
 On the rate itself:
 
 - The government reduced GST on renewable energy equipment that was taxed at 12% to 5%, and the new rates apply from 22 September 2025. Both points are in the [official GST FAQ](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163560).
-- A complete installation contract combines goods and services. How the tax value is split between them affects the final amount, so ask your CA to confirm the method once and use the same one in every quotation.
+- A complete installation contract combines goods and services. When the same company supplies the system and installs it, [the official rule](https://www.mahagst.gov.in/public/uploads/mvatservices/1760688140Notification%20No.%209_2025-State%20Tax%20%28Rate%29.pdf) (Schedule I, entry 437) counts 70% of the price as goods and 30% as services. With 5% on goods and 18% on services, the tax is 8.9% of the price before GST.
+- Our free [solar GST calculator](/tools/solar-gst-calculator) does this split for you, and it has a quotation format in Excel. Ask your CA to confirm the method once, then use the same one in every quotation.
 - If you quoted before a rate change and supply after it, the tax can be different. Add a line that says GST will be charged at the rate that applies on the date of supply.
 
 ![Solar quotation form with panel and inverter make, size, quantity and warranty](/platform/solar-quotation-equipment.png "The quotation form in techHind keeps make, size, quantity and warranty in separate fields. Sample data")

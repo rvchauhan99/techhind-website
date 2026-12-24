@@ -22,6 +22,9 @@ function readSafe(file) {
   return fs.existsSync(file) ? fs.readFileSync(file, "utf8") : "";
 }
 
+/** The llms.txt format asks for links written as [name](address). */
+const withLinks = (text) => text.replace(/^- ([^\n]+?): (https:\/\/\S+)$/gm, "- [$1]($2)");
+
 function buildLlmsTxt(posts) {
   const overview = readSafe(path.join(HANDBOOK_DIR, "01-executive-overview.md"));
   const about =
@@ -33,7 +36,7 @@ function buildLlmsTxt(posts) {
     .map((p) => `- ${p.title}: https://techhind.in/blog/${p.slug}`)
     .join("\n");
 
-  return `# techHind
+  return withLinks(`# techHind
 
 > Complete Solar Management System for EPC companies in India
 
@@ -86,6 +89,7 @@ https://techhind.in/TechHind-Solar-CRM-Handbook.pdf
 - Solar CRM: https://techhind.in/solar-crm
 - Solar EPC Software: https://techhind.in/solar-epc-software
 - Solar CRM vs Zoho: https://techhind.in/solar-crm-vs-zoho
+- Solar GST calculator (free): https://techhind.in/tools/solar-gst-calculator
 - Blog: https://techhind.in/blog
 - RSS: https://techhind.in/rss.xml
 - Features: https://techhind.in/features
@@ -112,7 +116,7 @@ ${blogLines || "- https://techhind.in/blog"}
 - Full FAQ and module details: https://techhind.in/llms-full.txt
 
 <!-- refreshed: ${todayISO()} -->
-`;
+`);
 }
 
 function buildLlmsFull(posts) {
@@ -146,6 +150,7 @@ ${blog}
 - https://techhind.in/solar-crm-vs-zoho
 - https://techhind.in/features
 - https://techhind.in/pricing
+- https://techhind.in/tools/solar-gst-calculator
 - https://techhind.in/blog
 `;
 }

@@ -1,11 +1,97 @@
 [
   {
-    "slug": "pm-surya-ghar-process-for-solar-vendors",
-    "title": "PM Surya Ghar: the process for solar vendors, step by step",
-    "query": "pm surya ghar vendor process",
-    "angle": "What the installer has to do at each step from the customer's registration to the subsidy, which papers to collect, and where files usually wait. Link official pages for every rule and amount.",
+    "slug": "net-metering-documents-list",
+    "title": "Net metering documents: a collection list for solar installers",
+    "query": "net metering documents list",
+    "angle": "Which papers to collect from the customer and which the installer prepares, how to check them once, and how to avoid a rejected file. State clearly that lists differ by DISCOM.",
     "handbook": [
-      "workflows/lead-to-installation.md",
+      "modules/08-order-lifecycle.md",
+      "modules/06-inquiry-management.md"
+    ]
+  },
+  {
+    "slug": "solar-installation-checklist",
+    "title": "Rooftop solar installation checklist for site teams",
+    "query": "solar installation checklist",
+    "angle": "Before leaving the warehouse, on the roof, electrical checks, photos and serial numbers to record, and the handover to the customer.",
+    "handbook": [
+      "modules/09-fabrication-installation-delivery.md"
+    ]
+  },
+  {
+    "slug": "move-from-excel-to-solar-crm",
+    "title": "Moving from Excel to a solar CRM: a two-week plan",
+    "query": "excel to solar crm",
+    "angle": "What to clean first, which old jobs to import and which to leave, one person per area, a day-by-day plan, and how to stop people going back to the sheet.",
+    "handbook": [
+      "01-executive-overview.md",
+      "modules/16-settings-administration.md"
+    ]
+  },
+  {
+    "slug": "solar-panel-warranty-claim-process",
+    "title": "Solar panel and inverter warranty claims: how to prepare a complete file",
+    "query": "solar panel warranty claim process",
+    "angle": "Product and performance warranty in plain words, the proof a manufacturer asks for, steps from complaint to replacement, and tracking the replaced serial number.",
+    "handbook": [
+      "modules/14-service-warranty.md",
+      "modules/11-procurement-inventory.md"
+    ]
+  },
+  {
+    "slug": "pm-surya-ghar-vendor-registration",
+    "title": "PM Surya Ghar vendor registration: what to prepare before you apply",
+    "query": "pm surya ghar vendor registration",
+    "angle": "Only the registration itself: who can register, the company papers, the bank and technical conditions, where to apply, and how to keep the listing active. Link the official page for every condition. The steps after registration are in the vendor process guide, so link to it and do not repeat them.",
+    "handbook": [
+      "modules/16-settings-administration.md",
+      "modules/08-order-lifecycle.md"
+    ]
+  },
+  {
+    "slug": "net-metering-gujarat",
+    "title": "Net metering in Gujarat: applying to DGVCL, MGVCL, PGVCL or UGVCL",
+    "query": "net metering gujarat",
+    "angle": "Only what is specific to Gujarat: which DISCOM serves which area, where the application is made, the papers asked for, the steps from application to meter, and whom to contact when a file waits. Use only the pages of GUVNL, DGVCL, MGVCL, PGVCL, UGVCL and the state regulator. If a rule cannot be opened there, leave it out. Do not repeat the general advice of the other guides.",
+    "handbook": [
+      "modules/08-order-lifecycle.md"
+    ]
+  },
+  {
+    "slug": "dcr-almm-papers-solar-projects",
+    "title": "DCR and ALMM papers: what a solar company should collect and keep",
+    "query": "dcr solar panel certificate",
+    "angle": "What DCR and ALMM mean in plain words, which projects need them, the papers to ask the supplier for before buying, matching them with the serial numbers on site, and how long to keep them. Link mnre.gov.in for every rule.",
+    "handbook": [
+      "modules/11-procurement-inventory.md",
+      "workflows/procurement-to-stock.md"
+    ]
+  },
+  {
+    "slug": "pm-surya-ghar-loan-process-for-vendors",
+    "title": "Home solar loans: what the vendor prepares and when the bank pays",
+    "query": "solar loan process for customers",
+    "angle": "The path of a customer who pays with a bank loan: the application, the papers the vendor gives, when the bank pays and to whom, what to write in the payment terms, and how to follow up. Link the official loan portal or bank rule page for every rate and limit.",
+    "handbook": [
+      "modules/10-payments-outstanding.md",
+      "modules/08-order-lifecycle.md"
+    ]
+  },
+  {
+    "slug": "net-metering-maharashtra",
+    "title": "Net metering in Maharashtra: the MSEDCL rooftop application explained",
+    "query": "msedcl net metering",
+    "angle": "Only what is specific to Maharashtra: which DISCOM serves which area, where the application is made, the papers asked for, the steps from application to meter, and whom to contact when a file waits. Use only the pages of MSEDCL (mahadiscom.in) and the state regulator. If a rule cannot be opened there, leave it out. Do not repeat the general advice of the other guides.",
+    "handbook": [
+      "modules/08-order-lifecycle.md"
+    ]
+  },
+  {
+    "slug": "net-metering-rajasthan",
+    "title": "Net metering in Rajasthan: Jaipur, Ajmer and Jodhpur DISCOM papers",
+    "query": "net metering rajasthan",
+    "angle": "Only what is specific to Rajasthan: which DISCOM serves which area, where the application is made, the papers asked for, the steps from application to meter, and whom to contact when a file waits. Use only the pages of the Rajasthan DISCOMs and the energy department (rajasthan.gov.in). If a rule cannot be opened there, leave it out. Do not repeat the general advice of the other guides.",
+    "handbook": [
       "modules/08-order-lifecycle.md"
     ]
   },
@@ -16,15 +102,6 @@
     "angle": "A visit checklist that a technician can print, a simple yearly plan, what to include in the contract, and how to record findings.",
     "handbook": [
       "modules/14-service-warranty.md"
-    ]
-  },
-  {
-    "slug": "solar-installation-checklist",
-    "title": "Rooftop solar installation checklist for site teams",
-    "query": "solar installation checklist",
-    "angle": "Before leaving the warehouse, on the roof, electrical checks, photos and serial numbers to record, and the handover to the customer.",
-    "handbook": [
-      "modules/09-fabrication-installation-delivery.md"
     ]
   },
   {
@@ -67,26 +144,6 @@
     ]
   },
   {
-    "slug": "net-metering-documents-list",
-    "title": "Net metering documents: a collection list for solar installers",
-    "query": "net metering documents list",
-    "angle": "Which papers to collect from the customer and which the installer prepares, how to check them once, and how to avoid a rejected file. State clearly that lists differ by DISCOM.",
-    "handbook": [
-      "modules/08-order-lifecycle.md",
-      "modules/06-inquiry-management.md"
-    ]
-  },
-  {
-    "slug": "solar-panel-warranty-claim-process",
-    "title": "Solar panel and inverter warranty claims: how to prepare a complete file",
-    "query": "solar panel warranty claim process",
-    "angle": "Product and performance warranty in plain words, the proof a manufacturer asks for, steps from complaint to replacement, and tracking the replaced serial number.",
-    "handbook": [
-      "modules/14-service-warranty.md",
-      "modules/11-procurement-inventory.md"
-    ]
-  },
-  {
     "slug": "solar-dealer-order-management",
     "title": "Selling solar material to dealers: from quote to invoice",
     "query": "solar dealer order management",
@@ -113,16 +170,6 @@
     "handbook": [
       "modules/04-dashboard.md",
       "modules/15-reports-audit.md"
-    ]
-  },
-  {
-    "slug": "move-from-excel-to-solar-crm",
-    "title": "Moving from Excel to a solar CRM: a two-week plan",
-    "query": "excel to solar crm",
-    "angle": "What to clean first, which old jobs to import and which to leave, one person per area, a day-by-day plan, and how to stop people going back to the sheet.",
-    "handbook": [
-      "01-executive-overview.md",
-      "modules/16-settings-administration.md"
     ]
   },
   {

@@ -35,6 +35,7 @@ export const SITE_PAGES = [
   "/solar-crm",
   "/solar-epc-software",
   "/solar-crm-vs-zoho",
+  "/tools/solar-gst-calculator",
   "/privacy-policy",
   "/terms-conditions",
   "/data-deletion",

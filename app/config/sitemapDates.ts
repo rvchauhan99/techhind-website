@@ -17,6 +17,7 @@ export const SITEMAP_LAST_MODIFIED: Record<string, string> = {
   "/solar-epc-software": "2026-12-24",
   "/solar-crm-vs-zoho": "2026-12-24",
   "/blog": "2026-12-24",
+  "/tools/solar-gst-calculator": "2026-12-24",
   "/pricing": "2026-12-24",
   "/privacy-policy": "2026-12-08",
   "/terms-conditions": "2026-12-08",
