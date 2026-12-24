@@ -99,6 +99,7 @@ describe("checkPosts", () => {
 describe("findBannedClaims", () => {
   it("finds the claims that were on the old site", () => {
     for (const text of [
+      "We could not open that portal while writing.",
       "India's #1 Solar CRM",
       "The only CRM made for solar",
       "Close 30% more deals",

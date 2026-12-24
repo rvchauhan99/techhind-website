@@ -37,7 +37,7 @@ export default function WhyTechHind() {
                   <td className="px-5 py-4 text-[#00662e] font-semibold">
                     <span className="inline-flex items-center gap-2">
                       <Check className="h-5 w-5 shrink-0" aria-hidden="true" />
-                      Included
+                      {row.techHind ?? "Included"}
                     </span>
                   </td>
                   <td className="px-5 py-4 text-gray-600">{row.generic}</td>

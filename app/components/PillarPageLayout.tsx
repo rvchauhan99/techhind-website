@@ -197,7 +197,7 @@ export default function PillarPageLayout({ page }: { page: PillarPage }) {
             <h2 className={`${heading} mb-3`}>Price</h2>
             <p className="text-gray-600 mb-6">
               One product with up to 200 users. The price depends only on how often you pay. Tax is
-              extra. HR and payroll is switched on for your company on request.
+              extra. HR and payroll is an optional add-on at extra cost.
             </p>
             <ul className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {pricingPlans.map((plan) => (

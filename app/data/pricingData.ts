@@ -102,7 +102,7 @@ export const pricingFaqItems = [
   {
     question: "Is HR and payroll included?",
     answer:
-      "HR and payroll is switched on for your company on request. Tell us your team size in the demo, and we will confirm the setup and the terms before you start.",
+      "No. HR and payroll is an optional add-on at extra cost. We agree the price with you on a call before you start.",
   },
   {
     question: "What payment methods do you accept?",

@@ -67,5 +67,6 @@ The LinkedIn text.
 ## Before you finish
 
 1. Run `npm run seo:gate` and fix everything it reports. Fix the text, not the rules.
-2. Write `.seo/notes.md`, at most 10 lines: what the owner should check, and any fact that you could not confirm. This file becomes public, so do not include search numbers.
-3. Change only the files that the task names. Do not commit.
+2. Never mention in the guide that you could not open a page or confirm a fact. Leave the fact out, and put it in the notes.
+3. Write `.seo/notes.md`, at most 10 lines: what the owner should check, and any fact that you could not confirm. This file becomes public, so do not include search numbers.
+4. Change only the files that the task names. Do not commit.

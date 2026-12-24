@@ -20,6 +20,7 @@ const BANNED_CLAIMS = [
   [/\bMNRE[- ](aligned|approved|certified|compliant)\b/i, "a government approval claim"],
   [/\b(works|working|access|available) offline\b/i, "an offline claim"],
   [/\bguaranteed?\b[^.]{0,30}\b(results|ranking|sales|leads|savings|uptime)/i, "a guarantee"],
+  [/\bwe (could|can) ?not (open|access|confirm|verify|reach)\b/i, "a note from the writer that belongs in .seo/notes.md"],
   [/\b(world[- ]class|cutting[- ]edge|game[- ]chang\w+|revolutionary|seamless(ly)?)\b/i, "an empty marketing word"],
 ];
 

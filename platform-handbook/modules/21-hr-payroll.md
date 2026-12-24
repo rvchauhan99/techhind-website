@@ -4,7 +4,7 @@
 
 Pay salaries from correct attendance, and keep leave, letters and hiring in one place.
 
-This module is switched on for your company on request.
+This module is an optional add-on at extra cost.
 
 ## What You Can Do
 

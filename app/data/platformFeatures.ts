@@ -670,12 +670,12 @@ export const platformFeatures: PlatformFeature[] = [
       },
     ],
     note:
-      "HR and payroll is switched on for your company on request. Tell us your team size in the demo and we will confirm the setup and the terms.",
+      "HR and payroll is an optional add-on at extra cost. Tell us your team size, and we will agree the price with you on a call.",
     faqs: [
       {
         question: "Is HR and payroll part of every plan?",
         answer:
-          "It is switched on for your company on request. Ask us in the demo, and we will confirm the setup and the terms before you start.",
+          "No. It is an optional add-on at extra cost. We agree the price with you on a call before you start.",
       },
       {
         question: "Can people punch in when location is off?",

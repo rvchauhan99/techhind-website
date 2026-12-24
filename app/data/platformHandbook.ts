@@ -13,12 +13,12 @@ export const platformDifferentiators = [
   "Service tickets and warranty claims with traceability",
   "Delivery route planning on a map, with vehicle capacity and arrival times",
   "Phone app for field teams, with trips, travel allowance and expense claims",
-  "Attendance, leave, payroll and hiring, on request",
+  "Attendance, leave, payroll and hiring, as a paid add-on",
   "Dashboards, KPIs, and management reports",
 ] as const;
 
 /** Rows for "techHind vs. Generic CRMs" on the home page. Keep the right side fair. */
-export const platformComparison = [
+export const platformComparison: readonly { capability: string; techHind?: string; generic: string }[] = [
   { capability: "Project stages from estimate to net meter and subsidy", generic: "You build them yourself" },
   { capability: "DISCOM, sanctioned load and scheme on every customer", generic: "Custom fields" },
   { capability: "Site survey with roof, shade and photos", generic: "Form add-on or separate app" },
@@ -31,10 +31,10 @@ export const platformComparison = [
   { capability: "Commission for sales partners", generic: "Custom setup" },
   { capability: "Delivery route plan with vehicle capacity", generic: "Separate app" },
   { capability: "Field trips, km allowance and expense claims", generic: "Separate app" },
-  { capability: "Attendance and payroll (on request)", generic: "Separate HR software" },
+  { capability: "Attendance and payroll", techHind: "Paid add-on", generic: "Separate HR software" },
   { capability: "Leads from Facebook and Instagram forms", generic: "Often available" },
   { capability: "Dashboards and reports", generic: "Available" },
-] as const;
+];
 
 export const platformModules = [
   {
@@ -129,7 +129,7 @@ export const platformModules = [
     icon: "Users",
     title: "HR & Payroll",
     description:
-      "Selfie attendance, leave, monthly payroll, salary slips, HR letters and hiring. Switched on for your company on request.",
+      "Selfie attendance, leave, monthly payroll, salary slips, HR letters and hiring. A paid add-on.",
     subFeatures: ["Attendance and leave", "Payroll and salary slips", "HR letters", "Hiring board"],
     slug: "solar-hr-payroll",
   },
@@ -286,7 +286,7 @@ export const platformFaqs = [
   {
     question: "Does techHind have attendance and payroll?",
     answer:
-      "Yes, on request. It covers selfie attendance on the phone, leave approval, monthly payroll, salary slips, HR letters and hiring. Ask us about it in the demo.",
+      "Yes, as an optional add-on at extra cost. It covers selfie attendance on the phone, leave approval, monthly payroll, salary slips, HR letters and hiring. We agree the price with you on a call.",
   },
   {
     question: "Can techHind handle in-house kit assembly and production?",

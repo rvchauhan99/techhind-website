@@ -19,7 +19,7 @@ Generate branded **quotation PDFs**, **order documents**, **work order / picklis
 Plan the **delivery route** of each vehicle on a map. The **phone app** records surveys, installation photos, trips with the odometer reading, payments and **expense claims** with bills.
 
 ### Attendance and payroll
-Selfie **attendance**, **leave** approval, monthly **payroll**, salary slips, HR letters and hiring. This part is switched on for your company on request.
+Selfie **attendance**, **leave** approval, monthly **payroll**, salary slips, HR letters and hiring. This part is an optional add-on at extra cost.
 
 ### Digital lead capture
 Connect **Meta (Facebook/Instagram) Lead Ads** so campaign leads flow directly into your sales pipeline with source tracking and assignment.

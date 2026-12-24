@@ -15,7 +15,7 @@ TechHind Solar CRM is a complete **Solar Management System** for EPC companies, 
 | Finance | Collections, outstanding tracking, B2B invoicing |
 | Service teams | Tickets, warranty, spare parts |
 | Field teams | Phone app for surveys, photos, trips and expense claims |
-| HR | Attendance, leave, payroll, letters and hiring (on request) |
+| HR | Attendance, leave, payroll, letters and hiring (paid add-on) |
 | Management | Dashboards, KPIs, approvals, reports |
 
 ## Platform at a Glance

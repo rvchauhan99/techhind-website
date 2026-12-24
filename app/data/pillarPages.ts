@@ -187,7 +187,7 @@ export const solarCrmPillar: PillarPage = {
       href: "/features/solar-field-team-app",
     },
     {
-      title: "HR and payroll (on request)",
+      title: "HR and payroll (add-on)",
       body: "Selfie attendance, leave, salary slips, letters and hiring.",
       href: "/features/solar-hr-payroll",
     },
@@ -280,7 +280,7 @@ export const solarCrmPillar: PillarPage = {
     {
       question: "How much does solar CRM software cost in India?",
       answer:
-        "techHind costs ₹12,999 per month plus tax on the yearly plan and ₹14,999 per month plus tax on the monthly plan. Every plan has up to 200 users and covers sales, projects, stock, dealer sales, payments, service and the phone app. HR and payroll is switched on when you ask for it.",
+        "techHind costs ₹12,999 per month plus tax on the yearly plan and ₹14,999 per month plus tax on the monthly plan. Every plan has up to 200 users and covers sales, projects, stock, dealer sales, payments, service and the phone app. HR and payroll is an optional add-on at extra cost.",
     },
     {
       question: "Is it suitable for a small solar business?",
@@ -582,7 +582,7 @@ export const solarCrmVsZohoPillar: PillarPage = {
     },
     {
       capability: "Field trips, expenses and payroll",
-      techhind: "In the same system (payroll on request)",
+      techhind: "In the same system (payroll is a paid add-on)",
       generic: "Other Zoho apps",
     },
     {

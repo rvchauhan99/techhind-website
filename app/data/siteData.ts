@@ -247,7 +247,7 @@ export const siteData = {
       {
         question: "What is the price of techHind in India?",
         answer:
-          "Plans start from ₹12,999 per month plus tax on the yearly plan. The monthly plan is ₹14,999 per month plus tax. Every plan has up to 200 users and a 14-day free trial, and covers sales, projects, stock, dealer sales, payments, service and the phone app. HR and payroll is switched on when you ask for it. See the pricing page for details.",
+          "Plans start from ₹12,999 per month plus tax on the yearly plan. The monthly plan is ₹14,999 per month plus tax. Every plan has up to 200 users and a 14-day free trial, and covers sales, projects, stock, dealer sales, payments, service and the phone app. HR and payroll is an optional add-on at extra cost. See the pricing page for details.",
       },
       {
         question: "How is techHind different from a generic CRM?",

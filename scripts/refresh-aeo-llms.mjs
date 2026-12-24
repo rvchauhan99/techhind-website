@@ -56,7 +56,7 @@ techHind (Techhind Private Limited) makes a cloud solar CRM for Indian solar EPC
 - **B2B Trading** — Dealer quotes, orders, shipments, and invoices
 - **Delivery Route Planning** — Pending deliveries on a map, vehicle capacity, stop order and arrival times
 - **Field Team App & Expenses** — Surveys, photos, trips with odometer check, allowance per km, expense claims
-- **HR & Payroll** — Selfie attendance, leave, payroll, HR letters and hiring (on request)
+- **HR & Payroll** — Selfie attendance, leave, payroll, HR letters and hiring (paid add-on)
 - **Commission Management** — Partner incentives with approval and payout
 - **Service & Warranty** — Tickets, warranty claims, and spare parts
 - **Reports & Audit** — Dashboards, analytics, and document audit trails
