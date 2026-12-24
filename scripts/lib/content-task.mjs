@@ -25,7 +25,9 @@ export function pickTask({ opportunities, lastChanged, topics, usedSlugs, today 
   );
   if (page) {
     const slug = page.page.split("/").at(-1);
-    return { type: "improve", slug, page: page.page, queries: page.queries, branch: `seo/improve-${slug}-${today}` };
+    // Names only: the task is public while the repository is public.
+    const queries = page.queries.map(({ query }) => query);
+    return { type: "improve", slug, page: page.page, queries, branch: `seo/improve-${slug}-${today}` };
   }
 
   const topic = topics.find(({ slug }) => !usedSlugs.has(slug));
@@ -66,9 +68,9 @@ export function describeTask(task, { guides, screenshots, today }) {
       "",
       `Edit \`${file}\`. Change only the entry for this page.`,
       "",
-      "People see this page in Google for these searches, but it is not on page 1:",
+      "People see this page in Google for these searches, the most frequent first, but it is not on page 1:",
       "",
-      ...task.queries.map(({ query, position }) => `- "${query}" (position ${position})`),
+      ...task.queries.map((query) => `- "${query}"`),
       "",
       "Find the questions behind these searches that the page answers badly or not at all, and answer them.",
       "",

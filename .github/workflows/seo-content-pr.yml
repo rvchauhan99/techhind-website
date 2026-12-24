@@ -15,13 +15,14 @@ concurrency:
   group: seo-content-pr
 
 jobs:
-  # This job uses AI, so its token can only read the repository.
-  write:
+  # Reads Google Search and chooses the task. It is apart from the AI job, so the AI cannot sign in to Google.
+  choose:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 10
     permissions:
       contents: read
       pull-requests: read
+      id-token: write # signs in to Google without a stored key
     outputs:
       has_task: ${{ steps.task.outputs.has_task }}
       branch: ${{ steps.task.outputs.branch }}
@@ -46,15 +47,24 @@ jobs:
 
       - run: npm ci --no-audit --no-fund
 
+      - name: Sign in to Google
+        id: google
+        continue-on-error: true
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: projects/784132247239/locations/global/workloadIdentityPools/github/providers/github-actions
+          service_account: search-report@techhind-seo.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters.readonly
+          access_token_lifetime: 600s
+          create_credentials_file: false
+          export_environment_variables: false
+
+      # The Monday report fails when access is broken. Here the topic list is used instead.
       - name: Read Google Search Console
         env:
-          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
-        run: |
-          if [ -z "$GSC_SERVICE_ACCOUNT_JSON" ]; then
-            echo "::warning::Search Console is not connected, so the topic comes from data/seo-topics.json."
-          else
-            npm run seo:gsc
-          fi
+          GSC_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
+        run: npm run seo:gsc || echo "::warning::Search Console could not be read, so the topic comes from data/seo-topics.json."
 
       - name: Choose the task
         id: task
@@ -66,8 +76,44 @@ jobs:
             --json headRefName,state,url > .seo/pull-requests.json
           node scripts/pick-content-task.mjs --pull-requests=.seo/pull-requests.json
 
-      - name: Write
+      # Anyone can download this while the repository is public, so it holds no search numbers.
+      - uses: actions/upload-artifact@v4
         if: steps.task.outputs.has_task == 'true'
+        with:
+          name: content-task
+          retention-days: 7
+          include-hidden-files: true
+          if-no-files-found: error
+          path: |
+            .seo/task.json
+            .seo/task.md
+
+  # This job uses AI, so its token can only read the repository.
+  write:
+    needs: choose
+    if: needs.choose.outputs.has_task == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: content-task
+          path: .seo
+
+      - name: Write
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -82,14 +128,12 @@ jobs:
             --allowedTools "Read,Glob,Grep,Edit(content/blog/**),Edit(content/linkedin/**),Edit(app/data/pillarPages.ts),Edit(app/data/platformFeatures.ts),Edit(app/config/sitemapDates.ts),Edit(.seo/notes.md),Bash(npm run seo:gate),WebFetch(domain:pib.gov.in),WebFetch(domain:www.pib.gov.in),WebFetch(domain:mnre.gov.in),WebFetch(domain:pmsuryaghar.gov.in),WebFetch(domain:cbic-gst.gov.in),WebFetch(domain:cbic.gov.in)"
 
       - name: Check quality
-        if: steps.task.outputs.has_task == 'true'
         run: |
           npm run seo:gate
           npm test
           npm run build
 
       - name: Prepare the pull request
-        if: steps.task.outputs.has_task == 'true'
         run: |
           node scripts/build-content-pr.mjs
           git add --all -- content app/data app/config
@@ -97,7 +141,6 @@ jobs:
           test -s .seo/change.patch
 
       - uses: actions/upload-artifact@v4
-        if: steps.task.outputs.has_task == 'true'
         with:
           name: content-change
           retention-days: 7
@@ -110,8 +153,7 @@ jobs:
 
   # This job can push a branch, so it runs no AI and accepts content files only.
   open-pull-request:
-    needs: write
-    if: needs.write.outputs.has_task == 'true'
+    needs: [choose, write]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -128,7 +170,7 @@ jobs:
       - name: Open the pull request
         env:
           GH_TOKEN: ${{ github.token }}
-          BRANCH: ${{ needs.write.outputs.branch }}
+          BRANCH: ${{ needs.choose.outputs.branch }}
         run: |
           if ! [[ "$BRANCH" =~ ^seo/[a-z0-9-]+$ ]]; then
             echo "::error::Unexpected branch name"

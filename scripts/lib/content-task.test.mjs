@@ -51,6 +51,13 @@ describe("getRejectedSlugs", () => {
 describe("describeTask", () => {
   const context = { guides: [], screenshots: ["a.png"], today: "2026-12-29" };
 
+  it("names the searches without their numbers, because the task can be public", () => {
+    const task = pickTask(input);
+    assert.deepEqual(task.queries, ["solar crm"]);
+    assert.match(describeTask(task, context), /- "solar crm"\n/);
+    assert.doesNotMatch(JSON.stringify(task) + describeTask(task, context), /13\.3|165/);
+  });
+
   it("names the right file for each kind of page", () => {
     const describe = (page) => describeTask({ ...pickTask(input), page }, context);
     assert.match(describe("/solar-crm"), /Edit `app\/data\/pillarPages\.ts`/);

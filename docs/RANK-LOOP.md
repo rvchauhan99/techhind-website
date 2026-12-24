@@ -31,13 +31,17 @@ The scheduler reads `/rss.xml` and posts the `description` of each new item. Tha
 
 ## Setup (once)
 
-1. **Search Console.** In Google Cloud, enable the Search Console API and create a service account with a JSON key. In Search Console, open `techhind.in` → Settings → Users and permissions, and add the email of the service account with Restricted access. In GitHub, open Settings → Secrets and variables → Actions, and save the whole key file as `GSC_SERVICE_ACCOUNT_JSON`.
+1. **Search Console (done 24 Dec 2026, free, no key).** GitHub signs in to Google by itself. Nothing is stored, and only the `main` branch of this repository is accepted.
+   - Google Cloud project `techhind-seo`, without a billing account. APIs: Search Console, IAM, IAM Service Account Credentials, Security Token Service.
+   - Service account `search-report@techhind-seo.iam.gserviceaccount.com`, without roles or keys.
+   - Workload identity pool `github`, provider `github-actions`, limited to the ID of this repository and to `main`.
+   - Search Console → `techhind.in` → Settings → Users and permissions: the service account has Restricted access.
 2. **Writer.** Run `claude setup-token` on your computer and save the result as the secret `CLAUDE_CODE_OAUTH_TOKEN`. It uses your Claude subscription.
-3. **Pull requests.** In Settings → Actions → General → Workflow permissions, turn on "Allow GitHub Actions to create and approve pull requests".
+3. **Pull requests (done 24 Dec 2026).** Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests".
 
 Then open Actions and run both weekly workflows once by hand.
 
-While this repository is public, the search numbers are hidden in the workflow. Make it private to see them there, or run `npm run seo:gsc` on your computer.
+This repository is public, so the workflow does not show the search numbers. It checks that access works and gives the link to the same period in Search Console.
 
 ## After a deploy
 

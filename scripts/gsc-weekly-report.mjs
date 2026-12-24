@@ -2,56 +2,16 @@
 /**
  * Weekly Google Search Console report. Stops with an error when access is missing or broken.
  *
- *   GSC_SERVICE_ACCOUNT_JSON  key of a Google service account that is a user of the property
- *   GSC_SITE_URL              optional, default sc-domain:techhind.in
+ *   GSC_ACCESS_TOKEN  short-lived Google token with the scope webmasters.readonly.
+ *                     In GitHub Actions the step before this one creates it, so no key is stored.
+ *   GSC_SITE_URL      optional, default sc-domain:techhind.in
  *
  * Writes .seo/gsc-report.md and .seo/opportunities.json. Both are ignored by git.
  */
-import crypto from "node:crypto";
 import { addGithubSummary, todayISO, writeWorkFile } from "./lib/seo-common.mjs";
 import { buildReport, findOpportunities, getPeriods } from "./lib/search-report.mjs";
 
 const SITE = process.env.GSC_SITE_URL || "sc-domain:techhind.in";
-
-function readServiceAccount() {
-  const raw = process.env.GSC_SERVICE_ACCOUNT_JSON;
-  if (!raw) {
-    throw new Error("The secret GSC_SERVICE_ACCOUNT_JSON is missing. See docs/RANK-LOOP.md, step 1.");
-  }
-  let account;
-  try {
-    account = JSON.parse(raw.trim().startsWith("{") ? raw : Buffer.from(raw, "base64").toString("utf8"));
-  } catch {
-    // The original error can show part of the key, so it is not passed on.
-    throw new Error("GSC_SERVICE_ACCOUNT_JSON is not valid JSON. Paste the whole key file.");
-  }
-  if (!account.client_email || !account.private_key) {
-    throw new Error("GSC_SERVICE_ACCOUNT_JSON has no client_email or private_key. Use a service account key.");
-  }
-  return account;
-}
-
-async function getAccessToken({ client_email, private_key }) {
-  const now = Math.floor(Date.now() / 1000);
-  const encode = (value) => Buffer.from(JSON.stringify(value)).toString("base64url");
-  const unsigned = `${encode({ alg: "RS256", typ: "JWT" })}.${encode({
-    iss: client_email,
-    scope: "https://www.googleapis.com/auth/webmasters.readonly",
-    aud: "https://oauth2.googleapis.com/token",
-    iat: now,
-    exp: now + 3600,
-  })}`;
-  const signature = crypto.sign("RSA-SHA256", Buffer.from(unsigned), private_key).toString("base64url");
-  const response = await fetch("https://oauth2.googleapis.com/token", {
-    method: "POST",
-    body: new URLSearchParams({
-      grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
-      assertion: `${unsigned}.${signature}`,
-    }),
-  });
-  if (!response.ok) throw new Error(`Google did not accept the service account key (HTTP ${response.status}).`);
-  return (await response.json()).access_token;
-}
 
 async function query(token, body) {
   const response = await fetch(
@@ -62,6 +22,7 @@ async function query(token, body) {
       body: JSON.stringify(body),
     },
   );
+  if (response.status === 401) throw new Error("Google did not accept the token. It is valid for one hour.");
   if (response.status === 403) {
     throw new Error(
       `The service account cannot read ${SITE}. Add its email in Search Console → Settings → Users and permissions, and enable the Search Console API.`,
@@ -82,7 +43,8 @@ async function readPeriod(token, period) {
 }
 
 async function main() {
-  const token = await getAccessToken(readServiceAccount());
+  const token = process.env.GSC_ACCESS_TOKEN;
+  if (!token) throw new Error("GSC_ACCESS_TOKEN is missing. See docs/RANK-LOOP.md, step 1.");
   const periods = getPeriods(todayISO());
   const [current, previous] = await Promise.all([
     readPeriod(token, periods.current),
@@ -102,8 +64,8 @@ async function main() {
   const isPublicRun = process.env.GITHUB_ACTIONS === "true" && process.env.REPO_PRIVATE !== "true";
   if (isPublicRun) {
     const notice =
-      "Search Console access works. The numbers are hidden because this repository is public: " +
-      "make it private to see them here, or run `npm run seo:gsc` on your computer.";
+      "Search Console access works. The numbers are not shown here because this repository is public. See them in Search Console: " +
+      "https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Atechhind.in&num_of_days=28&compare_date=PREV";
     console.log(notice);
     addGithubSummary(notice);
     return;

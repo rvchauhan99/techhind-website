@@ -129,7 +129,7 @@ Two GitHub Actions run each week. One reports the Google Search numbers, the oth
 
 ```bash
 npm run seo:gate   # check guides, page copy and LinkedIn texts
-npm run seo:gsc    # Google Search report (needs GSC_SERVICE_ACCOUNT_JSON)
+npm run seo:gsc    # Google Search report (runs in GitHub Actions, needs GSC_ACCESS_TOKEN)
 npm run seo:task   # show the next content task
 ```
 
