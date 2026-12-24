@@ -1,24 +1,30 @@
-# Fabrication, Installation & Delivery
+# Delivery, Fabrication & Installation
 
 ## Business Purpose
 
-Coordinate field execution after order confirmation — shop fabrication, on-site installation, warehouse dispatch, and delivery proof.
+Send the material to the site, fabricate the structure, install the system and prove that the work is done.
 
 ## What You Can Do
 
-- Track fabrication and installation on a **visual execution board**
-- Manager **approves completed installations** via review drawer
-- Manage delivery on a **kanban board** with order detail drawer
-- Create **delivery challans** for material dispatch
+- Follow deliveries on a board: pending, partly delivered and complete
+- Print a picking list and make a **delivery challan** with serial numbers
+- Send a part of the material now and the rest later
+- Assign the fabricator and the installer
+- Record fabrication and installation on the phone, with **photos stamped with name, time and place**, checklists and serial numbers
+- Let the chosen managers **approve or reject** the installation
 
 ## How It Works
 
-1. Order enters fabrication queue
-2. Installation team completes on-site work with serial numbers
-3. Manager approves installation
-4. Warehouse creates challan and confirms delivery
+1. Plan the delivery route and make the challan
+2. Assign the fabricator and the installer
+3. The team records the work and photos on the phone
+4. A manager approves the installation
 
 ## On Screen
+
+![Delivery board with pending, partly delivered and complete orders](../../public/platform/delivery-execution-board.png)
+
+*Delivery board, with the outstanding amount of each customer.*
 
 ![New delivery challan form linked to an order](../../public/platform/solar-delivery-challan-form.png)
 

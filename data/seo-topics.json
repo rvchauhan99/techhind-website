@@ -38,6 +38,35 @@
     ]
   },
   {
+    "slug": "solar-delivery-route-planning-guide",
+    "title": "How to plan solar material deliveries: vehicles, stops and loading order",
+    "query": "delivery route planning for solar material",
+    "angle": "How to group sites, calculate panels per vehicle with a labelled example, set unloading time and time windows, load in reverse, and what to do when a site is not ready.",
+    "handbook": [
+      "modules/19-delivery-route-planning.md",
+      "modules/09-fabrication-installation-delivery.md"
+    ]
+  },
+  {
+    "slug": "travel-allowance-policy-field-staff",
+    "title": "Travel allowance for field staff: a simple per km policy",
+    "query": "travel allowance policy for field staff per km",
+    "angle": "A one-page policy to copy: rate per km for bike and car with labelled examples, odometer photos, what counts as a work trip, limits for food and stay, approval steps and consent for location.",
+    "handbook": [
+      "modules/20-field-trips-expenses.md"
+    ]
+  },
+  {
+    "slug": "attendance-for-solar-site-teams",
+    "title": "Attendance for site teams: rules that work when nobody is in the office",
+    "query": "attendance system for site workers",
+    "angle": "Punch rules for people who start at a site, late marks and half days, correction requests, week-off and holiday work, and a monthly check before salaries. Link official pages for every legal rule.",
+    "handbook": [
+      "modules/21-hr-payroll.md",
+      "modules/22-mobile-app.md"
+    ]
+  },
+  {
     "slug": "net-metering-documents-list",
     "title": "Net metering documents: a collection list for solar installers",
     "query": "net metering documents list",

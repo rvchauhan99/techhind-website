@@ -18,14 +18,14 @@ export const siteData = {
     description:
       "techHind Solar CRM is a complete Solar Management System for EPC companies, distributors, and integrators. It manages the full business journey — from marketing lead to installed project, payment collection, and after-sales service — including in-house kit assembly and warehouse production, in one platform built for the Indian solar market.",
     additionalInfo:
-      "Sales, operations, warehouse, production, finance, and service teams work from one system with role-based workspaces, approval workflows, and professional document generation — from quotation PDFs to B2B invoices, picklists, and warranty cards.",
+      "Sales, site, warehouse, production, accounts, service and HR teams work from one system. Each person sees the screens for their role, managers approve prices, payments and expenses, and documents such as quotations, invoices and warranty cards carry your own logo.",
   },
 
   // SEO & Metadata
   seo: {
     title: "techHind: Solar Management System for EPC Companies",
     description:
-      "One system for Indian solar EPC companies: leads, site surveys, GST quotations, orders, stock with serial numbers, net meter and subsidy tracking, payments and service.",
+      "One system for Indian solar EPC companies: leads, site surveys, GST quotations, orders, stock, net meter and subsidy tracking, payments and service.",
     keywords: [
       "techHind",
       "solar management system",
@@ -63,9 +63,12 @@ export const siteData = {
           { name: "Order Management", href: "/features/solar-order-management" },
           { name: "Inventory", href: "/features/solar-inventory-software" },
           { name: "Production / Assembly", href: "/features/solar-production-assembly" },
+          { name: "Delivery Route Planning", href: "/features/solar-delivery-route-planning" },
           { name: "B2B Trading", href: "/features/b2b-solar-trading" },
           { name: "Payment Tracking", href: "/features/solar-payment-tracking" },
           { name: "Service & Warranty", href: "/features/solar-service-warranty" },
+          { name: "Field Team App", href: "/features/solar-field-team-app" },
+          { name: "HR & Payroll", href: "/features/solar-hr-payroll" },
         ],
       },
       {
@@ -157,7 +160,7 @@ export const siteData = {
         stat: "Mobile app",
         title: "Ready for site teams",
         description:
-          "Engineers record surveys, take photos, scan serial numbers and update stages from their phone.",
+          "Engineers record surveys, take photos, scan serial numbers, receive payments and claim expenses from their phone.",
         color: "from-[#00823b] to-[#1b365d]",
       },
     ],
@@ -168,7 +171,7 @@ export const siteData = {
     title: "Everything You Need to Manage Your Solar Business",
     titleHighlight: "Manage Your Solar Business",
     description:
-      "Thirteen connected modules, from Meta leads and quotations to installation, stock, kit assembly, dealer sales and after-sales service.",
+      "Sixteen connected modules, from leads and quotations to delivery routes, installation, stock, dealer sales, field trips, service and payroll.",
     items: platformModules.map(({ icon, title, description, subFeatures, slug }) => ({
       icon,
       title,
@@ -209,7 +212,7 @@ export const siteData = {
       {
         question: "Can my field engineers use techHind on mobile?",
         answer:
-          "Yes. The techHind mobile app is made for field teams. Engineers can record surveys, take photos, scan serial numbers and update project stages from the site. The app needs an internet connection for most work.",
+          "Yes. The techHind mobile app is made for field teams. Engineers can record surveys, take photos, scan serial numbers, update installations, receive payments, start trips and claim expenses. It runs on Android and iPhone, and needs an internet connection for most work.",
       },
       {
         question: "Does techHind generate GST quotations?",
@@ -244,7 +247,7 @@ export const siteData = {
       {
         question: "What is the price of techHind in India?",
         answer:
-          "Plans start from ₹12,999 per month plus tax on the yearly plan. The monthly plan is ₹14,999 per month plus tax. Every plan includes all modules, up to 200 users and a 14-day free trial. See the pricing page for details.",
+          "Plans start from ₹12,999 per month plus tax on the yearly plan. The monthly plan is ₹14,999 per month plus tax. Every plan has up to 200 users and a 14-day free trial, and covers sales, projects, stock, dealer sales, payments, service and the phone app. HR and payroll is switched on when you ask for it. See the pricing page for details.",
       },
       {
         question: "How is techHind different from a generic CRM?",
@@ -293,7 +296,7 @@ export const siteData = {
   // Use Cases
   useCases: {
     title: "Where techHind Fits",
-    subtitle: "Every plan has all the modules. Start with the ones you need first.",
+    subtitle: "Start with the modules you need first, and add the others when your team is ready.",
     cases: [
       {
         title: "Residential Rooftop EPCs",
@@ -304,7 +307,7 @@ export const siteData = {
       {
         title: "Commercial and Multi-Branch EPCs",
         description: "Larger projects with more people, more warehouses and more approvals.",
-        features: ["Branches and user roles", "Quotation approval", "Purchase orders and stock transfers"],
+        features: ["Branches and user roles", "Delivery routes and field trips", "Purchase orders and stock transfers"],
       },
       {
         title: "Distributors and Dealers",
@@ -326,9 +329,12 @@ export const siteData = {
         { name: "Order Management", href: "/features/solar-order-management" },
         { name: "Inventory", href: "/features/solar-inventory-software" },
         { name: "Production / Assembly", href: "/features/solar-production-assembly" },
+        { name: "Delivery Route Planning", href: "/features/solar-delivery-route-planning" },
         { name: "B2B Trading", href: "/features/b2b-solar-trading" },
         { name: "Payment Tracking", href: "/features/solar-payment-tracking" },
         { name: "Service & Warranty", href: "/features/solar-service-warranty" },
+        { name: "Field Team App", href: "/features/solar-field-team-app" },
+        { name: "HR & Payroll", href: "/features/solar-hr-payroll" },
         { name: "Pricing", href: "/pricing" },
       ],
       company: [

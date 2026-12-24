@@ -16,6 +16,7 @@ import { createElement as h } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import sharp from "sharp";
 
 const HANDBOOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = path.resolve(HANDBOOK, "../public");
@@ -56,12 +57,17 @@ const chapters = files.map((file, index) => {
 });
 const idOf = new Map(chapters.map(({ file, id }) => [path.join(HANDBOOK, file), id]));
 
+const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "handbook-"));
+const usedPictures = new Set();
+const getSmallPicture = (image) => path.join(workDir, `${path.basename(image, ".png")}.jpg`);
+
 function getImageUrl(src, file) {
   const image = path.resolve(HANDBOOK, path.dirname(file), src);
   if (path.dirname(image) !== path.join(PUBLIC, "platform") || !fs.existsSync(image)) {
     throw new Error(`${file}: use an existing picture from public/platform instead of ${src}`);
   }
-  return pathToFileURL(image).href;
+  usedPictures.add(image);
+  return pathToFileURL(getSmallPicture(image)).href;
 }
 
 function Chapter({ file, title, number, id, text }) {
@@ -170,8 +176,17 @@ const html = renderToStaticMarkup(
   ),
 );
 
-const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "handbook-"));
 try {
+  // Smaller copies keep the PDF quick to open on a phone.
+  await Promise.all(
+    [...usedPictures].map((image) =>
+      sharp(image)
+        .resize({ width: 1300, withoutEnlargement: true })
+        .flatten({ background: "#fff" })
+        .jpeg({ quality: 74, chromaSubsampling: "4:4:4" })
+        .toFile(getSmallPicture(image)),
+    ),
+  );
   const page = path.join(workDir, "handbook.html");
   fs.writeFileSync(page, `<!doctype html>${html}`);
   execFileSync(

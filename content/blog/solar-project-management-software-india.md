@@ -15,6 +15,7 @@ keywords:
 relatedFeatures:
   - solar-order-management
   - solar-payment-tracking
+  - solar-delivery-route-planning
 linkedin: |
   Installation is finished. The customer is happy. The project is still open two months later.
 
@@ -53,7 +54,7 @@ Winning the order is the start of the longest part of a solar project. Between t
 
 Your state or DISCOM may use a slightly different order. Keep the idea: one owner and one proof for each stage.
 
-![Order showing completed and pending project stages](/platform/solar-order-stages.png "The same stages in techHind. This demo order is waiting for a net meter document")
+![Order showing completed and pending project stages](/platform/solar-order-stages.png "The same stages in techHind. This sample order is at the net meter stage")
 
 ## The official steps for a home under PM Surya Ghar
 
@@ -86,6 +87,18 @@ Then compare three names letter by letter: the electricity bill, the identity pr
 
 If the system is bigger than the connection allows, the customer may need a load change. Rules and charges depend on the state and DISCOM, so check the current rule and tell the customer about the cost and time before you take the advance.
 
+## Put nearby deliveries in one trip
+
+Stage 4 costs more than it should when each site gets its own vehicle. Before you book one, look at all orders that are ready for delivery:
+
+1. Group the sites that lie in the same direction from the warehouse.
+2. Count the panels. A vehicle that carries 60 panels can serve six homes with 10 panels each, if the structure also fits.
+3. Allow time to unload. With 30 minutes at each stop, six stops take three hours before you count any driving.
+4. Load in reverse. The material for the last site goes in first.
+5. Call every customer with a time window, and make sure that someone is at home to sign the challan.
+
+Do not deliver just because the vehicle has space. Material that lies at a site for three weeks can be damaged or stolen, so check that the installation date is fixed.
+
 ## Hold a 20-minute review every week
 
 Open the list of all running orders and ask only these questions:
@@ -108,4 +121,4 @@ A spreadsheet can show the stage. It cannot hold the photos, remind the owner, s
 
 ## Doing this in techHind
 
-techHind has these eleven stages built in. Each order shows what is finished, what is current and what is pending, and asks for the required document before it moves on. Serial numbers, photos, delivery challans and payments sit on the same order. See the [order management page](/features/solar-order-management), or read how it fits with sales and stock in [solar EPC software](/solar-epc-software).
+techHind has these eleven stages built in. Each order shows what is finished, what is current and what is pending, and asks for the required document before it moves on. Serial numbers, photos, delivery challans and payments sit on the same order, and the [delivery route planner](/features/solar-delivery-route-planning) puts pending sites on a map. See the [order management page](/features/solar-order-management), or read how it fits with sales and stock in [solar EPC software](/solar-epc-software).

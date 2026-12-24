@@ -19,6 +19,9 @@ techHind (Techhind Private Limited) makes a cloud solar CRM for Indian solar EPC
 - **Procurement & Inventory** — Purchase orders, stock, serialized panel/inverter tracking
 - **Production / Assembly** — Versioned BOMs, work orders, picklists, kit booking into finished goods
 - **B2B Trading** — Dealer quotes, orders, shipments, and invoices
+- **Delivery Route Planning** — Pending deliveries on a map, vehicle capacity, stop order and arrival times
+- **Field Team App & Expenses** — Surveys, photos, trips with odometer check, allowance per km, expense claims
+- **HR & Payroll** — Selfie attendance, leave, payroll, HR letters and hiring (on request)
 - **Commission Management** — Partner incentives with approval and payout
 - **Service & Warranty** — Tickets, warranty claims, and spare parts
 - **Reports & Audit** — Dashboards, analytics, and document audit trails
@@ -26,7 +29,7 @@ techHind (Techhind Private Limited) makes a cloud solar CRM for Indian solar EPC
 
 ## 8-Stage Workflow
 
-Lead Capture → Inquiry Qualification → Site Assessment → Commercial Proposal → Order Confirmation → Field Execution → Financial Closure → After-Sales Service
+Lead Capture → Inquiry Qualification → Site Assessment → Commercial Proposal → Order Confirmation → Delivery & Installation → Financial Closure → After-Sales Service
 
 ## Pricing
 
@@ -59,6 +62,9 @@ https://techhind.in/TechHind-Solar-CRM-Handbook.pdf
 - B2B Trading: https://techhind.in/features/b2b-solar-trading
 - Payments: https://techhind.in/features/solar-payment-tracking
 - Service & Warranty: https://techhind.in/features/solar-service-warranty
+- Delivery Route Planning: https://techhind.in/features/solar-delivery-route-planning
+- Field Team App: https://techhind.in/features/solar-field-team-app
+- HR & Payroll: https://techhind.in/features/solar-hr-payroll
 - Pricing: https://techhind.in/pricing
 
 ## Guides

@@ -6,10 +6,12 @@ Handle after-sales support for installed projects — service tickets, warranty 
 
 ## What You Can Do
 
-- Monitor service workload on **operations dashboard**
-- Manage tickets with assignment, site visits, and resolution
-- Open **ticket detail** with full lifecycle and customer context
-- Process warranty claims
+- See overdue tickets, AMC and paid calls and the workload of each engineer
+- Create a ticket from the original order
+- Record the visit: observation, diagnosis and work done
+- Request spare parts from your stock
+- Make the service invoice and record the payment on the ticket
+- Process warranty claims by serial number
 
 ## How It Works
 

@@ -6,10 +6,12 @@ Support dealer and distributor sales — quotes, orders, shipments, and invoicin
 
 ## What You Can Do
 
-- Create **B2B sales quotes** with GST line items
-- Manage **sales orders** with payment tracking
-- View **invoice detail** in sidebar with line items and client info
-- Track B2B outstanding payments
+- Follow **dealer leads** on their own board
+- Create **dealer quotes** with price per watt, discount and GST
+- Manage **sales orders** with part shipments and returns
+- Plan what each dealer needs and when
+- Make **invoices** from the shipment
+- Track the outstanding of each dealer
 
 ## How It Works
 
@@ -19,6 +21,10 @@ Support dealer and distributor sales — quotes, orders, shipments, and invoicin
 4. Generate invoice and record payment
 
 ## On Screen
+
+![Board with dealer leads by stage](../../public/platform/b2b-leads-board.png)
+
+*Dealer leads, separate from project leads.*
 
 ![Dealer quotation form with items, discount and GST](../../public/platform/solar-dealer-quote-form.png)
 

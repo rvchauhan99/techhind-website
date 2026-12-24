@@ -64,7 +64,7 @@ The first call has one purpose: decide if a site visit makes sense. Note these e
 
 If the customer is ready, book the site visit on the same call. Our [site survey checklist](/blog/solar-site-survey-software-india) covers what to do there.
 
-![Lead details and call history in techHind Solar CRM](/platform/solar-lead-follow-up-log.png "Every call has an outcome and a next date. Demo data, personal details hidden")
+![Lead details and call history in techHind Solar CRM](/platform/solar-lead-follow-up-log.png "Every call has an outcome and a next date. Sample data")
 
 ## A 30-day follow-up plan
 
@@ -122,4 +122,4 @@ Check three numbers every Monday: leads with no call yet, follow-ups that are ov
 
 ## Doing this in techHind
 
-Leads from Facebook and Instagram forms arrive in techHind with their campaign name. You can assign them to salespeople, log each call with an outcome and next date, and see them move across a board from New to Converted. A good lead becomes an inquiry with capacity, DISCOM and scheme, and the same record continues to the [quotation](/blog/solar-quotation-software-india) and the order.
+Leads from Facebook and Instagram forms arrive in techHind with their campaign name. You can assign them to salespeople, log each call with an outcome and next date, and see them move across a board from New to Converted. The follow-up list shows who to call today and who is overdue, also on the phone. A good lead becomes an inquiry with capacity, DISCOM and scheme, and the same record continues to the [quotation](/blog/solar-quotation-software-india) and the order. The lead keeps showing how far it went, so you can compare campaigns by orders.

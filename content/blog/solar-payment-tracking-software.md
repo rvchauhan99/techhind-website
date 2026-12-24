@@ -59,7 +59,7 @@ Different money needs different people:
 - **Loan:** the bank pays. The customer cannot speed it up much, but missing papers can be fixed.
 - **PDC (post-dated cheque):** you already hold the cheque. Track the date, and remind the customer to keep the balance ready a few days before.
 
-![Outstanding payment report split by direct, loan and PDC](/platform/solar-outstanding-report.png "Outstanding by payment type in techHind. Demo data, customer details hidden")
+![Outstanding payment report split by direct, loan and PDC](/platform/solar-outstanding-report.png "Outstanding by payment type in techHind. Sample data")
 
 ## Then sort by age
 
@@ -93,7 +93,7 @@ Five short fields are enough:
 
 The fourth field changes everything. "He said he will pay" is a feeling. "₹40,000 on the 5th", as an example, is something you can check on the 6th.
 
-![Payment follow-up form with outcome and next date](/platform/solar-payment-follow-up.png "Logging a payment follow-up in techHind")
+![Payment follow-up form with outcome and next date](/platform/solar-payment-follow-up.png "A payment follow-up in techHind, with the earlier promises below it. Sample data")
 
 ## Three messages that work
 
@@ -129,4 +129,4 @@ Collections also go wrong after the customer pays. Record each receipt the same 
 
 ## Doing this in techHind
 
-techHind shows the total outstanding, split into direct, loan and PDC, with the project stage next to each order. You can log a follow-up with the result, promised amount and next date from the same screen. Payments go through an approval step, and receipts are created from the entry. See [payment tracking](/features/solar-payment-tracking) or read how [project stages](/blog/solar-project-management-software-india) decide when a payment is due.
+techHind shows the total outstanding, split into direct, loan and PDC, with the project stage next to each order. You can log a follow-up with the result, promised amount and next date from the same screen, in the office or on the phone. Payments go through an approval step, and receipts are created from the entry. See [payment tracking](/features/solar-payment-tracking) or read how [project stages](/blog/solar-project-management-software-india) decide when a payment is due.

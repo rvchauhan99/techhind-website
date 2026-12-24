@@ -6,10 +6,13 @@ Manage solar component supply — from purchase orders and goods receipt through
 
 ## What You Can Do
 
-- Create **purchase orders** with line items and supplier terms
-- Record **goods receipt** against POs with serial capture
-- View current **stock levels** by warehouse and product
-- Track serialized inventory for panels and inverters
+- Create **purchase orders** with HSN code, GST, price per watt and terms
+- Keep suppliers with credit days and category
+- Record the **goods receipt** against the order, with serial numbers
+- See **stock by warehouse**: available, reserved, damaged and value
+- Follow each panel and inverter by **serial number**
+- Transfer and adjust stock between warehouses
+- Give each warehouse manager separate rights for receiving, delivery and dealer shipments
 
 ## How It Works
 

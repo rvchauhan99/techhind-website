@@ -43,9 +43,13 @@ This module is for work inside the warehouse. Fabrication and installation at th
 
 ## On Screen
 
-![Bill of materials screen with kit and version](../../public/platform/solar-bill-of-materials.png)
+![Kit assembly dashboard with work orders, output and cost](../../public/platform/assembly-dashboard.png)
 
-*Bill of materials for a kit.*
+*Open work orders, output and cost.*
+
+![Bill of materials list for standard system sizes](../../public/platform/solar-bill-of-materials.png)
+
+*Standard material lists for the common system sizes.*
 
 ![Stock dashboard with quantity and value by warehouse](../../public/platform/solar-stock-dashboard.png)
 

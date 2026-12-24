@@ -27,14 +27,26 @@ export default function FeaturePageStructuredData({
     "@type": "SoftwareApplication",
     name: "techHind Solar CRM",
     applicationCategory: "BusinessApplication",
+    operatingSystem: feature.phoneScreens ? "Web, Android, iOS" : "Web",
     featureList: feature.capabilities,
     url: `${SITE_URL}/features/${feature.slug}`,
+  };
+
+  const faqSchema = feature.faqs && {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: feature.faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
   };
 
   return (
     <>
       <JsonLd data={webPageSchema} />
       <JsonLd data={softwareFeatureSchema} />
+      {faqSchema ? <JsonLd data={faqSchema} /> : null}
     </>
   );
 }

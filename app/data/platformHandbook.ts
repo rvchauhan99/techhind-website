@@ -11,6 +11,9 @@ export const platformDifferentiators = [
   "Commission management with approval and payout tracking",
   "Serialized inventory for panels and inverters",
   "Service tickets and warranty claims with traceability",
+  "Delivery route planning on a map, with vehicle capacity and arrival times",
+  "Phone app for field teams, with trips, travel allowance and expense claims",
+  "Attendance, leave, payroll and hiring, on request",
   "Dashboards, KPIs, and management reports",
 ] as const;
 
@@ -26,6 +29,9 @@ export const platformComparison = [
   { capability: "Dealer quotes, shipments and invoices", generic: "Separate app or ERP" },
   { capability: "Warranty claims linked to serial numbers", generic: "Help-desk app with setup" },
   { capability: "Commission for sales partners", generic: "Custom setup" },
+  { capability: "Delivery route plan with vehicle capacity", generic: "Separate app" },
+  { capability: "Field trips, km allowance and expense claims", generic: "Separate app" },
+  { capability: "Attendance and payroll (on request)", generic: "Separate HR software" },
   { capability: "Leads from Facebook and Instagram forms", generic: "Often available" },
   { capability: "Dashboards and reports", generic: "Available" },
 ] as const;
@@ -35,56 +41,56 @@ export const platformModules = [
     icon: "Megaphone",
     title: "Marketing Leads & Meta",
     description:
-      "Capture digital leads on a visual kanban pipeline with Meta Lead Ads sync, bulk import, and assignment to sales executives.",
-    subFeatures: ["Meta Lead Ads sync", "Kanban lead pipeline", "Bulk CSV import", "Campaign source tracking"],
+      "Leads from Facebook and Instagram forms, Excel and phone calls on one board, with a call log and a next date for each.",
+    subFeatures: ["Leads from Meta forms", "Lead board and call log", "Daily follow-up list", "Progress up to the order"],
     slug: "solar-lead-management",
   },
   {
     icon: "Search",
     title: "Inquiry Management",
     description:
-      "Convert qualified leads to inquiries with customer details, capacity, location, DISCOM, and site visit scheduling.",
-    subFeatures: ["Lead-to-inquiry conversion", "Site visit scheduling", "DISCOM & capacity tracking", "Pipeline kanban"],
+      "Good leads become inquiries with capacity, scheme, DISCOM and address, and the site visit is planned from the same screen.",
+    subFeatures: ["Inquiry board with kW by stage", "Site visit and survey", "District to pincode from lists", "Documents and follow-ups"],
     slug: "solar-lead-management",
   },
   {
     icon: "FileText",
     title: "Quotations",
     description:
-      "Create GST-ready solar quotations from inquiries with dynamic pricing, manager approval, and branded PDF output.",
-    subFeatures: ["GST-ready PDF proposals", "Manager approval workflow", "Quotation templates", "One-click from inquiry"],
+      "GST quotations from the inquiry, with standard project prices, substitute items, manager approval and a PDF with your logo.",
+    subFeatures: ["GST and subsidy lines", "Substitute items with price effect", "Manager approval", "Several PDF designs"],
     slug: "solar-quotation-software",
   },
   {
     icon: "ShoppingCart",
     title: "Order Lifecycle",
     description:
-      "Manage orders from quotation conversion through confirmation, amendments, document collection, and payment schedules.",
-    subFeatures: ["Quotation-to-order conversion", "Order confirmation pipeline", "Document collection", "Stock reservation"],
+      "Eleven stages from the estimate to the subsidy, with documents, planning and stock kept for each order.",
+    subFeatures: ["Eleven project stages", "Customer documents", "Stock reserved for the order", "Convert an inquiry on the phone"],
     slug: "solar-order-management",
   },
   {
     icon: "Wrench",
     title: "Fabrication & Installation",
     description:
-      "Track fabrication, field installation with serial capture, manager sign-off, and delivery challan dispatch.",
-    subFeatures: ["Installation approval workflow", "Serial number capture", "Delivery challans", "Manager sign-off"],
+      "The site team updates fabrication and installation with photos, checklists and serial numbers, and a manager approves.",
+    subFeatures: ["Photos with name, time and place", "Serial number capture", "Installation approval", "Delivery challans"],
     slug: "solar-order-management",
   },
   {
     icon: "Wallet",
     title: "Payments & Outstanding",
     description:
-      "Record customer payments, track outstanding balances, payment audits, and follow-up reminders across all orders.",
-    subFeatures: ["Payment recording & audit", "Outstanding tracking", "Follow-up reminders", "Receipt generation"],
+      "Every receipt and balance on the order, split into direct payment, loan and PDC, with follow-ups and approval.",
+    subFeatures: ["Receive payment on the phone", "Payment approval", "Follow-ups and promises", "WhatsApp reminders"],
     slug: "solar-payment-tracking",
   },
   {
     icon: "Package",
     title: "Procurement & Inventory",
     description:
-      "Manage purchase orders, goods receipt, stock levels, serial tracking, and warehouse transfers for solar components.",
-    subFeatures: ["Purchase orders", "PO inward & serial capture", "Stock levels by warehouse", "Stock transfers"],
+      "Purchase orders, goods receipt, stock by warehouse and the serial number of each panel and inverter.",
+    subFeatures: ["Purchase orders", "Goods receipt with serial numbers", "Available and reserved stock", "Transfers between warehouses"],
     slug: "solar-inventory-software",
   },
   {
@@ -99,9 +105,33 @@ export const platformModules = [
     icon: "Building2",
     title: "B2B Trading",
     description:
-      "Handle dealer quotes, sales orders, shipments, invoices, and payment outstanding for B2B solar distribution.",
-    subFeatures: ["Dealer sales quotes", "B2B orders & shipments", "Invoice generation", "B2B payment tracking"],
+      "Dealer leads, quotes, orders, part shipments, invoices and dues, from the same stock as your projects.",
+    subFeatures: ["Dealer leads and quotes", "Part shipments and returns", "GST invoices", "Dealer outstanding"],
     slug: "b2b-solar-trading",
+  },
+  {
+    icon: "Route",
+    title: "Delivery Route Planning",
+    description:
+      "Put the pending deliveries of a warehouse in a good order on the map, with vehicle capacity, driving time and arrival times.",
+    subFeatures: ["List and map of deliveries", "Eight planning methods", "Vehicles and drivers", "Open in Google Maps"],
+    slug: "solar-delivery-route-planning",
+  },
+  {
+    icon: "Smartphone",
+    title: "Field Team App & Expenses",
+    description:
+      "Surveys, photos, trips and expense claims from the phone, with odometer check, allowance per km and a live team map.",
+    subFeatures: ["Trips with odometer photo", "Allowance per km", "Expense claims with bills", "Live map and timesheet"],
+    slug: "solar-field-team-app",
+  },
+  {
+    icon: "Users",
+    title: "HR & Payroll",
+    description:
+      "Selfie attendance, leave, monthly payroll, salary slips, HR letters and hiring. Switched on for your company on request.",
+    subFeatures: ["Attendance and leave", "Payroll and salary slips", "HR letters", "Hiring board"],
+    slug: "solar-hr-payroll",
   },
   {
     icon: "Percent",
@@ -115,16 +145,16 @@ export const platformModules = [
     icon: "Headphones",
     title: "Service & Warranty",
     description:
-      "Manage after-sales service tickets, warranty claims, spare parts requests, and customer support post-installation.",
-    subFeatures: ["Service ticket management", "Warranty claims", "Spare parts tracking", "Service billing"],
+      "Tickets, paid and AMC visits, spare parts, service invoices and warranty claims on the installed system.",
+    subFeatures: ["Tickets and engineer workload", "Visit notes and spare parts", "Service invoice and receipt", "Warranty by serial number"],
     slug: "solar-service-warranty",
   },
   {
     icon: "BarChart3",
     title: "Reports & Audit",
     description:
-      "Access dashboards, payment reports, delivery reports, B2B analytics, and full document audit trails.",
-    subFeatures: ["Management dashboards", "Payment & delivery reports", "B2B analytics", "Document audit log"],
+      "Operations dashboard and reports for payments, deliveries, dealer orders, stock and field trips, with Excel export.",
+    subFeatures: ["Operations dashboard", "Payment and delivery reports", "Dealer sales analysis", "Approval history"],
     slug: null,
   },
   {
@@ -191,9 +221,9 @@ export const platformWorkflow = {
       number: "06",
       icon: "⚙️",
       title: "Field Execution",
-      module: "Fabrication & Installation",
+      module: "Delivery, Fabrication & Installation",
       description:
-        "Fabricate, install with serial capture, obtain manager approval, and dispatch delivery challan.",
+        "Plan the delivery route, send the material with a challan, install with photos and serial numbers, and get the manager's approval.",
       color: "from-[#00823b] to-[#1b365d]",
     },
     {
@@ -244,6 +274,21 @@ export const platformFaqs = [
       "Yes. Commission Management lets you configure rates, track accruals per order, route through manager approval, and settle payouts — integrated with the order and payment lifecycle.",
   },
   {
+    question: "Can techHind plan delivery routes?",
+    answer:
+      "Yes. You see all pending deliveries of a warehouse on a list and a map, choose the vehicle and a planning method, and get the stops in order with distance and arrival times. You can change the order by hand and open the route in Google Maps.",
+  },
+  {
+    question: "Can I check the kilometres and expenses of field staff?",
+    answer:
+      "Yes. A trip has a photo of the odometer at the start and at the end, and techHind compares it with the recorded route. The travel allowance uses your rate per km. Food, stay and other bills go into an expense claim that the manager and accounts approve.",
+  },
+  {
+    question: "Does techHind have attendance and payroll?",
+    answer:
+      "Yes, on request. It covers selfie attendance on the phone, leave approval, monthly payroll, salary slips, HR letters and hiring. Ask us about it in the demo.",
+  },
+  {
     question: "Can techHind handle in-house kit assembly and production?",
     answer:
       "Yes. You save a bill of materials, create a work order and print a pick list that shows what is short. When the kit is ready, one booking takes the parts out of stock and adds the finished kit, with scrap, rejected parts and substitutes. You can also see which serial numbers went into each kit.",
@@ -253,45 +298,94 @@ export const platformFaqs = [
 export const platformShowcase = [
   {
     src: "/platform/dashboard-home.png",
-    alt: "Executive solar CRM dashboard with KPIs, pipeline, and order activity in techHind",
-    title: "Executive Dashboard",
+    alt: "Operations dashboard with active orders, kW and pending net meter and subsidy work in techHind",
+    title: "Operations Dashboard",
     description:
-      "Real-time KPIs, sales pipeline health, and order activity — a single view for leadership and sales managers.",
+      "Active orders, value and kW, and the work that waits: payments, installations, net meter and subsidy.",
   },
   {
-    src: "/platform/payment-outstanding.png",
-    alt: "Collections and outstanding receivables dashboard with KPI summary in techHind",
-    title: "Collections Dashboard",
+    src: "/platform/marketing-leads-kanban.png",
+    alt: "Solar lead board with New, Viewed, Follow Up and Converted columns in techHind",
+    title: "Lead Board",
     description:
-      "Monitor receivables, collection follow-ups, and payment approvals with finance-ready KPI summaries.",
+      "Every lead with its source, owner and next follow-up date.",
   },
   {
-    src: "/platform/service-dashboard.png",
-    alt: "Service operations dashboard with workload KPIs in techHind after-sales module",
-    title: "Service Operations",
+    src: "/platform/solar-order-stages.png",
+    alt: "Solar order with eleven stages, open at the net meter stage in techHind",
+    title: "Project Stages",
     description:
-      "Operations dashboard for service workload, ticket status, and after-sales support visibility.",
+      "One order from the estimate to the subsidy. This one waits for the net meter application.",
   },
   {
-    src: "/platform/reports-payments.png",
-    alt: "B2C payments management report for finance review in techHind Solar CRM",
-    title: "Payments Report",
+    src: "/platform/delivery-route-plan.png",
+    alt: "Delivery plan with six solar sites on a map and arrival times in techHind",
+    title: "Delivery Route Plan",
     description:
-      "Standardized payments report for collection analysis and finance review across all projects.",
+      "Six sites in one trip, with distance, driving time and arrival time.",
   },
   {
     src: "/platform/stocks.png",
-    alt: "Solar stock dashboard with warehouse levels and stock analytics in techHind",
+    alt: "Solar stock dashboard with value, reserved quantity and stock by warehouse in techHind",
     title: "Stock Dashboard",
     description:
-      "Real-time stock levels by warehouse and product — panels, inverters, and components at a glance.",
+      "Available, reserved and low stock by product type and warehouse.",
+  },
+  {
+    src: "/platform/payment-outstanding.png",
+    alt: "Outstanding payments split into direct, loan and PDC in techHind",
+    title: "Outstanding Payments",
+    description:
+      "What each customer still has to pay, with follow-up and receipt buttons.",
+  },
+  {
+    src: "/platform/live-location-map.png",
+    alt: "Live map of field staff on duty in Gujarat in techHind",
+    title: "Field Team Map",
+    description:
+      "Who is on duty and where, with the last update time.",
   },
   {
     src: "/platform/reports-b2b-so-lines.png",
-    alt: "B2B solar sales order lines analytics report in techHind CRM",
-    title: "B2B Sales Report",
+    alt: "Dealer sales report with ordered, shipped and pending quantity in techHind",
+    title: "Dealer Sales Report",
     description:
-      "B2B order-line analytics for dealer sales — quotes, orders, and distribution performance.",
+      "Order value, shipped quantity and what is still pending for dealers.",
+  },
+  {
+    src: "/platform/service-dashboard.png",
+    alt: "Solar service dashboard with overdue tickets and engineer workload in techHind",
+    title: "Service Dashboard",
+    description:
+      "Overdue tickets, AMC and paid calls, and the workload of each engineer.",
+  },
+] as const;
+
+export const phoneAppScreens = [
+  {
+    src: "/platform/app-leads.png",
+    alt: "Lead call list with overdue follow-ups in the techHind phone app",
+    caption: "Sales: today's calls and overdue leads",
+  },
+  {
+    src: "/platform/app-quotations.png",
+    alt: "Quotation list with approval status in the techHind phone app",
+    caption: "Quotations with amount and approval",
+  },
+  {
+    src: "/platform/app-installation.png",
+    alt: "Installation list with customer and system size in the techHind phone app",
+    caption: "Installers: assigned sites",
+  },
+  {
+    src: "/platform/app-payment-outstanding.png",
+    alt: "Outstanding payments with receive and follow-up buttons in the techHind phone app",
+    caption: "Receive a payment on site",
+  },
+  {
+    src: "/platform/app-start-trip.png",
+    alt: "Start trip form with vehicle and odometer photo in the techHind phone app",
+    caption: "Start a trip with the odometer",
   },
 ] as const;
 

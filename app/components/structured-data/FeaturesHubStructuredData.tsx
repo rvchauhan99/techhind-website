@@ -23,7 +23,7 @@ export default function FeaturesHubStructuredData() {
     name: "Solar CRM Features and Modules",
     url: `${SITE_URL}/features`,
     description:
-      "Complete Solar Management System features for Indian EPC companies — leads, quotations, orders, inventory, B2B, payments, and service.",
+      "All techHind modules for solar EPC companies: leads, quotations, projects, stock, delivery routes, field app, dealer sales, payments, service and HR.",
     isPartOf: {
       "@type": "WebSite",
       name: "techHind",

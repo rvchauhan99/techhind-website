@@ -68,7 +68,7 @@ The questions you cannot answer in two minutes are the ones your software must s
 
 Ask the vendor to do each one live. "Yes, we have that" is not a test result.
 
-![Order stages in a solar CRM, from estimate to subsidy](/platform/solar-order-stages.png "An order open at the net meter stage in techHind, with demo data")
+![Order stages in a solar CRM, from estimate to subsidy](/platform/solar-order-stages.png "An order at the net meter stage in techHind. Sample data")
 
 ## Let two people from your team try it
 
@@ -110,7 +110,7 @@ If you are comparing with a general CRM, we have listed the differences in [sola
 
 ## How techHind does on this list
 
-techHind covers the full path: leads, site visits, GST quotations, orders, serial-tracked stock, installation, net meter and subsidy stages, payments, dealer sales and service. One plan includes all of it, and the current prices are on the [pricing page](/pricing).
+techHind covers the full path: leads, site visits, GST quotations, orders, serial-tracked stock, delivery routes, installation, net meter and subsidy stages, payments, dealer sales and service. The [field team app](/features/solar-field-team-app) adds trips and expense claims, and HR and payroll is switched on when you ask for it. The current prices are on the [pricing page](/pricing).
 
 You should also know what it does not do. It is not accounting software, so most customers keep Tally or their CA's system for the books. The mobile app needs an internet connection for most work. If your team works mainly in areas with no network, test this at a real site during the trial.
 

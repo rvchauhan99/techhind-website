@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "./Header";
 import Footer from "./Footer";
+import PhoneScreens from "./PhoneScreens";
 import { getFeatureBySlug, type PlatformFeature } from "../data/platformFeatures";
 import { siteData } from "../data/siteData";
 import { getBlogPostBySlug } from "../lib/blog";
@@ -13,7 +14,7 @@ type FeaturePageLayoutProps = {
 
 export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
   const demoUrl = siteData.navigation.demoUrl;
-  const guide = getBlogPostBySlug(feature.guideSlug);
+  const guide = feature.guideSlug ? getBlogPostBySlug(feature.guideSlug) : null;
 
   return (
     <main className="min-h-screen bg-white">
@@ -64,6 +65,9 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
           </div>
         </section>
       ))}
+      <p className="px-4 text-center text-sm text-gray-600">
+        Screens of the current version, with sample data.
+      </p>
 
       <section className="py-16">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
@@ -91,6 +95,33 @@ export default function FeaturePageLayout({ feature }: FeaturePageLayoutProps) {
               </li>
             ))}
           </ol>
+
+          {feature.note ? (
+            <p className="mb-12 rounded-xl border-l-4 border-[#00823b] bg-[#f8fafc] p-5 leading-relaxed text-gray-700">
+              {feature.note}
+            </p>
+          ) : null}
+
+          {feature.phoneScreens ? (
+            <div className="mb-14">
+              <h2 className="text-3xl font-bold text-[#0d1b2e] mb-8">On the Phone</h2>
+              <PhoneScreens screens={feature.phoneScreens} />
+            </div>
+          ) : null}
+
+          {feature.faqs ? (
+            <div className="mb-12">
+              <h2 className="text-3xl font-bold text-[#0d1b2e] mb-6">Common Questions</h2>
+              <dl className="space-y-6">
+                {feature.faqs.map((faq) => (
+                  <div key={faq.question}>
+                    <dt className="font-bold text-[#0d1b2e] mb-1">{faq.question}</dt>
+                    <dd className="leading-relaxed text-gray-600">{faq.answer}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          ) : null}
 
           {guide ? (
             <Link

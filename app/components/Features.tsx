@@ -13,6 +13,9 @@ import {
   Headphones,
   BarChart3,
   FileOutput,
+  Route,
+  Smartphone,
+  Users,
   CheckCircle2,
 } from "lucide-react";
 import { siteData } from "../data/siteData";
@@ -31,6 +34,9 @@ const iconMap: Record<string, React.ElementType> = {
   Headphones,
   BarChart3,
   FileOutput,
+  Route,
+  Smartphone,
+  Users,
 };
 
 export default function Features() {

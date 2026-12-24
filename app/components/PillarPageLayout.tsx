@@ -101,7 +101,7 @@ export default function PillarPageLayout({ page }: { page: PillarPage }) {
           <div className={container}>
             <h2 className={`${heading} mb-2`}>{page.screenshots.title}</h2>
             <p className="text-gray-600 mb-8">
-              Screens from our demo system. Customer details are hidden.
+              Screens of the current version, with sample data.
             </p>
             <div className="space-y-10">
               {page.screenshots.items.map((shot) => (
@@ -196,8 +196,8 @@ export default function PillarPageLayout({ page }: { page: PillarPage }) {
           <div className={container}>
             <h2 className={`${heading} mb-3`}>Price</h2>
             <p className="text-gray-600 mb-6">
-              One product with all modules and up to 200 users. The price depends only on how often
-              you pay. Tax is extra.
+              One product with up to 200 users. The price depends only on how often you pay. Tax is
+              extra. HR and payroll is switched on for your company on request.
             </p>
             <ul className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
               {pricingPlans.map((plan) => (

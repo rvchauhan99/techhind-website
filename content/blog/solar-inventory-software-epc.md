@@ -69,7 +69,7 @@ The fourth point is the one most teams skip. Material sent to a site is not alwa
 
 Only then add the stock. If you add it first and check it later, somebody will dispatch a cracked panel.
 
-![Serial number report with status and warehouse](/platform/solar-serial-inventory-report.png "Each serial number has a status, a warehouse and the order it was issued to. Demo data")
+![Serial number report with status and warehouse](/platform/solar-serial-inventory-report.png "Each serial number has a status, a warehouse and the challan it left with. Sample data")
 
 ## Use four clear statuses
 

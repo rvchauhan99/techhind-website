@@ -15,6 +15,12 @@ Each user sees only the modules they need. Sales teams manage pipelines and quot
 ### Professional customer documents
 Generate branded **quotation PDFs**, **order documents**, **work order / picklist PDFs**, **delivery challans**, **B2B invoices**, **payment receipts**, and **warranty cards** — ready to share with customers and partners.
 
+### Delivery and field work
+Plan the **delivery route** of each vehicle on a map. The **phone app** records surveys, installation photos, trips with the odometer reading, payments and **expense claims** with bills.
+
+### Attendance and payroll
+Selfie **attendance**, **leave** approval, monthly **payroll**, salary slips, HR letters and hiring. This part is switched on for your company on request.
+
 ### Digital lead capture
 Connect **Meta (Facebook/Instagram) Lead Ads** so campaign leads flow directly into your sales pipeline with source tracking and assignment.
 
@@ -25,7 +31,7 @@ Save each **bill of materials** with versions, plan **work orders** and print **
 Dashboards, pipeline boards, and KPI strips give management an up-to-date picture of sales, execution backlog, production value, outstanding payments, and service workload.
 
 ### Control and accountability
-Approval workflows for quotations, installations, payments, commissions, and work orders. Full audit history for payments and uploaded documents.
+Approval workflows for quotations, installations, payments, commissions, work orders, trip allowances and expense claims. Full audit history for payments and uploaded documents.
 
 ## Who Benefits
 
@@ -37,11 +43,13 @@ Approval workflows for quotations, installations, payments, commissions, and wor
 | Production | Bills of materials, work orders, kit booking, finished stock |
 | Finance | Payments, outstanding, B2B invoicing, commission |
 | Service | Tickets, warranty claims, material requests |
+| Field team | Phone app, trips, travel allowance, expense claims |
+| HR | Attendance, leave, payroll, letters, hiring |
 | Management | Dashboards, reports, approvals |
 
 ## Integrated Modules
 
-Sales, execution, inventory, production / assembly, B2B trading, commission, and service modules share the same product, warehouse, and order data — so information entered once is available everywhere it is needed.
+Sales, execution, inventory, production / assembly, B2B trading, commission, service, field and HR modules share the same product, warehouse, and order data — so information entered once is available everywhere it is needed.
 
 ---
 

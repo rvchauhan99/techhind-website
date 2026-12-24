@@ -18,7 +18,7 @@ Run after every production deploy:
 
 3. GSC URL Inspection (use scripts/gsc-url-inspection-list.txt)
    - Priority: /solar-crm, /solar-epc-software, /blog, new blog posts
-   - Then /features and all 8 /features/* pages
+   - Then /features and all 11 /features/* pages
    - Confirm canonical = https://techhind.in/... (not www)
 
 4. Rich Results Test

@@ -5,6 +5,7 @@ import Highlights from "./components/Highlights";
 import Stats from "./components/Stats";
 import Features from "./components/Features";
 import PlatformShowcase from "./components/PlatformShowcase";
+import MobileApp from "./components/MobileApp";
 import WhyTechHind from "./components/WhyTechHind";
 import ProcessFlow from "./components/ProcessFlow";
 import ValueProposition from "./components/ValueProposition";
@@ -34,6 +35,7 @@ export default function Home() {
       <Stats metrics={getPublishedMetrics()} />
       <Features />
       <PlatformShowcase />
+      <MobileApp />
       <WhyTechHind />
       <ProcessFlow />
       <ValueProposition />

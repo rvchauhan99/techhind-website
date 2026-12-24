@@ -14,7 +14,7 @@ export default function PlatformShowcase() {
             See the <span className="gradient-text">Solar Management System</span>
           </h2>
           <p className="text-lg text-gray-500 max-w-3xl mx-auto leading-relaxed">
-            Real screens from our demo system, with demo data. Customer details are hidden.
+            Screens of the current version. The company, customers and prices are sample data.
           </p>
         </div>
 

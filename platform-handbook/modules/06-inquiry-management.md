@@ -6,25 +6,30 @@ Track sales opportunities from first contact through site assessment and qualifi
 
 ## What You Can Do
 
-- Manage inquiries on a **kanban board** by stage
-- Create inquiries with customer, capacity, location, and DISCOM details
-- Open inquiry **detail view** with follow-ups, site visits, documents, and quotations
-- Schedule follow-up calls and site visits
-- Convert qualified inquiries to quotations
+- Follow inquiries on a **board** that shows the total kW of each stage
+- Record customer, scheme, capacity, DISCOM and address
+- Pick **district, taluka, village and pincode** from lists, so a place is always spelled the same way
+- Plan site visits and assign an engineer, who records the survey and photos on the phone
+- Keep follow-ups, documents and quotations on the inquiry
+- Convert the inquiry to an order, on the web or the phone
 
 ## How It Works
 
-1. Create inquiry or convert from marketing lead
-2. Record follow-ups and site visit data
-3. Attach supporting documents
-4. Generate quotation when customer is ready
+1. Create the inquiry, or convert it from a lead
+2. Record follow-ups and plan the site visit
+3. Add the documents
+4. Make the quotation when the customer is ready
 
 ## On Screen
 
-![New inquiry form with project and customer details](../../public/platform/solar-inquiry-form.png)
+![Inquiry board with total kW in each stage](../../public/platform/solar-inquiry-board.png)
 
-*New inquiry with scheme, capacity, DISCOM and customer details.*
+*Inquiry board. Each column shows the number of inquiries and the total kW.*
 
-![List of site visits with status](../../public/platform/solar-site-visit-list.png)
+![Inquiry form with project and customer details](../../public/platform/solar-inquiry-form.png)
 
-*Site visits with date and status.*
+*Inquiry with scheme, capacity, DISCOM and address.*
+
+![List of completed site visits with address and date](../../public/platform/solar-site-visit-list.png)
+
+*Site visits, linked to the inquiry.*

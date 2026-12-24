@@ -8,7 +8,7 @@ import { buildPageMetadata } from "../config/metadata";
 export const metadata = buildPageMetadata({
   title: "Solar CRM Pricing for EPC Companies in India",
   description:
-    "Solar CRM price in India: from ₹12,999 per month plus tax on the yearly plan, or ₹14,999 monthly. All modules, up to 200 users and a 14-day free trial.",
+    "Solar CRM price in India: from ₹12,999 per month plus tax on the yearly plan, or ₹14,999 monthly. Up to 200 users, the phone app and a 14-day free trial.",
   path: "/pricing",
   keywords: [
     "solar CRM pricing",

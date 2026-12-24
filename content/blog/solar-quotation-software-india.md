@@ -71,7 +71,7 @@ On the rate itself:
 - A complete installation contract combines goods and services. How the tax value is split between them affects the final amount, so ask your CA to confirm the method once and use the same one in every quotation.
 - If you quoted before a rate change and supply after it, the tax can be different. Add a line that says GST will be charged at the rate that applies on the date of supply.
 
-![Solar quotation form with customer, project and panel details](/platform/solar-quotation-form.png "The quotation form in techHind asks for make, size, quantity and warranty separately")
+![Solar quotation form with panel and inverter make, size, quantity and warranty](/platform/solar-quotation-equipment.png "The quotation form in techHind keeps make, size, quantity and warranty in separate fields. Sample data")
 
 ## How to show the subsidy
 
@@ -112,4 +112,4 @@ Set two simple limits. A salesperson can send any quotation at the standard pric
 
 ## Doing this in techHind
 
-In techHind you make the quotation from the inquiry, so the customer, capacity and DISCOM are already filled in. Prices, GST, subsidy and warranty have their own fields. A manager can approve or reject with a reason, and the PDF uses your logo and template. When the customer accepts, the same quotation becomes the [order](/features/solar-order-management) without typing it again.
+In techHind you make the quotation from the inquiry, so the customer, capacity and DISCOM are already filled in. Prices, GST, subsidy and warranty have their own fields. If the customer wants another panel make, you choose the substitute and the price changes by the amount you set before. A manager can approve or reject with a reason, and the PDF uses your logo and template. When the customer accepts, the same quotation becomes the [order](/features/solar-order-management) without typing it again.

@@ -9,7 +9,7 @@ import { platformFeatures } from "../data/platformFeatures";
 export const metadata = buildPageMetadata({
   title: "Solar CRM Features and Modules",
   description:
-    "Explore techHind Solar CRM features — lead management, Meta ads, quotations, orders, inventory, B2B trading, payments, and service warranty for Indian EPC companies.",
+    "All techHind modules for solar EPC companies: leads, quotations, projects, stock, delivery routes, field app, dealer sales, payments, service and HR.",
   path: "/features",
   keywords: [
     "solar management system India",
@@ -32,7 +32,7 @@ export default function FeaturesHubPage() {
             Complete <span className="gradient-text">Solar Management System</span>
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Thirteen integrated modules — from Meta Lead Ads and GST quotations through installation, kit assembly, B2B trading, commission, and after-sales service.
+            Sixteen connected modules, from the first lead and the GST quotation to delivery routes, installation, kit assembly, dealer sales, field trips, service and payroll.
           </p>
         </div>
       </section>

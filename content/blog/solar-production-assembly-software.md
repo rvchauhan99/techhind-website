@@ -68,7 +68,7 @@ This example uses 6 panels of 540 W. Quantities depend on the roof, the structur
 
 Split the list into two parts. The fixed part goes into the kit. The measured part, mainly cables, comes from the [site survey](/blog/solar-site-survey-software-india) and is cut for each order.
 
-![Bill of materials list for standard solar systems](/platform/solar-bill-of-materials.png "Standard BOMs for common system sizes in techHind. Demo data")
+![Bill of materials list for standard solar systems](/platform/solar-bill-of-materials.png "Standard BOMs for common system sizes in techHind. Sample data")
 
 ## Keep versions of your BOM
 

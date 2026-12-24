@@ -83,11 +83,11 @@ export const solarCrmPillar: PillarPage = {
     },
     {
       title: "Quotation with GST",
-      body: "The quotation is made from the inquiry, with make, model, warranty, GST and subsidy shown separately. A manager can approve it before the PDF goes to the customer.",
+      body: "The quotation is made from the inquiry, with make, model, warranty, GST and subsidy shown separately. A manager can approve it before the PDF goes to the customer. If the customer wants another make, you choose the substitute and the price changes on its own.",
     },
     {
       title: "Order, stock and delivery",
-      body: "The accepted quotation becomes the order. Stock is reserved, purchase orders cover what is missing, and a delivery challan records the serial numbers that leave the warehouse.",
+      body: "The accepted quotation becomes the order. Stock is reserved, and purchase orders cover what is missing. You plan the delivery route on a map, and a delivery challan records the serial numbers that leave the warehouse.",
     },
     {
       title: "Installation, net meter and subsidy",
@@ -116,6 +116,11 @@ export const solarCrmPillar: PillarPage = {
         alt: "Solar CRM serial number report for panels and inverters",
         caption: "Panels and inverters are tracked by serial number, warehouse and order.",
       },
+      {
+        src: "/platform/payment-outstanding.png",
+        alt: "Solar CRM outstanding payments split into direct, loan and PDC",
+        caption: "Accounts sees every balance, with the payment type and the follow-up button.",
+      },
     ],
   },
   roles: {
@@ -123,13 +128,13 @@ export const solarCrmPillar: PillarPage = {
     items: [
       { role: "Owner", body: "Orders by stage, installed kW, stock value and total outstanding on one dashboard." },
       { role: "Sales", body: "A daily follow-up list, quick quotations and the status of every customer they sold to." },
-      { role: "Site engineer", body: "Assigned visits and installations on the phone, with photos and serial number scanning." },
-      { role: "Store", body: "Goods receipt, stock by warehouse, transfers and delivery challans." },
+      { role: "Site engineer", body: "Assigned visits and installations on the phone, with photos, serial numbers, trips and expense claims." },
+      { role: "Store", body: "Goods receipt, stock by warehouse, transfers, delivery routes and challans." },
       { role: "Accounts", body: "Receipts, payment approval, and dues split by direct payment, loan and PDC." },
       { role: "Service", body: "Tickets, warranty claims and the full history of the installed system." },
     ],
   },
-  modulesTitle: "Modules included in every plan",
+  modulesTitle: "Modules in techHind",
   modules: [
     {
       title: "Lead management",
@@ -170,6 +175,21 @@ export const solarCrmPillar: PillarPage = {
       title: "Service and warranty",
       body: "Tickets, warranty claims and spare parts linked to serial numbers.",
       href: "/features/solar-service-warranty",
+    },
+    {
+      title: "Delivery route planning",
+      body: "Stops in a good order on the map, with vehicle capacity and arrival times.",
+      href: "/features/solar-delivery-route-planning",
+    },
+    {
+      title: "Field team app",
+      body: "Surveys, photos, trips, travel allowance and expense claims.",
+      href: "/features/solar-field-team-app",
+    },
+    {
+      title: "HR and payroll (on request)",
+      body: "Selfie attendance, leave, salary slips, letters and hiring.",
+      href: "/features/solar-hr-payroll",
     },
   ],
   comparisonTitle: "Solar CRM, general CRM or spreadsheet?",
@@ -226,6 +246,12 @@ export const solarCrmPillar: PillarPage = {
       sheets: "Separate files",
     },
     {
+      capability: "Delivery routes, trips and expense claims",
+      techhind: "Included",
+      generic: "Separate apps",
+      sheets: "Calls and paper bills",
+    },
+    {
       capability: "Outstanding by loan, PDC and direct",
       techhind: "Included",
       generic: "Custom reports",
@@ -254,7 +280,7 @@ export const solarCrmPillar: PillarPage = {
     {
       question: "How much does solar CRM software cost in India?",
       answer:
-        "techHind costs ₹12,999 per month plus tax on the yearly plan and ₹14,999 per month plus tax on the monthly plan. Every plan includes all modules and up to 200 users.",
+        "techHind costs ₹12,999 per month plus tax on the yearly plan and ₹14,999 per month plus tax on the monthly plan. Every plan has up to 200 users and covers sales, projects, stock, dealer sales, payments, service and the phone app. HR and payroll is switched on when you ask for it.",
     },
     {
       question: "Is it suitable for a small solar business?",
@@ -269,7 +295,7 @@ export const solarCrmPillar: PillarPage = {
     {
       question: "Does it have a mobile app?",
       answer:
-        "Yes. Sales and site teams can use the mobile app for leads, surveys, photos, serial numbers and stage updates. It needs an internet connection for most work.",
+        "Yes, for Android and iPhone. Sales and site teams use it for leads, quotations, surveys, photos, serial numbers, payments, trips and expense claims. It needs an internet connection for most work.",
     },
     {
       question: "Does it replace Tally?",
@@ -292,7 +318,7 @@ export const solarEpcSoftwarePillar: PillarPage = {
   path: "/solar-epc-software",
   metaTitle: "Solar EPC Software for Indian Installers",
   metaDescription:
-    "Solar EPC software to run projects after the sale: planning, purchase, stock with serial numbers, installation, net meter, dealer sales and payments in one system.",
+    "Solar EPC software to run projects after the sale: planning, purchase, stock with serial numbers, installation, net meter, dealer sales and payments.",
   keywords: [
     "solar EPC software",
     "solar EPC software India",
@@ -333,7 +359,7 @@ export const solarEpcSoftwarePillar: PillarPage = {
     },
     {
       title: "Deliver and install",
-      body: "Send material with a delivery challan. The site team records photos, checklists and serial numbers, and a manager approves the installation.",
+      body: "Plan which sites go in one vehicle, and send the material with a delivery challan. The site team records photos, checklists and serial numbers, and a manager approves the installation.",
     },
     {
       title: "Close",
@@ -346,12 +372,17 @@ export const solarEpcSoftwarePillar: PillarPage = {
       {
         src: "/platform/solar-order-stages.png",
         alt: "Solar EPC software showing project stages from estimate to subsidy",
-        caption: "One project with all its stages. This demo order is waiting for a document.",
+        caption: "One project with all its stages. This sample order is at the net meter stage.",
       },
       {
         src: "/platform/solar-stock-dashboard.png",
         alt: "Solar stock dashboard with available, reserved and damaged quantities",
         caption: "Stock by product type and warehouse, with reserved quantity shown separately.",
+      },
+      {
+        src: "/platform/delivery-route-plan.png",
+        alt: "Solar delivery route plan with six sites on a map and arrival times",
+        caption: "One vehicle, six sites. The plan shows distance, driving time and arrival at each site.",
       },
       {
         src: "/platform/solar-bill-of-materials.png",
@@ -388,6 +419,16 @@ export const solarEpcSoftwarePillar: PillarPage = {
       href: "/features/solar-payment-tracking",
     },
     {
+      title: "Delivery route planning",
+      body: "Pending deliveries on a map, with vehicle capacity and arrival times.",
+      href: "/features/solar-delivery-route-planning",
+    },
+    {
+      title: "Field team app",
+      body: "Installation photos, trips, travel allowance and expense claims.",
+      href: "/features/solar-field-team-app",
+    },
+    {
       title: "Solar CRM",
       body: "Leads, site visits and quotations that feed the projects.",
       href: "/solar-crm",
@@ -401,7 +442,9 @@ export const solarEpcSoftwarePillar: PillarPage = {
     { capability: "Project status", techhind: "One live record", generic: "Depends on the last update" },
     { capability: "Stock reserved for a project", techhind: "Automatic from the order", generic: "Marked by hand" },
     { capability: "Serial number history", techhind: "From receipt to roof", generic: "Rarely complete" },
+    { capability: "Delivery route", techhind: "Planned on a map", generic: "Phone calls with the driver" },
     { capability: "Site photos and documents", techhind: "On the project", generic: "In chats and folders" },
+    { capability: "Travel and site expenses", techhind: "Claimed from the phone with bills", generic: "Paper bills at month end" },
     { capability: "Approvals", techhind: "Saved with name and date", generic: "Phone or message" },
     { capability: "Balance to collect", techhind: "Shown with the project stage", generic: "Separate file" },
     { capability: "Dealer and project stock", techhind: "Same system", generic: "Separate files" },
@@ -437,7 +480,7 @@ export const solarEpcSoftwarePillar: PillarPage = {
     {
       question: "What does it cost?",
       answer:
-        "Plans start from ₹12,999 per month plus tax on the yearly plan, with all modules and up to 200 users. There is a 14-day free trial.",
+        "Plans start from ₹12,999 per month plus tax on the yearly plan, for up to 200 users. There is a 14-day free trial.",
     },
   ],
   ctaTitle: "See a full project from order to net meter",
@@ -536,6 +579,11 @@ export const solarCrmVsZohoPillar: PillarPage = {
       capability: "Dealer B2B trading",
       techhind: "Included module",
       generic: "Separate apps",
+    },
+    {
+      capability: "Field trips, expenses and payroll",
+      techhind: "In the same system (payroll on request)",
+      generic: "Other Zoho apps",
     },
     {
       capability: "India EPC document context",

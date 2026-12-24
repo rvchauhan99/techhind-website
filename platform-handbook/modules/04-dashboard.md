@@ -2,14 +2,15 @@
 
 ## Business Purpose
 
-The home dashboard gives leadership and sales managers a real-time view of business performance — pipeline health, order activity, and key metrics — without running separate reports.
+The operations dashboard shows management what is running, what is late and where money is waiting, without a separate report.
 
 ## What You Can Do
 
-- View KPI summary cards for sales and operations
-- Monitor the sales pipeline board by stage
-- Review recent orders and their status
-- Analyze trends over selectable time periods
+- See active orders, their value and kW
+- See the work that waits: outstanding payments, installations, net meter applications, subsidy claims and part deliveries
+- Follow the number of orders, kW and value in each stage
+- Look at trends for revenue, installed kW and subsidy
+- Filter by status, date and branch
 
 ## Who Uses It
 
@@ -21,6 +22,6 @@ The home dashboard gives leadership and sales managers a real-time view of busin
 
 ## On Screen
 
-![Home dashboard with order stages and charts](../../public/platform/dashboard-home.png)
+![Operations dashboard with pending work and order stages](../../public/platform/dashboard-home.png)
 
-*Orders by stage, capacity, value and trends on one screen.*
+*Pending work first, then orders by stage with kW and value.*

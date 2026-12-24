@@ -99,7 +99,7 @@ Follow the real path along walls and corners, and add a little extra. Ask the cu
 
 Take them in the same order every time. When photos stay in a chat with twenty other customers, they are lost for the installer. Attach them to the customer's record on the same day.
 
-![List of site visits with status and next reminder](/platform/solar-site-visit-list.png "Site visits in techHind, linked to the inquiry. Demo data")
+![List of completed site visits with customer, address and date](/platform/solar-site-visit-list.png "Completed site visits in techHind, linked to the inquiry. Sample data")
 
 ## Warning signs to raise before quoting
 
@@ -119,4 +119,4 @@ Set a rule that the quotation goes out within a fixed time, for example two work
 
 ## Doing this in techHind
 
-You schedule the visit from the inquiry and assign it to an engineer. The form has fields for roof type, area, parapet height, shade objects, inverter and panel size, earthing cable, structure height and building photos, and it records whether the person was at the site. Everything stays with the inquiry, so the person making the [quotation](/blog/solar-quotation-software-india) and later the [installation team](/features/solar-order-management) open the same record.
+You schedule the visit from the inquiry and assign it to an engineer. The form has fields for roof type, area, parapet height, shade objects, inverter and panel size, earthing cable, structure height and building photos, and it records whether the person was at the site. Photos carry the name, time and place, and they upload while the engineer fills in the form. Everything stays with the inquiry, so the person making the [quotation](/blog/solar-quotation-software-india) and later the [installation team](/features/solar-order-management) open the same record. The location from the visit is also used to [plan the delivery route](/features/solar-delivery-route-planning).

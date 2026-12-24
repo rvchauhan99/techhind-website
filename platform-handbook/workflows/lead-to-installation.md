@@ -9,8 +9,8 @@ This workflow describes the complete B2C customer journey in TechHind Solar CRM 
 ```
 Marketing Lead → Inquiry → Follow-up → Site Visit → Quotation
     → Manager Approval → Pending Order → Confirmed Order
-    → Fabrication → Installation → Manager Sign-off
-    → Delivery Challan → Payment Collection → Order Closed
+    → Delivery Route → Delivery Challan → Fabrication → Installation
+    → Manager Sign-off → Net Meter → Subsidy → Payment Collection → Order Closed
 ```
 
 ## Stage Details
@@ -41,8 +41,8 @@ Marketing Lead → Inquiry → Follow-up → Site Visit → Quotation
 - **Output:** Confirmed order with stock reservation and payment schedule
 
 ### Stage 6: Field Execution
-- **Modules:** Fabrication & Installation, Delivery
-- **Actions:** Fabricate; install with serial capture; manager approval; dispatch challan
+- **Modules:** Delivery Route Planning, Delivery, Fabrication & Installation
+- **Actions:** Plan the route; send the material with a challan; fabricate; install with photos and serial numbers; manager approval; net meter and subsidy
 - **Output:** Installed system with serial registry and delivery proof
 
 ### Stage 7: Financial Closure
@@ -66,7 +66,7 @@ Marketing Lead → Inquiry → Follow-up → Site Visit → Quotation
 
 ## Roles Involved
 
-Sales Executive → Site Surveyor → Sales Manager → Project Coordinator → Fabrication Team → Installation Engineer → Installation Manager → Warehouse → Accounts Receivable → Service Team
+Sales Executive → Site Surveyor → Sales Manager → Project Coordinator → Warehouse → Fabrication Team → Installation Engineer → Installation Manager → Accounts Receivable → Service Team
 
 ## Related Chapters
 
@@ -74,5 +74,6 @@ Sales Executive → Site Surveyor → Sales Manager → Project Coordinator → 
 - [Inquiry Management](../modules/06-inquiry-management.md)
 - [Quotations](../modules/07-quotations.md)
 - [Order Lifecycle](../modules/08-order-lifecycle.md)
-- [Fabrication, Installation & Delivery](../modules/09-fabrication-installation-delivery.md)
+- [Delivery Route Planning](../modules/19-delivery-route-planning.md)
+- [Delivery, Fabrication & Installation](../modules/09-fabrication-installation-delivery.md)
 - [Payments & Outstanding](../modules/10-payments-outstanding.md)

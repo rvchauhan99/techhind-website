@@ -22,6 +22,9 @@ export const FEATURE_SLUGS = [
   "b2b-solar-trading",
   "solar-payment-tracking",
   "solar-service-warranty",
+  "solar-delivery-route-planning",
+  "solar-field-team-app",
+  "solar-hr-payroll",
 ];
 
 export const SITE_PAGES = [
