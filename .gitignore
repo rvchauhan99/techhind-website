@@ -55,3 +55,6 @@ platform-handbook/scripts/storageState.json
 /platform-handbook/assets/
 /platform-handbook/output/
 /platform-handbook/scripts/coverage-report.json
+
+# Old handbook archive: local only, holds the original screenshots
+platform-handbook.zip
